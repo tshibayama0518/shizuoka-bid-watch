@@ -1,14 +1,12 @@
 {
-  "updatedAt": "2026-11-28T08:00:18+09:00",
+  "updatedAt": "2026-11-29T07:08:38+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
     "Web・IT",
     "デザイン・広報・映像"
   ],
-  "errors": [
-    "官公需ポータルの取得に失敗: The request was canceled due to the configured HttpClient.Timeout of 60 seconds elapsing."
-  ],
+  "errors": [],
   "items": [
     {
       "id": "city:city.fujinomiya.lg.jp/1035300000/p002587.html",
@@ -1105,29 +1103,6 @@
       "published": "2026-10-14",
       "deadline": "2027-02-12",
       "summary": "「静岡市こんにちは赤ちゃん訪問事業」は、生後4か月までの新生児や乳児のいるご家庭を、助産師や保健師等が訪問し、子育て支援に関する情報の提供や子育ての悩みなどの相談を受けることで、育児不安の軽減や地域での孤立化の防止を図ることを目的に実施している事業です。 訪問の際に各家庭にお渡しする「子育て支援の情報を掲載した広告付き冊子」を、冊子に掲載する広告料収入のみで作成し、市へ提供(贈与)していただける事業者(冊子提供者)を募集します。 募集要…",
-      "closed": false,
-      "firstSeen": "2026-11-26",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
-      "id": "kkj:c2VhcmNoL3BfcG9ydGFsLzIwMjYvMTAvMjAyNjEwMTRfODAyNTYK",
-      "source": "官公需ポータル",
-      "title": "令和8年度 静岡国道開通式典業務(その2)",
-      "org": "国土交通省",
-      "city": "",
-      "kind": "",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": false,
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "published": "2026-10-14",
-      "deadline": "",
-      "summary": "令和8年度 静岡国道開通式典業務(その2) 調達案件番号0000000000000626786調達種別一般競争入札の入札公告(WTO対象外)分類物品・役務調達案件名称令和8年度 静岡国道開通式典業務(その2)公開開始日令和08年10月14日公開終了日令和08年11月11日調達機関国土交通省調達機関所在地静岡県公告内容中部地方整備局HPにて確認をお願いします。https://www.cbr.mlit.go.jp/contract/bupp…",
       "closed": false,
       "firstSeen": "2026-11-26",
       "budget": 0,
