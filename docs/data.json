@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:08:38+09:00",
+  "updatedAt": "2026-11-30T07:12:31+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -8,6 +8,22 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "city:city.hamamatsu.shizuoka.jp/shigaichi/bid/nishikamoe02.html",
+      "source": "浜松市HP",
+      "title": "令和8年度 西鴨江台地地区 建物予備調査等業務",
+      "org": "浜松市",
+      "city": "浜松市",
+      "kind": "",
+      "tags": [],
+      "proposal": false,
+      "url": "https://www.city.hamamatsu.shizuoka.jp/shigaichi/bid/nishikamoe02.html",
+      "published": "2026-11-30",
+      "deadline": "",
+      "summary": "業務委託名 令和8年度 西鴨江台地地区 建物予備調査等業務 業務委託の場所 浜松市中央区西鴨江町内外 業務内容 建物予備調査、測量調査 履行期間 令和8年12月25日から令和9年3月17日 入札日時・場所 令和8年12月22日 火曜日 午前10時30分 浜松市役所本館3階 34会議室 公告文等 公告文(PDF:177KB) 入札参加資格確認申請書(Word:50KB) 契約書(案)(PDF:238KB) 契約書(案)電子契約(PDF:2…",
+      "closed": false,
+      "firstSeen": "2026-11-30"
+    },
     {
       "id": "city:city.fujinomiya.lg.jp/1035300000/p002587.html",
       "source": "富士宮市HP",
@@ -1167,6 +1183,7 @@
     "city:city.hamamatsu.shizuoka.jp/kosodate/202610_rupiro.html": "2026-11-26",
     "city:city.hamamatsu.shizuoka.jp/kosodate/202610_zikyoten.html": "2026-11-26",
     "city:city.hamamatsu.shizuoka.jp/kourei/welfare/r4haisyoku.html": "2026-11-26",
+    "city:city.hamamatsu.shizuoka.jp/shigaichi/bid/nishikamoe02.html": "2026-11-30",
     "city:city.hamamatsu.shizuoka.jp/simink/bid/hakasaiseibipuropo.html": "2026-11-26",
     "city:city.hamamatsu.shizuoka.jp/sogo/bid/r8schoolbusharuno.html": "2026-11-26",
     "city:city.hamamatsu.shizuoka.jp/sogo/bid/r8schoolbustatsuyama.html": "2026-11-26",
