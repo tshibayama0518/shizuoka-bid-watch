@@ -56,13 +56,18 @@ function Get-Tags([string]$text, [string]$title = '') {
     foreach ($ex in $config.excludeTitleKeywords) { if (Test-Keyword $tt $ex) { return @() } }
     # 公告文の定型句(電子入札・ホームページに掲載 など)やサイトのメニュー文言で分野が誤判定されないよう除去
     $t = [regex]::Replace($t, '電子入札ポータル(サイト)?|電子(入札|調達|申請|契約|メール|データ|納品|媒体)(システム)?|入札(情報)?(公開)?システム|(ホームページ|ウェブサイト|Webサイト|サイト)(に|で|から|より|上|へ|を|等)|サイト(内検索|マップ|ポリシー|について|の使い方|ナビ)|このサイト|公式SNS|SNS(一覧|アカウント|で共有|でシェア)|PDF|(?<![A-Za-z])KB(?![A-Za-z])', ' ')
-    foreach ($ex in $config.excludeKeywords) { if (Test-Keyword $t $ex) { return @() } }
     $tags = @()
-    foreach ($tag in $config.tags) {
-        foreach ($kw in $tag.keywords) {
-            if (Test-Keyword $t (ConvertTo-Norm $kw)) { $tags += $tag.name; break }
+    $excluded = $false
+    foreach ($ex in $config.excludeKeywords) { if (Test-Keyword $t $ex) { $excluded = $true; break } }
+    if (-not $excluded) {
+        foreach ($tag in $config.tags) {
+            foreach ($kw in $tag.keywords) {
+                if (Test-Keyword $t (ConvertTo-Norm $kw)) { $tags += $tag.name; break }
+            }
         }
     }
+    # 3分野に当てはまらないプロポーザル・指定管理者などの事業者募集は「その他」として表示(案件名で判定)
+    if ($tags.Count -eq 0 -and $config.otherTag -and ((Test-Proposal $tt) -or $tt -match $config.otherTitlePattern) -and $tt -notmatch '非公募') { $tags = @($config.otherTag) }
     return $tags
 }
 
@@ -711,7 +716,7 @@ $all = @($all | Sort-Object -Property @{Expression = 'published'; Descending = $
 $out = [ordered]@{
     updatedAt = $Now.ToString('yyyy-MM-ddTHH:mm:sszzz')
     newDays   = [int]$config.newDays
-    tags      = @($config.tags | ForEach-Object { $_.name })
+    tags      = @(@($config.tags | ForEach-Object { $_.name }) + @($config.otherTag | Where-Object { $_ }))
     errors    = $errors
     items     = $all
     seen      = $seenOut
