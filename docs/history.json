@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-11-30T09:06:52+09:00",
+  "updatedAt": "2026-11-30T10:49:33+09:00",
   "forecast": [
+    {
+      "key": "函南町|函南町立学校等給食調理",
+      "expected": "2026-11-27",
+      "title": "函南町立学校等給食調理業務委託公募型プロポーザルの実施",
+      "org": "函南町",
+      "source": "函南町HP",
+      "url": "https://www.town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/3056.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2025-11-27",
+      "years": 1,
+      "lastWinner": "東京ケータリング株式会社",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市南部障がい者相談支援センター運営",
+      "expected": "2026-12-05",
+      "title": "磐田市南部障がい者相談支援センター運営業務委託に係るプロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014510.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2024-12-05",
+      "years": 1,
+      "lastWinner": "社会福祉法人聖隷福祉事業団",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
     {
       "key": "富士市|ICT活用乗降調査",
       "expected": "2026-12-06",
@@ -65,6 +97,54 @@
       "lastWinner": "TOPPANクロレ株式会社",
       "lastAmount": "",
       "lastBudget": 0
+    },
+    {
+      "key": "焼津市|焼津市生活困窮者自立相談支援事業等",
+      "expected": "2027-01-16",
+      "title": "令和8年度焼津市生活困窮者自立相談支援事業等業務委託に係る公募型プロポーザルについて",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00038.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-01-16",
+      "years": 1,
+      "lastWinner": "株式会社東海道シグマ",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|産業イノベーション",
+      "expected": "2027-02-20",
+      "title": "産業イノベーション業務委託に係るプロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014868.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2025-02-20",
+      "years": 1,
+      "lastWinner": "Group株式会社",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "焼津市|推しまち焼津推進",
+      "expected": "2027-03-21",
+      "title": "令和7年度推しまち焼津推進事業業務委託に関する公募型プロポーザルの実施について",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00023.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2025-03-21",
+      "years": 1,
+      "lastWinner": "株式会社静岡博報堂",
+      "lastAmount": "",
+      "lastBudget": 0
     }
   ],
   "entries": {
@@ -102,6 +182,23 @@
         "budget": 0
       }
     ],
+    "伊豆の国市|伊豆の国市斎場火葬": [
+      {
+        "date": "2026-11-06",
+        "est": "2026-11-06",
+        "kind": "notice",
+        "title": "「伊豆の国市斎場火葬業務」に係る公募型プロポーザル",
+        "org": "伊豆の国市",
+        "source": "伊豆の国市HP",
+        "url": "https://www.city.izunokuni.shizuoka.jp/kankikaku/kasogyomupuropo.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "伊豆市|制限付き一般競争入札公告11月19日公告電子入札案件": [
       {
         "date": "2026-11-19",
@@ -115,6 +212,23 @@
           "Web・IT"
         ],
         "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "函南町|函南町立学校等給食調理": [
+      {
+        "date": "2026-01-06",
+        "est": "2025-11-27",
+        "kind": "result",
+        "title": "函南町立学校等給食調理業務委託公募型プロポーザルの実施",
+        "org": "函南町",
+        "source": "函南町HP",
+        "url": "https://www.town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/3056.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "東京ケータリング株式会社",
         "amount": "",
         "budget": 0
       }
@@ -134,6 +248,74 @@
         "winner": "",
         "amount": "",
         "budget": 0
+      }
+    ],
+    "富士宮市|富士宮市生活困窮者子どもの学習生活支援": [
+      {
+        "date": "2026-11-27",
+        "est": "2026-11-27",
+        "kind": "notice",
+        "title": "富士宮市生活困窮者子どもの学習・生活支援事業委託業務 公募型プロポーザル",
+        "org": "富士宮市",
+        "source": "富士宮市HP",
+        "url": "https://www.city.fujinomiya.lg.jp/1035300000/p002590.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 41085000
+      }
+    ],
+    "富士宮市|富士宮市生活困窮者家計改善支援": [
+      {
+        "date": "2026-11-27",
+        "est": "2026-11-27",
+        "kind": "notice",
+        "title": "富士宮市生活困窮者家計改善支援事業委託業務 公募型プロポーザル",
+        "org": "富士宮市",
+        "source": "富士宮市HP",
+        "url": "https://www.city.fujinomiya.lg.jp/1035300000/p002587.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 39264000
+      }
+    ],
+    "富士宮市|富士宮市生活困窮者就労準備支援": [
+      {
+        "date": "2026-11-27",
+        "est": "2026-11-27",
+        "kind": "notice",
+        "title": "富士宮市生活困窮者就労準備支援事業委託業務 公募型プロポーザル",
+        "org": "富士宮市",
+        "source": "富士宮市HP",
+        "url": "https://www.city.fujinomiya.lg.jp/1035300000/p002589.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 57453000
+      }
+    ],
+    "富士宮市|富士宮市生活困窮者自立相談支援": [
+      {
+        "date": "2026-11-27",
+        "est": "2026-11-27",
+        "kind": "notice",
+        "title": "富士宮市生活困窮者自立相談支援事業委託業務 公募型プロポーザル",
+        "org": "富士宮市",
+        "source": "富士宮市HP",
+        "url": "https://www.city.fujinomiya.lg.jp/1035300000/p002588.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 73315000
       }
     ],
     "富士宮市|富士宮市電子決裁文書管理システム構築及び導入支援": [
@@ -166,6 +348,57 @@
           "Web・IT"
         ],
         "winner": "株式会社アプリズム",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "富士市|インターナショナルスクールに関する課題整理": [
+      {
+        "date": "2026-08-10",
+        "est": "2026-07-01",
+        "kind": "result",
+        "title": "インターナショナルスクールに関する課題整理業務 に係る公募型プロポーザルの実施結果について",
+        "org": "富士市",
+        "source": "富士市HP",
+        "url": "https://www.city.fuji.shizuoka.jp/1005050000/p007735.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社ボンドリアルティ",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "富士市|仮称富士市立小中学校再編計画策定及び富士市学校施設長寿命化計画個別施設計画改定支援": [
+      {
+        "date": "2026-06-17",
+        "est": "2026-05-08",
+        "kind": "result",
+        "title": "(仮称)富士市立小中学校再編計画策定及び富士市学校施設長寿命化計画(個別施設計画)改定支援業務公募型プロポーザルの実施結果について",
+        "org": "富士市",
+        "source": "富士市HP",
+        "url": "https://www.city.fuji.shizuoka.jp/4005050000/p005565.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社ファインコラボレート研究所",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "富士市|吉原商店街周辺ウォーカブル推進計画策定支援": [
+      {
+        "date": "2025-06-25",
+        "est": "2025-05-16",
+        "kind": "result",
+        "title": "吉原商店街周辺ウォーカブル推進計画策定支援業務委託 公募型プロポーザルの実施結果について",
+        "org": "富士市",
+        "source": "富士市HP",
+        "url": "https://www.city.fuji.shizuoka.jp/1040250000/p005497.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "一般社団法人エリアマネジメントラボ",
         "amount": "",
         "budget": 0
       }
@@ -238,6 +471,40 @@
         "budget": 0
       }
     ],
+    "富士市|富士市営住宅再編計画策定業務委託_": [
+      {
+        "date": "2025-06-24",
+        "est": "2025-05-15",
+        "kind": "result",
+        "title": "令和7年度富士市営住宅再編計画策定業務委託_公募型プロポーザル実施結果",
+        "org": "富士市",
+        "source": "富士市HP",
+        "url": "https://www.city.fuji.shizuoka.jp/1040300000/p006812.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社市浦ハウジング&プランニング名古屋支店",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "富士市|富士市富士山フロント工業団地整備事業包括": [
+      {
+        "date": "2026-08-31",
+        "est": "2026-07-22",
+        "kind": "result",
+        "title": "富士市富士山フロント工業団地第3期整備事業包括業務 公募型プロポーザルの審査結果について",
+        "org": "富士市",
+        "source": "富士市HP",
+        "url": "https://www.city.fuji.shizuoka.jp/1035050000/p007747.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "木内建設株式会社",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "富士市|富士市番号発券機システム更新": [
       {
         "date": "2026-09-10",
@@ -251,6 +518,91 @@
           "Web・IT"
         ],
         "winner": "表示灯株式会社",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "富士市|富士市立保育園等における紙おむつ等月額定額制サービス提供": [
+      {
+        "date": "2026-07-29",
+        "est": "2026-06-19",
+        "kind": "result",
+        "title": "富士市立保育園等における紙おむつ等月額定額制サービス提供事業公募型プロポーザル参加者募集について",
+        "org": "富士市",
+        "source": "富士市HP",
+        "url": "https://www.city.fuji.shizuoka.jp/1023100000/p007694.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "JOB株式会社",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "富士市|富士市自動運転バス実証運行": [
+      {
+        "date": "2025-09-03",
+        "est": "2025-07-25",
+        "kind": "result",
+        "title": "令和7年度富士市自動運転バス実証運行業務委託公募型プロポーザル実施結果",
+        "org": "富士市",
+        "source": "富士市HP",
+        "url": "https://www.city.fuji.shizuoka.jp/1040050000/p000996.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "A-Drive株式会社",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "富士市|富士市若者相談窓口運営": [
+      {
+        "date": "2025-08-07",
+        "est": "2025-06-28",
+        "kind": "result",
+        "title": "富士市若者相談窓口運営業務公募型プロポーザルの実施結果について",
+        "org": "富士市",
+        "source": "富士市HP",
+        "url": "https://www.city.fuji.shizuoka.jp/4005150400/p006804.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "特定非営利活動法人 青少年就労支援ネットワーク静岡",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "富士市|持続可能な学校給食の運営等検討": [
+      {
+        "date": "2025-09-29",
+        "est": "2025-08-20",
+        "kind": "result",
+        "title": "持続可能な学校給食の運営等検討業務委託に係る公募型プロポーザルの実施結果について",
+        "org": "富士市",
+        "source": "富士市HP",
+        "url": "https://www.city.fuji.shizuoka.jp/4005120000/p001767.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社長大静岡事務所",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "富士市|第二次富士市営住宅長寿命化計画後期計画策定": [
+      {
+        "date": "2026-06-10",
+        "est": "2026-05-01",
+        "kind": "result",
+        "title": "令和8年度第二次富士市営住宅長寿命化計画(後期計画)策定業務委託公募型プロポーザル参加者募集について",
+        "org": "富士市",
+        "source": "富士市HP",
+        "url": "https://www.city.fuji.shizuoka.jp/1040300000/p006817.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社市浦ハウジング&プランニング名古屋支店",
         "amount": "",
         "budget": 0
       }
@@ -304,6 +656,23 @@
         "budget": 0
       }
     ],
+    "御前崎市|ふるさと納税推進": [
+      {
+        "date": "2026-10-16",
+        "est": "2026-09-06",
+        "kind": "result",
+        "title": "ふるさと納税推進業務委託に係る公募型プロポーザルの審査結果について",
+        "org": "御前崎市",
+        "source": "御前崎市HP",
+        "url": "https://www.city.omaezaki.shizuoka.jp/soshiki/kikakuseisaku/zeikin/furusatonozei/11503.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社 JTB",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "御殿場市|御殿場市文書管理システム構築業務及び文書分類基準見直し": [
       {
         "date": "2026-11-26",
@@ -315,6 +684,40 @@
         "url": "https://www.city.gotemba.lg.jp/bid/bid-p-info/bid-p-info-1/5094.html",
         "tags": [
           "Web・IT"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "掛川市|掛川市観光物産センターこだわりっぱ運営事業者選定を実施します": [
+      {
+        "date": "2026-11-18",
+        "est": "2026-11-18",
+        "kind": "notice",
+        "title": "掛川市観光物産センター「こだわりっぱ」運営事業者選定公募型プロポーザルを実施します。",
+        "org": "掛川市",
+        "source": "掛川市HP",
+        "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/1154541.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "掛川市|西部ふくしあ訪問看護事業者選定": [
+      {
+        "date": "2026-11-24",
+        "est": "2026-11-24",
+        "kind": "notice",
+        "title": "西部ふくしあ訪問看護事業者選定に係る公募型プロポーザルの実施について",
+        "org": "掛川市",
+        "source": "掛川市HP",
+        "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/1211120.html",
+        "tags": [
+          "その他"
         ],
         "winner": "",
         "amount": "",
@@ -473,6 +876,40 @@
         "budget": 0
       }
     ],
+    "沼津市|沼津市地域交流": [
+      {
+        "date": "2026-06-05",
+        "est": "2026-04-26",
+        "kind": "result",
+        "title": "令和8年度沼津市地域交流事業業務委託に係る公募型プロポーザル",
+        "org": "沼津市",
+        "source": "沼津市HP",
+        "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/chiikikouryu/index.htm",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社静岡新聞社",
+        "amount": "775,500円",
+        "budget": 0
+      }
+    ],
+    "沼津市|沼津市地域公共交通計画策定支援": [
+      {
+        "date": "2025-11-21",
+        "est": "2025-10-12",
+        "kind": "result",
+        "title": "令和7年度 第2次沼津市地域公共交通計画策定支援業務委託に係るプロポーザル",
+        "org": "沼津市",
+        "source": "沼津市HP",
+        "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/koukyokotsukeikaku/index.htm",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社 静岡事務所",
+        "amount": "6,589,000円",
+        "budget": 0
+      }
+    ],
     "沼津市|沼津市地域資源を活用した出会いイベント開催": [
       {
         "date": "2026-06-15",
@@ -542,6 +979,74 @@
         "budget": 0
       }
     ],
+    "沼津市|沼津市立金岡保育所給食調理等": [
+      {
+        "date": "2026-08-26",
+        "est": "2026-07-17",
+        "kind": "result",
+        "title": "沼津市立金岡保育所給食調理等業務委託に係る公募型プロポーザル",
+        "org": "沼津市",
+        "source": "沼津市HP",
+        "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/kanaokahoikusho/index.htm",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社魚国総本社名古屋本部",
+        "amount": "74,973,624円",
+        "budget": 0
+      }
+    ],
+    "沼津市|沼津市職員給与支給": [
+      {
+        "date": "2026-11-27",
+        "est": "2026-11-27",
+        "kind": "notice",
+        "title": "「令和9年度 沼津市職員給与支給業務委託」に係る公募型プロポーザル",
+        "org": "沼津市",
+        "source": "沼津市HP",
+        "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/kyuyo/index.htm",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 7084132
+      }
+    ],
+    "沼津市|沼津市複業人材活用促進": [
+      {
+        "date": "2026-06-05",
+        "est": "2026-04-26",
+        "kind": "result",
+        "title": "令和8年度沼津市複業人材活用促進事業業務委託に係る公募型プロポーザル",
+        "org": "沼津市",
+        "source": "沼津市HP",
+        "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/fukugyojinzai/index.htm",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社協働日本",
+        "amount": "1,347,500円",
+        "budget": 0
+      }
+    ],
+    "沼津市|高沢公園再整備基本計画策定支援": [
+      {
+        "date": "2026-09-08",
+        "est": "2026-07-30",
+        "kind": "result",
+        "title": "令和8年度高沢公園再整備基本計画策定支援業務委託に係るプロポーザル",
+        "org": "沼津市",
+        "source": "沼津市HP",
+        "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/takasawa/index.htm",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社サルトコラボレイティヴ",
+        "amount": "6,050,000円",
+        "budget": 0
+      }
+    ],
     "法務省|静岡刑務所多元放映システム更新整備一式": [
       {
         "date": "2026-10-21",
@@ -574,6 +1079,23 @@
         "winner": "",
         "amount": "",
         "budget": 0
+      }
+    ],
+    "浜松市|浜松アリーナリニューアル整備基本計画策定": [
+      {
+        "date": "2026-11-05",
+        "est": "2026-11-05",
+        "kind": "notice",
+        "title": "浜松アリーナリニューアル整備基本計画策定業務(公募型プロポーザル)",
+        "org": "浜松市",
+        "source": "浜松市HP",
+        "url": "https://www.city.hamamatsu.shizuoka.jp/sports/sports/arenapuropo.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 89397000
       }
     ],
     "湖西市|湖西市立小中学校ICT支援員配置": [
@@ -638,6 +1160,23 @@
           "イベント"
         ],
         "winner": "一般社団法人トリナス",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "焼津市|キッチンカー等出店者募集焼津市管理公園緑地内": [
+      {
+        "date": "2026-10-21",
+        "est": "2026-10-21",
+        "kind": "notice",
+        "title": "キッチンカー等出店者募集(焼津市管理公園・緑地内)",
+        "org": "焼津市",
+        "source": "焼津市HP",
+        "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/p-80064.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
         "amount": "",
         "budget": 0
       }
@@ -710,6 +1249,23 @@
         "budget": 0
       }
     ],
+    "焼津市|定額減税補足給付金調整給付": [
+      {
+        "date": "2024-06-06",
+        "est": "2024-04-27",
+        "kind": "result",
+        "title": "令和6年度定額減税補足給付金調整給付事業業務委託公募型プロポーザルの選定結果",
+        "org": "焼津市",
+        "source": "焼津市HP",
+        "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/chouseikyuufu.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "キャリアリンク株式会社",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "焼津市|市制75周年記念パレード開催": [
       {
         "date": "2026-04-01",
@@ -723,6 +1279,74 @@
           "イベント"
         ],
         "winner": "静岡新聞社・SBSプロモーション特定業務委託共同企業体",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "焼津市|推しまち焼津推進": [
+      {
+        "date": "2025-04-30",
+        "est": "2025-03-21",
+        "kind": "result",
+        "title": "令和7年度推しまち焼津推進事業業務委託に関する公募型プロポーザルの実施について",
+        "org": "焼津市",
+        "source": "焼津市HP",
+        "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00023.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社静岡博報堂",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "焼津市|焼津内港地区周辺官民連携取組推進": [
+      {
+        "date": "2026-06-29",
+        "est": "2026-05-20",
+        "kind": "result",
+        "title": "令和8年度焼津内港地区周辺官民連携取組推進業務委託に係る公募型プロポーザル",
+        "org": "焼津市",
+        "source": "焼津市HP",
+        "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/toshiseibi_naiko.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "日本工営都市空間株式会社",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "焼津市|焼津市グループウェア更新": [
+      {
+        "date": "2026-08-10",
+        "est": "2026-07-01",
+        "kind": "result",
+        "title": "令和8年度焼津市グループウェア更新業務に関する公募型プロポーザル",
+        "org": "焼津市",
+        "source": "焼津市HP",
+        "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/groupware2026.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "NECフィールディング株式会社",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "焼津市|焼津市スタートアップ創出強化": [
+      {
+        "date": "2025-07-24",
+        "est": "2025-06-14",
+        "kind": "result",
+        "title": "令和7年度焼津市スタートアップ創出強化事業業務委託に関する公募型プロポーザルの実施",
+        "org": "焼津市",
+        "source": "焼津市HP",
+        "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/start-up-kyoka-r7.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "東武トップツアーズ株式会社",
         "amount": "",
         "budget": 0
       }
@@ -844,6 +1468,23 @@
         "budget": 0
       }
     ],
+    "焼津市|焼津市戸籍住民基本台帳等窓口": [
+      {
+        "date": "2026-07-01",
+        "est": "2026-05-22",
+        "kind": "result",
+        "title": "焼津市戸籍住民基本台帳等窓口業務委託公募型プロポーザル",
+        "org": "焼津市",
+        "source": "焼津市HP",
+        "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/p-80022.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社エイジェック",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "焼津市|焼津市本庁舎広告付き窓口番号案内システム設置": [
       {
         "date": "2026-09-08",
@@ -862,6 +1503,40 @@
         "budget": 0
       }
     ],
+    "焼津市|焼津市生活困窮者自立相談支援": [
+      {
+        "date": "2025-06-16",
+        "est": "2025-05-07",
+        "kind": "result",
+        "title": "令和7年度焼津市生活困窮者自立相談支援事業業務委託に係る公募型プロポーザルについて",
+        "org": "焼津市",
+        "source": "焼津市HP",
+        "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00029.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社東海道シグマ",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "焼津市|焼津市生活困窮者自立相談支援事業等": [
+      {
+        "date": "2026-02-25",
+        "est": "2026-01-16",
+        "kind": "result",
+        "title": "令和8年度焼津市生活困窮者自立相談支援事業等業務委託に係る公募型プロポーザルについて",
+        "org": "焼津市",
+        "source": "焼津市HP",
+        "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00038.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社東海道シグマ",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "焼津市|焼津市移住体験事業等": [
       {
         "date": "2025-07-03",
@@ -875,6 +1550,23 @@
           "イベント"
         ],
         "winner": "株式会社第一プログレス",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "焼津市|焼津市高齢者保健福祉計画介護保険事業計画認知症施策推進計画策定支援": [
+      {
+        "date": "2025-07-07",
+        "est": "2025-05-28",
+        "kind": "result",
+        "title": "焼津市高齢者保健福祉計画・介護保険事業計画・認知症施策推進計画策定支援業務委託に係る公募型プロポーザル",
+        "org": "焼津市",
+        "source": "焼津市HP",
+        "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/kaigohoken-keikaku.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社サーベイリサーチセンター静岡事務所",
         "amount": "",
         "budget": 0
       }
@@ -913,6 +1605,40 @@
         "budget": 0
       }
     ],
+    "熱海市|熱海市家計改善支援": [
+      {
+        "date": "2026-11-26",
+        "est": "2026-11-26",
+        "kind": "notice",
+        "title": "熱海市家計改善支援事業にかかる公募型プロポーザルの実施",
+        "org": "熱海市",
+        "source": "熱海市HP",
+        "url": "https://www.city.atami.lg.jp/jigyosha/nyusatsu/1001735/1019212.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 9000000
+      }
+    ],
+    "熱海市|熱海市終活あんしんサポート": [
+      {
+        "date": "2026-07-02",
+        "est": "2026-05-23",
+        "kind": "result",
+        "title": "熱海市終活あんしんサポート事業にかかる公募型プロポーザルの実施",
+        "org": "熱海市",
+        "source": "熱海市HP",
+        "url": "https://www.city.atami.lg.jp/jigyosha/nyusatsu/1001735/1018602.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "一般社団法人伊豆成年後見センター",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "牧之原市|牧之原市グループウェア庶務事務システム賃貸借": [
       {
         "date": "2026-07-10",
@@ -930,6 +1656,23 @@
         "budget": 0
       }
     ],
+    "牧之原市|牧之原市窓口": [
+      {
+        "date": "2026-11-27",
+        "est": "2026-10-18",
+        "kind": "result",
+        "title": "牧之原市窓口業務委託プロポーザル",
+        "org": "牧之原市",
+        "source": "牧之原市HP",
+        "url": "https://www.city.makinohara.shizuoka.jp/soshiki/9/62935.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "グローバルデザイン株式会社",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "独立行政法人労働者健康安全機構浜松労災病院|Webイントラネット型グループウェア構築": [
       {
         "date": "2026-10-27",
@@ -943,6 +1686,23 @@
           "Web・IT"
         ],
         "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "磐田市|交通空白解消緊急対策事業調査": [
+      {
+        "date": "2026-08-10",
+        "est": "2026-07-01",
+        "kind": "result",
+        "title": "令和8年度「交通空白」解消緊急対策事業調査業務委託に係るプロポーザルの審査結果",
+        "org": "磐田市",
+        "source": "磐田市HP",
+        "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016822.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "Technologies株式会社",
         "amount": "",
         "budget": 0
       }
@@ -965,6 +1725,23 @@
         "budget": 0
       }
     ],
+    "磐田市|産業イノベーション": [
+      {
+        "date": "2025-04-01",
+        "est": "2025-02-20",
+        "kind": "result",
+        "title": "産業イノベーション業務委託に係るプロポーザルの審査結果",
+        "org": "磐田市",
+        "source": "磐田市HP",
+        "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014868.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "Group株式会社",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "磐田市|磐田市こども若者会議運営支援等": [
       {
         "date": "2026-06-04",
@@ -979,6 +1756,57 @@
           "デザイン・広報・映像"
         ],
         "winner": "株式会社C&Yパートナーズ",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "磐田市|磐田市ふるさと納税推進": [
+      {
+        "date": "2026-08-20",
+        "est": "2026-07-11",
+        "kind": "result",
+        "title": "令和8年度 磐田市ふるさと納税推進業務委託に係るプロポーザルの選定結果",
+        "org": "磐田市",
+        "source": "磐田市HP",
+        "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016824.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社JTB",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "磐田市|磐田市公民連携コーディネート": [
+      {
+        "date": "2026-03-19",
+        "est": "2026-02-07",
+        "kind": "result",
+        "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
+        "org": "磐田市",
+        "source": "磐田市HP",
+        "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社地方創生テクノロジーラボ",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "磐田市|磐田市南部障がい者相談支援センター運営": [
+      {
+        "date": "2025-01-14",
+        "est": "2024-12-05",
+        "kind": "result",
+        "title": "磐田市南部障がい者相談支援センター運営業務委託に係るプロポーザルの審査結果",
+        "org": "磐田市",
+        "source": "磐田市HP",
+        "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014510.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "社会福祉法人聖隷福祉事業団",
         "amount": "",
         "budget": 0
       }
@@ -1000,6 +1828,40 @@
         "budget": 0
       }
     ],
+    "磐田市|磐田市学校給食費等管理システム導入運用保守": [
+      {
+        "date": "2025-06-13",
+        "est": "2025-05-04",
+        "kind": "result",
+        "title": "磐田市学校給食費等管理システム導入・運用保守業務委託プロポーザルの審査結果",
+        "org": "磐田市",
+        "source": "磐田市HP",
+        "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015400.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "日本ソフトウエアマネジメント株式会社",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "磐田市|磐田市森林整備方針策定支援": [
+      {
+        "date": "2026-07-06",
+        "est": "2026-05-27",
+        "kind": "result",
+        "title": "令和8年度磐田市森林整備方針策定支援業務委託に係るプロポーザルの審査結果",
+        "org": "磐田市",
+        "source": "磐田市HP",
+        "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016719.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社リフォレスター",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "磐田市|磐田市生成AIチャットボット導入運用": [
       {
         "date": "2026-06-25",
@@ -1013,6 +1875,23 @@
           "Web・IT"
         ],
         "winner": "SDT株式会社",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "磐田市|磐田市産業用地開発可能性基本調査": [
+      {
+        "date": "2024-05-30",
+        "est": "2024-04-20",
+        "kind": "result",
+        "title": "令和6年度磐田市産業用地開発可能性基本調査業務委託プロポーザルの審査結果",
+        "org": "磐田市",
+        "source": "磐田市HP",
+        "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1013531.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "不二総合コンサルタント株式会社",
         "amount": "",
         "budget": 0
       }
@@ -1035,6 +1914,23 @@
         "budget": 0
       }
     ],
+    "磐田市|磐田市空家等活用可能性調査": [
+      {
+        "date": "2025-07-11",
+        "est": "2025-06-01",
+        "kind": "result",
+        "title": "令和7年度磐田市空家等活用可能性調査業務委託に係るプロポーザルの審査結果",
+        "org": "磐田市",
+        "source": "磐田市HP",
+        "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015401.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社カチタス",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "磐田市|磐田市立中学校における採点支援システム提供": [
       {
         "date": "2026-03-16",
@@ -1048,6 +1944,23 @@
           "Web・IT"
         ],
         "winner": "株式会社シンプルエデュケーション",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "磐田市|磐田市立磐田北保育園及び二之宮こども園給食調理等": [
+      {
+        "date": "2026-11-27",
+        "est": "2026-11-27",
+        "kind": "notice",
+        "title": "令和9年度磐田市立磐田北保育園及び二之宮こども園給食調理等業務委託プロポーザル",
+        "org": "磐田市",
+        "source": "磐田市HP",
+        "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1017191.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
         "amount": "",
         "budget": 0
       }
@@ -1083,6 +1996,57 @@
           "デザイン・広報・映像"
         ],
         "winner": "株式会社ケイ・アート",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "磐田市|磐田市職員健康の日": [
+      {
+        "date": "2026-07-10",
+        "est": "2026-05-31",
+        "kind": "result",
+        "title": "令和8年度磐田市職員健康の日業務に係るプロポーザルの審査結果",
+        "org": "磐田市",
+        "source": "磐田市HP",
+        "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015517.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社イースリー",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "磐田市|豊田学校給食センター給食調理配送等": [
+      {
+        "date": "2026-07-03",
+        "est": "2026-05-24",
+        "kind": "result",
+        "title": "豊田学校給食センター給食調理・配送等業務委託プロポーザルの審査結果",
+        "org": "磐田市",
+        "source": "磐田市HP",
+        "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016724.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社 東洋食品",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "裾野市|裾野市深良財産区有林Jクレジット創出等委託": [
+      {
+        "date": "2026-07-15",
+        "est": "2026-06-05",
+        "kind": "result",
+        "title": "裾野市深良財産区有林J-クレジット創出等委託公募型プロポーザル",
+        "org": "裾野市",
+        "source": "裾野市HP",
+        "url": "https://www.city.susono.shizuoka.jp/jigyosha/21867.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社 B社",
         "amount": "",
         "budget": 0
       }
@@ -1157,6 +2121,23 @@
         "budget": 0
       }
     ],
+    "静岡市|インターナショナルスクール設置運営事業者募集": [
+      {
+        "date": "2026-09-24",
+        "est": "2026-08-15",
+        "kind": "result",
+        "title": "公募型プロポーザル「インターナショナルスクール設置・運営事業者募集」",
+        "org": "静岡市",
+        "source": "静岡市HP",
+        "url": "https://www.city.shizuoka.lg.jp/s2934/s013112.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社アイ・テック",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "静岡市|しずおか地域クラブ活動支援基盤構築及び運営": [
       {
         "date": "2026-11-24",
@@ -1191,6 +2172,57 @@
         "budget": 0
       }
     ],
+    "静岡市|基本協定の締結旧清水中河内小学校活用": [
+      {
+        "date": "2026-05-11",
+        "est": "2026-04-01",
+        "kind": "result",
+        "title": "【基本協定の締結】公募型プロポーザル「旧清水中河内小学校活用事業」",
+        "org": "静岡市",
+        "source": "静岡市HP",
+        "url": "https://www.city.shizuoka.lg.jp/s6925/s013095.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "学校法人つくば開成学園",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "静岡市|指定管理者募集静岡市東海道広重美術館及び静岡市由比本陣施設": [
+      {
+        "date": "2026-11-05",
+        "est": "2026-11-05",
+        "kind": "notice",
+        "title": "指定管理者募集「静岡市東海道広重美術館及び静岡市由比本陣施設」",
+        "org": "静岡市",
+        "source": "静岡市HP",
+        "url": "https://www.city.shizuoka.lg.jp/s4852/s013886.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "静岡市|指定管理者募集静岡市清水ナショナルトレーニングセンター": [
+      {
+        "date": "2026-11-25",
+        "est": "2026-11-25",
+        "kind": "notice",
+        "title": "指定管理者募集「静岡市清水ナショナルトレーニングセンター」",
+        "org": "静岡市",
+        "source": "静岡市HP",
+        "url": "https://www.city.shizuoka.lg.jp/s5423/s015387.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "静岡市|文化施設貸館システム構築": [
       {
         "date": "2026-06-03",
@@ -1204,6 +2236,23 @@
           "Web・IT"
         ],
         "winner": "株式会社メディア・ミックス静岡",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "静岡市|旧足久保小学校活用": [
+      {
+        "date": "2026-06-17",
+        "est": "2026-05-08",
+        "kind": "result",
+        "title": "公募型プロポーザル「旧足久保小学校活用事業」",
+        "org": "静岡市",
+        "source": "静岡市HP",
+        "url": "https://www.city.shizuoka.lg.jp/s6925/s013090.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社MYプランニングス",
         "amount": "",
         "budget": 0
       }
@@ -1225,6 +2274,40 @@
         "budget": 0
       }
     ],
+    "静岡市|東静岡2号調整池活用": [
+      {
+        "date": "2026-05-11",
+        "est": "2026-04-01",
+        "kind": "result",
+        "title": "公募型プロポーザル「東静岡2号調整池活用事業」",
+        "org": "静岡市",
+        "source": "静岡市HP",
+        "url": "https://www.city.shizuoka.lg.jp/s6925/s013094.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社ジャパンクリノ",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "静岡市|東静岡地区市有地民間活用": [
+      {
+        "date": "2026-10-23",
+        "est": "2026-10-23",
+        "kind": "notice",
+        "title": "【質問及び回答の公表】公募型プロポーザル「東静岡地区市有地民間活用事業」",
+        "org": "静岡市",
+        "source": "静岡市HP",
+        "url": "https://www.city.shizuoka.lg.jp/s6925/s013102.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "静岡市|統一地方選挙啓発": [
       {
         "date": "2026-08-20",
@@ -1238,6 +2321,23 @@
           "デザイン・広報・映像"
         ],
         "winner": "株式会社エイエイピー静岡支店",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "静岡市|若者の市内就職促進に向けた大学生と市内企業との接点創出": [
+      {
+        "date": "2026-06-01",
+        "est": "2026-04-22",
+        "kind": "result",
+        "title": "公募型プロポーザル「若者の市内就職促進に向けた大学生と市内企業との接点創出業務」",
+        "org": "静岡市",
+        "source": "静岡市HP",
+        "url": "https://www.city.shizuoka.lg.jp/s5478/s013109.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社静岡新聞社",
         "amount": "",
         "budget": 0
       }
@@ -1293,6 +2393,40 @@
         "budget": 0
       }
     ],
+    "静岡市|静岡市ひきこもり地域支援センター事業運営": [
+      {
+        "date": "2026-11-19",
+        "est": "2026-10-10",
+        "kind": "result",
+        "title": "公募型プロポーザル「静岡市ひきこもり地域支援センター事業運営業務」",
+        "org": "静岡市",
+        "source": "静岡市HP",
+        "url": "https://www.city.shizuoka.lg.jp/s4395/s013073.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "特定非営利活動法人 青少年就労支援ネットワーク静岡",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "静岡市|静岡市地域福祉共生センター地域福祉推進": [
+      {
+        "date": "2026-05-12",
+        "est": "2026-04-02",
+        "kind": "result",
+        "title": "公募型プロポーザル「令和8年度静岡市地域福祉共生センター地域福祉推進業務」",
+        "org": "静岡市",
+        "source": "静岡市HP",
+        "url": "https://www.city.shizuoka.lg.jp/s4523/s013078.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "社会福祉法人静岡市社会福祉協議会",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "静岡市|静岡市授産製品販売促進": [
       {
         "date": "2026-05-25",
@@ -1325,6 +2459,40 @@
         "winner": "静岡菅公学生服株式会社",
         "amount": "",
         "budget": 0
+      }
+    ],
+    "静岡市|静岡市立登呂博物館ミュージアムショップ運営": [
+      {
+        "date": "2026-11-13",
+        "est": "2026-11-13",
+        "kind": "notice",
+        "title": "公募型プロポーザル「静岡市立登呂博物館ミュージアムショップ運営業務」",
+        "org": "静岡市",
+        "source": "静岡市HP",
+        "url": "https://www.city.shizuoka.lg.jp/s6725/s013246.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "静岡市|静岡市長田屋内遊び場整備運営": [
+      {
+        "date": "2026-11-13",
+        "est": "2026-11-13",
+        "kind": "notice",
+        "title": "公募型プロポーザル「静岡市長田屋内遊び場整備運営事業」",
+        "org": "静岡市",
+        "source": "静岡市HP",
+        "url": "https://www.city.shizuoka.lg.jp/s5783/s013093.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 136428000
       }
     ],
     "静岡県|価格転嫁に係る動画冊子制作": [
@@ -1409,6 +2577,23 @@
           "Web・IT"
         ],
         "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "静岡県観光協会|旅行需要の平準化に向けたデータを活用した分析施策立案": [
+      {
+        "date": "2026-11-30",
+        "est": "2026-10-21",
+        "kind": "result",
+        "title": "令和8年度旅行需要の平準化に向けたデータを活用した分析・施策立案事業 公募型企画提案の選定結果",
+        "org": "静岡県観光協会",
+        "source": "静岡県観光協会HP",
+        "url": "https://hellonavi.jp/business/news/358",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社JTB静岡支店",
         "amount": "",
         "budget": 0
       }

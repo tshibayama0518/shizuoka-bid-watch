@@ -1,12 +1,15 @@
 {
-  "updatedAt": "2026-11-30T09:06:52+09:00",
+  "updatedAt": "2026-11-30T10:49:33+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
     "Web・IT",
-    "デザイン・広報・映像"
+    "デザイン・広報・映像",
+    "その他"
   ],
-  "errors": [],
+  "errors": [
+    "官公需ポータルの取得に失敗: The response ended prematurely. (ResponseEnded)"
+  ],
   "items": [
     {
       "id": "city:city.hamamatsu.shizuoka.jp/shigaichi/bid/nishikamoe02.html",
@@ -31,14 +34,21 @@
       "org": "富士宮市",
       "city": "富士宮市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.fujinomiya.lg.jp/1035300000/p002587.html",
       "published": "2026-11-27",
       "deadline": "2026-12-03",
       "summary": "富士宮市生活困窮者家計改善支援事業委託業務の公募型プロポーザルを実施します。 富士宮市生活困窮者家計改善支援事業委託業務 事業の目的 本事業は、家計収支の均衡がとれていないなど、家計に課題を抱える生活困窮者・特定被保護者からの相談に応じ、相談者とともに家計の状況を明らかにして家計の改善の意欲を引き出した上で、家計の視点から必要な情報提供や専門的な助言・指導等を行うことにより、相談者自身の家計を管理する力を高め、早期に生活が再生されること…",
       "closed": false,
-      "firstSeen": "2026-11-28"
+      "firstSeen": "2026-11-28",
+      "budget": 39264000,
+      "budgetLabel": "上限金額",
+      "region": "",
+      "qual": false,
+      "enriched": true
     },
     {
       "id": "city:city.fujinomiya.lg.jp/1035300000/p002588.html",
@@ -47,14 +57,21 @@
       "org": "富士宮市",
       "city": "富士宮市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.fujinomiya.lg.jp/1035300000/p002588.html",
       "published": "2026-11-27",
       "deadline": "2026-12-03",
       "summary": "富士宮市生活困窮者自立相談支援事業委託業務の公募型プロポーザルを実施します。 富士宮市生活困窮者自立相談支援事業委託業務 事業の目的 生活困窮者が抱える多様で複合的な問題について、生活困窮者及び生活困窮者の家族その他の関係者からの相談に応じ、本人の状態に応じた包括的かつ継続的な相談支援等を実施し、並びに関係機関との連絡調整を行うとともに、富士宮市における地域課題を把握し、制度横断的な支援体制を構築することにより、生活困窮者の自立の促進を…",
       "closed": false,
-      "firstSeen": "2026-11-28"
+      "firstSeen": "2026-11-28",
+      "budget": 73315000,
+      "budgetLabel": "上限金額",
+      "region": "",
+      "qual": false,
+      "enriched": true
     },
     {
       "id": "city:city.fujinomiya.lg.jp/1035300000/p002589.html",
@@ -63,14 +80,21 @@
       "org": "富士宮市",
       "city": "富士宮市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.fujinomiya.lg.jp/1035300000/p002589.html",
       "published": "2026-11-27",
       "deadline": "2026-12-03",
       "summary": "富士宮市生活困窮者就労準備支援事業委託業務の公募型プロポーザルを実施します。 富士宮市生活困窮者就労準備支援事業委託業務 事業の目的 本事業は、就労に必要な実践的な知識・技能等が不足しているだけではなく、複合的な課題があり、生活リズムが崩れている、社会との関わりに不安を抱えている、就労意欲が低下している等の理由で就労に向けた準備が整っていない生活困窮者に対して、一般就労に向けた準備としての基礎能力の形成からの支援を、計画的かつ一貫して実…",
       "closed": false,
-      "firstSeen": "2026-11-28"
+      "firstSeen": "2026-11-28",
+      "budget": 57453000,
+      "budgetLabel": "上限金額",
+      "region": "",
+      "qual": false,
+      "enriched": true
     },
     {
       "id": "city:city.fujinomiya.lg.jp/1035300000/p002590.html",
@@ -79,14 +103,21 @@
       "org": "富士宮市",
       "city": "富士宮市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.fujinomiya.lg.jp/1035300000/p002590.html",
       "published": "2026-11-27",
       "deadline": "2026-12-03",
       "summary": "富士宮市生活困窮者子どもの学習・生活支援事業委託業務の公募型プロポーザルを実施します。 富士宮市生活困窮者子どもの学習・生活支援事業委託業務 事業の目的 本事業は、生活困窮世帯の子どもたちが健やかに育成される環境を整備するため、学習支援、保護者も含めた生活習慣・育成環境の改善及び子どもへの居場所の提供等の取組を推進することを目的とする。 事業の概要 (1)業務名:富士宮市生活困窮者子どもの学習・生活支援事業委託業務 (2)事業内容:別添…",
       "closed": false,
-      "firstSeen": "2026-11-28"
+      "firstSeen": "2026-11-28",
+      "budget": 41085000,
+      "budgetLabel": "上限金額",
+      "region": "",
+      "qual": false,
+      "enriched": true
     },
     {
       "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1017191.html",
@@ -95,14 +126,21 @@
       "org": "磐田市",
       "city": "磐田市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1017191.html",
       "published": "2026-11-27",
-      "deadline": "",
+      "deadline": "2027-01-12",
       "summary": "ページ番号 1017191 令和9年度磐田市立磐田北保育園及び二之宮こども園給食調理等業務委託事業者を募集します 磐田市立磐田北保育園及び二之宮こども園の給食調理、洗浄、運搬等の業務委託に際し、委託事業者を公募型簡易プロポーザル方式により募集します。 業務名 令和9年度磐田市立磐田北保育園及び二之宮こども園給食調理等業務委託 選定方法 公募型簡易プロポーザル 募集期間 令和8年11月27日(金曜)~令和8年12月28日(月曜)午後5時 …",
       "closed": false,
-      "firstSeen": "2026-11-28"
+      "firstSeen": "2026-11-28",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": false,
+      "enriched": true
     },
     {
       "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/kyuyo/index.htm",
@@ -111,14 +149,21 @@
       "org": "沼津市",
       "city": "沼津市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/kyuyo/index.htm",
       "published": "2026-11-27",
       "deadline": "2026-12-11",
       "summary": "の実施について 2026年11月27日更新 本業務は、職員給与支給事務等を外部化し、業務の効率化および人員削減を図ることを目的としています。 当該業務の遂行には、正確かつ円滑に処理するための十分な経験と専門性が求められます。そこで、個人情報保護に関する厳格なセキュリティ対策、安全かつ効率的な業務体制の構築、および委託開始に向けた円滑な移行等について質の高い提案を求め、それらを総合的に評価・検討した上で、プロポーザル方式により契約候補者を…",
       "closed": false,
-      "firstSeen": "2026-11-27"
+      "firstSeen": "2026-11-27",
+      "budget": 7084132,
+      "budgetLabel": "提案限度額",
+      "region": "沼津市内に本社",
+      "qual": true,
+      "enriched": true
     },
     {
       "id": "city:pref.shizuoka.jp/kensei/senkyo/1086869.html",
@@ -175,14 +220,21 @@
       "org": "熱海市",
       "city": "熱海市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.atami.lg.jp/jigyosha/nyusatsu/1001735/1019212.html",
       "published": "2026-11-26",
-      "deadline": "",
+      "deadline": "2026-12-10",
       "summary": "ページ番号1019212 熱海市家計改善支援事業にかかる公募型プロポーザルの実施 概要 家計収支の均衡がとれていないなど、家計に課題を抱える生活困窮者や世帯の自立に向けて家計に関する課題を抱える被保護世帯からの相談に応じ、相談者とともに家計の状況を明らかにして生活の再生に向けた意欲を引き出した上で、家計改善の視点から必要な情報提供や専門的な助言・指導を行うため、業務全般に関する豊富な経験や知識、実績、企画力を有し、必要な支援を提供できる…",
       "closed": false,
-      "firstSeen": "2026-11-26"
+      "firstSeen": "2026-11-26",
+      "budget": 9000000,
+      "budgetLabel": "上限額",
+      "region": "",
+      "qual": true,
+      "enriched": true
     },
     {
       "id": "city:city.gotemba.lg.jp/bid/bid-1/bid-1-1/5413.html",
@@ -246,14 +298,21 @@
       "org": "静岡市",
       "city": "静岡市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.shizuoka.lg.jp/s5423/s015387.html",
       "published": "2026-11-25",
       "deadline": "2026-12-08",
       "summary": "静岡市清水ナショナルトレーニングセンター(以下「清水ナショナルトレーニングセンター」という。)の管理運営は、指定管理者制度を適用しています。民間の企業・団体、または団体で構成されるグループからの申請(企画・提案)を受け、より優れた提案を行った企業・団体、またはグループを指定管理者として指定します。 募集要項(PDF:2,323KB) をよくお読みの上、ご応募ください。 指定管理者募集概要 業務名 清水ナショナルトレーニングセンター指定管…",
       "closed": false,
-      "firstSeen": "2026-11-26"
+      "firstSeen": "2026-11-26",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": false,
+      "enriched": true
     },
     {
       "id": "city:city.fujieda.shizuoka.jp/soshiki/somu/keiyakukensa/gyomu/2/nyusatukoukoku-itaku/28182.html",
@@ -310,14 +369,21 @@
       "org": "掛川市",
       "city": "掛川市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/1211120.html",
       "published": "2026-11-24",
-      "deadline": "",
+      "deadline": "2026-11-30",
       "summary": "くらし・行政情報 お問い合わせ 防災・災害情報 くらし・手続き 戸籍・住民票・印鑑・マイナンバーカード等 防災 国民年金 国民健康保険 税金 住まい・土地 ごみ・リサイクル 水道 下水道・浄化槽 交通 防犯・交通安全 環境 公園・みどり 市民参加・市民活動 相談窓口 ペット・動物 移住・定住情報 消防 手のひら市役所 子育て・教育 妊娠・出産 子どもの手当・助成 小・中学校 子育て・教育支援 子育て・教育施設 青少年健全育成 講座・教室…",
       "closed": false,
-      "firstSeen": "2026-11-26"
+      "firstSeen": "2026-11-26",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": false,
+      "enriched": true
     },
     {
       "id": "city:city.shizuoka.lg.jp/s2934/s013145.html",
@@ -482,14 +548,21 @@
       "org": "掛川市",
       "city": "掛川市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/1154541.html",
       "published": "2026-11-18",
       "deadline": "",
       "summary": "くらし・行政情報 お問い合わせ 防災・災害情報 くらし・手続き 戸籍・住民票・印鑑・マイナンバーカード等 防災 国民年金 国民健康保険 税金 住まい・土地 ごみ・リサイクル 水道 下水道・浄化槽 交通 防犯・交通安全 環境 公園・みどり 市民参加・市民活動 相談窓口 ペット・動物 移住・定住情報 消防 手のひら市役所 子育て・教育 妊娠・出産 子どもの手当・助成 小・中学校 子育て・教育支援 子育て・教育施設 青少年健全育成 講座・教室…",
       "closed": false,
-      "firstSeen": "2026-11-26"
+      "firstSeen": "2026-11-26",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": false,
+      "enriched": true
     },
     {
       "id": "city:city.mishima.shizuoka.jp/page/39062.html",
@@ -593,14 +666,21 @@
       "org": "静岡市",
       "city": "静岡市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.shizuoka.lg.jp/s5783/s013093.html",
       "published": "2026-11-13",
       "deadline": "2026-12-04",
       "summary": "市では、旧蒲原保健福祉センター及び旧長田保健福祉センターを活用し、天候に左右されずに安心して遊べる「屋内型こどもの遊び場」の整備を進めています。 旧長田保健福祉センターを活用した屋内型こどもの遊び場の整備の実施にあたり、公募型プロポーザル方式にて事業者の募集を行います。 質問に対する回答(2026年10月30日) 質問・回答一覧(PDF:5,934KB) 参考資料_アスベスト試験成績表(PDF:2,821KB) 訂正済み資料 指定管理業…",
       "closed": false,
-      "firstSeen": "2026-11-26"
+      "firstSeen": "2026-11-26",
+      "budget": 136428000,
+      "budgetLabel": "提案上限額",
+      "region": "・静岡市内に営業所",
+      "qual": true,
+      "enriched": true
     },
     {
       "id": "city:city.shizuoka.lg.jp/s6725/s013246.html",
@@ -609,14 +689,21 @@
       "org": "静岡市",
       "city": "静岡市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.shizuoka.lg.jp/s6725/s013246.html",
       "published": "2026-11-13",
       "deadline": "2026-12-02",
       "summary": "静岡市では、特別史跡登呂遺跡と一体化した博物館として、静岡市立登呂博物館を設置、運営しています。 本プロポーザルでは、博物館内に設置するミュージアムショップを運営するのにふさわしい事業者を募集・選定します。 質問の回答 質問はありませんでした。 募集概要 業務名 静岡市立登呂博物館ミュージアムショップ運営業務 募集要項 令和9年度静岡市立登呂博物館ミュージアムショップ運営業務公募型プロポーザル実施要項(PDF:192KB) のとおり 業…",
       "closed": false,
-      "firstSeen": "2026-11-26"
+      "firstSeen": "2026-11-26",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": false,
+      "enriched": true
     },
     {
       "id": "city:city.shizuoka.lg.jp/s8937/s012509.html",
@@ -738,22 +825,6 @@
       "firstSeen": "2026-11-26"
     },
     {
-      "id": "city:city.hamamatsu.shizuoka.jp/simink/bid/hakasaiseibipuropo.html",
-      "source": "浜松市HP",
-      "title": "令和8年度浜松市市営墓園・墓地再整備計画策定及び基本設計業務(公募型プロポーザル)",
-      "org": "浜松市",
-      "city": "浜松市",
-      "kind": "",
-      "tags": [],
-      "proposal": true,
-      "url": "https://www.city.hamamatsu.shizuoka.jp/simink/bid/hakasaiseibipuropo.html",
-      "published": "2026-11-06",
-      "deadline": "",
-      "summary": "業務委託名 令和8年度浜松市市営墓園・墓地再整備計画策定及び基本設計業務 業務委託の場所 浜松市ほか 業務内容 「業務説明資料」のとおり 履行期間 契約締結日から令和10年3月10日まで スケジュール 1.参加意向申出書受付期間 令和8年11月2日(月曜日)から令和8年11月13日(金曜日)午後3時 2.質問書受付期間 令和8年11月2日(月曜日)から令和8年11月13日(金曜日)午後3時 3.参加資格確認結果通知書交付日 令和8年11…",
-      "closed": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
       "id": "city:city.izu.shizuoka.jp/shigoto_sangyo/1/2/6983.html",
       "source": "伊豆市HP",
       "title": "制限付き一般競争入札公告(11月6日公告 電子入札案件)",
@@ -776,14 +847,21 @@
       "org": "伊豆の国市",
       "city": "伊豆の国市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.izunokuni.shizuoka.jp/kankikaku/kasogyomupuropo.html",
       "published": "2026-11-06",
       "deadline": "2026-12-18",
       "summary": "の実施 令和9年度から令和11年度までの「伊豆の国市斎場火葬業務」を実施するため、事業者を公募型プロポーザル方式により募集します。 発注者 伊豆の国市 業務名 伊豆の国市斎場火葬業務 事業概要 伊豆の国市斎場における、次の業務一式 火葬業務 遺体保管業務 ペット火葬業務(合同・個別の選択制) 火葬炉及びペット炉設備の日常点検業務 報告業務 火葬等に関する施設の保全管理業務 その他施設の保全管理業務 期間 令和9年4月1日から令和12年3…",
       "closed": false,
-      "firstSeen": "2026-11-26"
+      "firstSeen": "2026-11-26",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": true,
+      "enriched": true
     },
     {
       "id": "city:city.hamamatsu.shizuoka.jp/sports/sports/arenapuropo.html",
@@ -792,14 +870,21 @@
       "org": "浜松市",
       "city": "浜松市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.hamamatsu.shizuoka.jp/sports/sports/arenapuropo.html",
       "published": "2026-11-05",
       "deadline": "2026-12-01",
       "summary": "業務委託名 浜松アリーナリニューアル整備基本計画策定業務 業務委託の場所 浜松市内 業務内容 業務説明資料のとおり 業務期間 契約締結日から令和10年1月31日まで スケジュール 公告 浜松市公告第583号:令和8年11月5日(木曜日) 参加資格確認申請書の提出期限 令和8年11月18日(水曜日)午後5時 参加資格確認結果通知書の交付 令和8年12月1日(火曜日)までに交付 質疑応答書の提出期限 令和8年11月18日(水曜日)午後5時 …",
       "closed": false,
-      "firstSeen": "2026-11-26"
+      "firstSeen": "2026-11-26",
+      "budget": 89397000,
+      "budgetLabel": "上限金額",
+      "region": "*浜松市内に本店",
+      "qual": false,
+      "enriched": true
     },
     {
       "id": "city:city.shizuoka.lg.jp/s4852/s013886.html",
@@ -808,14 +893,21 @@
       "org": "静岡市",
       "city": "静岡市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.shizuoka.lg.jp/s4852/s013886.html",
       "published": "2026-11-05",
       "deadline": "2026-12-07",
       "summary": "静岡市東海道広重美術館及び静岡市由比本陣施設の管理運営は、指定管理者制度を適用しています。民間の企業・団体、または団体で構成されるグループからの申請(企画・提案)を受け、より優れた提案を行った企業・団体、またはグループを指定管理者として指定し、管理・運営をお任せします。 募集要項(PDF:479KB) をよくお読みの上、ご応募ください。 (注記)令和8(2026)年10月29日 募集要項について一部修正しました。 事業概要 業務名 静岡…",
       "closed": false,
-      "firstSeen": "2026-11-26"
+      "firstSeen": "2026-11-26",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "市内に事業所",
+      "qual": false,
+      "enriched": true
     },
     {
       "id": "city:town.nagaizumi.lg.jp/soshiki/kikaku/11/12292.html",
@@ -988,22 +1080,6 @@
       "enriched": true
     },
     {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/hoiku_kodomoen.html",
-      "source": "焼津市HP",
-      "title": "令和8年度焼津市認定こども園事業者の募集",
-      "org": "焼津市",
-      "city": "焼津市",
-      "kind": "",
-      "tags": [],
-      "proposal": true,
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/hoiku_kodomoen.html",
-      "published": "2026-10-26",
-      "deadline": "",
-      "summary": "ページ内メニュー 質疑回答書 本プロポーザルに対する質問への回答を以下に掲載します。 質疑回答書(PDF:47KB) (別ウインドウで開きます) 公告 令和8年度焼津市認定こども園事業者の募集について、次のとおり公告します。 公告(PDF:18KB) (別ウインドウで開きます) 募集の概要 募集内容 焼津市では、増加する多様な地域の保育ニーズに対応するため、2025年(令和7年)3月に策定した「焼津市こども・若者スマイルプラン」に基づい…",
-      "closed": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
       "id": "kkj:c2hpenVva2EvaXdhdGFfY2l0eS8yMDI2LzIwMjYxMDI2XzAyMTA2Cg==",
       "source": "官公需ポータル",
       "title": "令和8年度 磐田市課税原票管理システムサーバ関連機器賃貸借 制限付一般競争入札",
@@ -1033,14 +1109,21 @@
       "org": "静岡市",
       "city": "静岡市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.shizuoka.lg.jp/s6925/s013102.html",
       "published": "2026-10-23",
       "deadline": "",
       "summary": "募集要項の公表(2026年9月11日) 募集要項を以下のとおり公表します。 募集要項(PDF:1,009KB) 様式集(1~11、13~20)(ワード:60KB) 様式12(エクセル:21KB) 事業イメージ(PDF:267KB) 契約書等(資料2~7)(PDF:493KB) 東静岡地区まちづくり基本構想(本編)(PDF:5,509KB) 静岡市アリーナ基本計画(PDF:3,374KB) 静岡市アリーナ事業者提案概要(PDF:1,093…",
       "closed": false,
-      "firstSeen": "2026-11-26"
+      "firstSeen": "2026-11-26",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": false,
+      "enriched": true
     },
     {
       "id": "city:hellonavi.jp/business/news/402",
@@ -1072,14 +1155,21 @@
       "org": "焼津市",
       "city": "焼津市",
       "kind": "",
-      "tags": [],
+      "tags": [
+        "その他"
+      ],
       "proposal": true,
       "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/p-80064.html",
       "published": "2026-10-21",
       "deadline": "",
       "summary": "公園のにぎわいの創出と魅力ある公園づくりの一環として、公園利用者に飲食物や物品を販売提供していただけるキッチンカー等による臨時売店の出店者を募集します。 ページ内メニュー 出店場所 焼津市が管理する市内の公園、緑地(大井川河川敷運動公園を除く)。出店していただく公園は申込者の希望箇所としますが、公園施設の状況等によりお断りする場合があります。 都市公園一覧表 販売可能物品 食品衛生法の規定に基づく営業許可の範囲内の飲食物(酒類は除く) …",
       "closed": false,
-      "firstSeen": "2026-11-26"
+      "firstSeen": "2026-11-26",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": false,
+      "enriched": true
     },
     {
       "id": "kkj:c2VhcmNoL3BfcG9ydGFsLzIwMjYvMTAvMjAyNjEwMjFfODA2NDgK",
