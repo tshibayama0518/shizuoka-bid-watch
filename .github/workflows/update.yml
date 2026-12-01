@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '30 21 * * *'   # 毎日 6:30 (日本時間)
   workflow_dispatch:         # Actions 画面から手動実行も可能
+    inputs:
+      send_mail:
+        description: 'まとめメールも送る（Gmail設定時。通常の手動実行では送らない）'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -46,12 +51,27 @@ jobs:
             git push
           fi
 
-      - name: 毎朝のまとめをメールで知らせる（GitHub Issue を作ると持ち主にメールが届く）
+      - name: 毎朝のまとめをメールで知らせる（Gmail。未設定・失敗時は GitHub Issue 経由で持ち主に届く）
         env:
           GH_TOKEN: ${{ github.token }}
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          SEND_NOW: ${{ github.event_name == 'schedule' || inputs.send_mail == true }}
         run: |
           n=$(python3 scripts/daily_mail.py docs/data.json)
           echo "新着: $n 件"
+          if [ -n "$MAIL_USERNAME" ]; then
+            # Gmail は毎朝の定期実行（または「まとめメールも送る」を付けた手動実行）でだけ送る
+            if [ "$SEND_NOW" != "true" ]; then
+              echo "手動実行のためメールは送りません"
+              exit 0
+            fi
+            if python3 scripts/send_mail.py; then
+              exit 0
+            fi
+            echo "Gmail での送信に失敗したため、GitHub の通知メールに切り替えます"
+          fi
           title=$(cat mail_title.txt)
           today=$(TZ=Asia/Tokyo date +%F)
           # 1日1通まで（手動で再実行した日は送らない）
