@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-01T07:30:23+09:00",
+  "updatedAt": "2026-12-01T14:47:22+09:00",
   "results": [
+    {
+      "id": "city:city.shizuoka.lg.jp/s6925/s013105.html",
+      "title": "公募型プロポーザル「旧由比庁舎売払いに係る民間活用事業者募集」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/s6925/s013105.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "いなば食品株式会社",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-12-01",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
     {
       "id": "city:hellonavi.jp/business/news/358",
       "title": "令和8年度旅行需要の平準化に向けたデータを活用した分析・施策立案事業 公募型企画提案の選定結果",
@@ -17,6 +34,23 @@
       "resultDate": "2026-11-30",
       "foundIn": "ページ",
       "recordedAt": "2026-11-30"
+    },
+    {
+      "id": "city:city.susono.shizuoka.jp/jigyosha/22249.html",
+      "title": "裾野市水道料金等徴収業務委託公募型プロポーザルの実施",
+      "org": "裾野市",
+      "source": "裾野市HP",
+      "url": "https://www.city.susono.shizuoka.jp/jigyosha/22249.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "ヴェオリア・ジェネッツ株式会社",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-11-30",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
     },
     {
       "id": "city:city.makinohara.shizuoka.jp/soshiki/9/62935.html",
@@ -86,6 +120,23 @@
       "resultDate": "2026-11-02",
       "foundIn": "ページ",
       "recordedAt": "2026-11-26"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s6725/s013237.html",
+      "title": "公募型プロポーザル「登呂遺跡駐車場管理運営業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/s6725/s013237.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "タイムズ24株式会社",
+      "score": "326/400点",
+      "amount": "",
+      "resultDate": "2026-10-20",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
     },
     {
       "id": "city:city.susono.shizuoka.jp/jigyosha/22494.html",
@@ -259,6 +310,40 @@
       "recordedAt": "2026-11-26"
     },
     {
+      "id": "city:city.fuji.shizuoka.jp/1015400000/p007742.html",
+      "title": "富士市スポーツ施設個別施設計画策定支援業務委託 公募型プロポーザルの実施結果について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "url": "https://www.city.fuji.shizuoka.jp/1015400000/p007742.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社パブリック・マネジメント・コンサルティング",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-09-04",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016895.html",
+      "title": "令和8年度 はまぼう学府小中一体校等整備基本構想・基本計画策定業務受注者選定プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016895.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社地域計画建築研究所",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-09-04",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
       "id": "city:city.shizuoka.lg.jp/s8937/s012506.html",
       "title": "公募型プロポーザル「清水森林公園再整備民間活力導入可能性調査及び用地測量業務」の参加者募集",
       "org": "静岡市",
@@ -310,6 +395,40 @@
       "recordedAt": "2026-11-26"
     },
     {
+      "id": "city:city.izu.shizuoka.jp/shigoto_sangyo/1/3/6863.html",
+      "title": "伊豆市包括施設管理業務委託に係る公募型プロポーザルの実施について",
+      "org": "伊豆市",
+      "source": "伊豆市HP",
+      "url": "https://www.city.izu.shizuoka.jp/shigoto_sangyo/1/3/6863.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社JM",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-08-31",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "id": "city:city.fujinomiya.lg.jp/3010100000/p004170.html",
+      "title": "令和8年度富士宮市立小中学校屋内運動場空調設備設置事業(設計施工一括発注方式) 公募型プロポーザル",
+      "org": "富士宮市",
+      "source": "富士宮市HP",
+      "url": "https://www.city.fujinomiya.lg.jp/3010100000/p004170.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "静岡ガス・エンジニアリング株式会社",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-08-31",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
       "id": "city:city.fuji.shizuoka.jp/1035050000/p007747.html",
       "title": "富士市富士山フロント工業団地第3期整備事業包括業務 公募型プロポーザルの審査結果について",
       "org": "富士市",
@@ -327,23 +446,6 @@
       "recordedAt": "2026-11-30"
     },
     {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016868.html",
-      "title": "令和8年度 磐田市竜洋海洋公園再整備基本構想策定支援業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016868.html",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "winner": "株式会社オリエンタルコンサルタンツ静岡事務所",
-      "score": "",
-      "amount": "",
-      "resultDate": "2026-08-27",
-      "foundIn": "ページ",
-      "recordedAt": "2026-12-01"
-    },
-    {
       "id": "city:city.shizuoka.lg.jp/s6925/s013100.html",
       "title": "公募型プロポーザル「清水駅東口地区新スタジアム実現可能性調査業務」",
       "org": "静岡市",
@@ -354,6 +456,23 @@
       ],
       "proposal": true,
       "winner": "ボストン・コンサルティング・グループ合同会社",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-08-27",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016868.html",
+      "title": "令和8年度 磐田市竜洋海洋公園再整備基本構想策定支援業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016868.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社オリエンタルコンサルタンツ静岡事務所",
       "score": "",
       "amount": "",
       "resultDate": "2026-08-27",
@@ -463,23 +582,6 @@
       "recordedAt": "2026-11-30"
     },
     {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/kigyomind/index.htm",
-      "title": "令和8年度 沼津市中高校生向け起業マインド創出事業開催業務委託に係る公募型プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/kigyomind/index.htm",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "winner": "株式会社LearnMore",
-      "score": "",
-      "amount": "875,776円",
-      "resultDate": "2026-08-06",
-      "foundIn": "ページ",
-      "recordedAt": "2026-11-26"
-    },
-    {
       "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/2026.html",
       "title": "令和8年度焼津市子育て支援プロモーション事業(しずおか中部連携事業)業務委託に関する公募型プロポーザル",
       "org": "焼津市",
@@ -492,6 +594,23 @@
       "winner": "良い広告株式会社",
       "score": "",
       "amount": "",
+      "resultDate": "2026-08-06",
+      "foundIn": "ページ",
+      "recordedAt": "2026-11-26"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/kigyomind/index.htm",
+      "title": "令和8年度 沼津市中高校生向け起業マインド創出事業開催業務委託に係る公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/kigyomind/index.htm",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": true,
+      "winner": "株式会社LearnMore",
+      "score": "",
+      "amount": "875,776円",
       "resultDate": "2026-08-06",
       "foundIn": "ページ",
       "recordedAt": "2026-11-26"
@@ -599,6 +718,40 @@
       "recordedAt": "2026-12-01"
     },
     {
+      "id": "city:city.fuji.shizuoka.jp/1040200000/p006842.html",
+      "title": "都市公園民間活力導入可能性調査業務委託プロポーザル募集について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "url": "https://www.city.fuji.shizuoka.jp/1040200000/p006842.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "八千代エンジニヤリング株式会社",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-07-28",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/koukyokukan/index.htm",
+      "title": "令和8年度 沼津市まちなか公共空間活用等促進業務委託に係るプロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/koukyokukan/index.htm",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社 サルトコラボレイティヴ",
+      "score": "",
+      "amount": "13,750,000円",
+      "resultDate": "2026-07-24",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
       "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/p-80085.html",
       "title": "「Out of KidZania in やいづ 2026」開催業務委託に関する公募型プロポーザルの実施",
       "org": "焼津市",
@@ -702,6 +855,40 @@
       "recordedAt": "2026-11-26"
     },
     {
+      "id": "city:city.fuji.shizuoka.jp/1035050000/p007750.html",
+      "title": "田子の浦港イルミネーション事業業務委託公募型プロポーザルの実施結果について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "url": "https://www.city.fuji.shizuoka.jp/1035050000/p007750.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社シード",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-07-13",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015517.html",
+      "title": "令和8年度磐田市職員健康の日業務に係るプロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015517.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社イースリー",
+      "score": "362/400点",
+      "amount": "",
+      "resultDate": "2026-07-10",
+      "foundIn": "ページ",
+      "recordedAt": "2026-11-30"
+    },
+    {
       "id": "city:city.fuji.shizuoka.jp/1020070000/p005502.html",
       "title": "富士市困難な問題を抱える女性支援及びDV対策基本計画策定業務委託公募型プロポーザルの実施結果について",
       "org": "富士市",
@@ -736,23 +923,6 @@
       "recordedAt": "2026-11-26"
     },
     {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015517.html",
-      "title": "令和8年度磐田市職員健康の日業務に係るプロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015517.html",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "winner": "株式会社イースリー",
-      "score": "362/400点",
-      "amount": "",
-      "resultDate": "2026-07-10",
-      "foundIn": "ページ",
-      "recordedAt": "2026-11-30"
-    },
-    {
       "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016719.html",
       "title": "令和8年度磐田市森林整備方針策定支援業務委託に係るプロポーザルの審査結果",
       "org": "磐田市",
@@ -768,23 +938,6 @@
       "resultDate": "2026-07-06",
       "foundIn": "ページ",
       "recordedAt": "2026-11-30"
-    },
-    {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016725.html",
-      "title": "磐田市立東部小学校給食調理等業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016725.html",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "winner": "株式会社 ジーエスエフ",
-      "score": "521/700点",
-      "amount": "",
-      "resultDate": "2026-07-03",
-      "foundIn": "ページ",
-      "recordedAt": "2026-12-01"
     },
     {
       "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016727.html",
@@ -821,6 +974,23 @@
       "recordedAt": "2026-11-30"
     },
     {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016725.html",
+      "title": "磐田市立東部小学校給食調理等業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016725.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社 ジーエスエフ",
+      "score": "521/700点",
+      "amount": "",
+      "resultDate": "2026-07-03",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
       "id": "city:city.atami.lg.jp/jigyosha/nyusatsu/1001735/1018602.html",
       "title": "熱海市終活あんしんサポート事業にかかる公募型プロポーザルの実施",
       "org": "熱海市",
@@ -836,6 +1006,23 @@
       "resultDate": "2026-07-02",
       "foundIn": "ページ",
       "recordedAt": "2026-11-30"
+    },
+    {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016680.html",
+      "title": "令和8年度磐田市産業用地開発可能性基本調査業務委託に係るプロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016680.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "不二総合コンサルタント株式会社",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-07-02",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
     },
     {
       "id": "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/6359.html",
@@ -889,23 +1076,6 @@
       "recordedAt": "2026-11-30"
     },
     {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00047.html",
-      "title": "令和8年度焼津市地域事業者デジタル活用支援業務委託に関する公募型プロポーザル",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00047.html",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "winner": "株式会社サンロフト",
-      "score": "",
-      "amount": "",
-      "resultDate": "2026-06-25",
-      "foundIn": "ページ",
-      "recordedAt": "2026-11-26"
-    },
-    {
       "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016631.html",
       "title": "磐田市生成AIチャットボット導入・運用業務に係るプロポーザルの審査結果",
       "org": "磐田市",
@@ -916,6 +1086,23 @@
       ],
       "proposal": true,
       "winner": "SDT株式会社",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-06-25",
+      "foundIn": "ページ",
+      "recordedAt": "2026-11-26"
+    },
+    {
+      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00047.html",
+      "title": "令和8年度焼津市地域事業者デジタル活用支援業務委託に関する公募型プロポーザル",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00047.html",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "winner": "株式会社サンロフト",
       "score": "",
       "amount": "",
       "resultDate": "2026-06-25",
@@ -940,23 +1127,6 @@
       "recordedAt": "2026-11-26"
     },
     {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/ashitaka_choriba/index.htm",
-      "title": "沼津市立愛鷹小学校共同調理場給食調理等業務委託に係る公募型プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/ashitaka_choriba/index.htm",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "winner": "シダックス大新東ヒューマンサービス株式会社",
-      "score": "",
-      "amount": "154,440,000円",
-      "resultDate": "2026-06-22",
-      "foundIn": "ページ",
-      "recordedAt": "2026-12-01"
-    },
-    {
       "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/gyoumuryou-chousa.html",
       "title": "焼津市業務量等調査業務委託に関する公募型プロポーザル",
       "org": "焼津市",
@@ -969,6 +1139,23 @@
       "winner": "コニカミノルタ株式会社",
       "score": "",
       "amount": "",
+      "resultDate": "2026-06-22",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/ashitaka_choriba/index.htm",
+      "title": "沼津市立愛鷹小学校共同調理場給食調理等業務委託に係る公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/ashitaka_choriba/index.htm",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "シダックス大新東ヒューマンサービス株式会社",
+      "score": "",
+      "amount": "154,440,000円",
       "resultDate": "2026-06-22",
       "foundIn": "ページ",
       "recordedAt": "2026-12-01"
@@ -1025,6 +1212,23 @@
       "recordedAt": "2026-11-26"
     },
     {
+      "id": "city:city.shizuoka.lg.jp/s6925/s013090.html",
+      "title": "公募型プロポーザル「旧足久保小学校活用事業」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/s6925/s013090.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社MYプランニングス",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-06-17",
+      "foundIn": "ページ",
+      "recordedAt": "2026-11-30"
+    },
+    {
       "id": "city:city.fuji.shizuoka.jp/4005050000/p005565.html",
       "title": "(仮称)富士市立小中学校再編計画策定及び富士市学校施設長寿命化計画(個別施設計画)改定支援業務公募型プロポーザルの実施結果について",
       "org": "富士市",
@@ -1059,23 +1263,6 @@
       "recordedAt": "2026-12-01"
     },
     {
-      "id": "city:city.shizuoka.lg.jp/s6925/s013090.html",
-      "title": "公募型プロポーザル「旧足久保小学校活用事業」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/s6925/s013090.html",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "winner": "株式会社MYプランニングス",
-      "score": "",
-      "amount": "",
-      "resultDate": "2026-06-17",
-      "foundIn": "ページ",
-      "recordedAt": "2026-11-30"
-    },
-    {
       "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/deai/index.htm",
       "title": "「沼津市地域資源を活用した出会いイベント開催業務委託」に係る公募型プロポーザル",
       "org": "沼津市",
@@ -1091,6 +1278,23 @@
       "resultDate": "2026-06-15",
       "foundIn": "ページ",
       "recordedAt": "2026-11-26"
+    },
+    {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016646.html",
+      "title": "令和8年度御厨駅周辺まちづくり基礎資料作成業務に係るプロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016646.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "日本工営都市空間株式会社",
+      "score": "575/750点",
+      "amount": "",
+      "resultDate": "2026-06-12",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
     },
     {
       "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016641.html",
@@ -1179,23 +1383,6 @@
       "recordedAt": "2026-11-26"
     },
     {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/shushoku/index.htm",
-      "title": "令和8年度沼津市就職定着促進事業業務委託に係る公募型プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/shushoku/index.htm",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "winner": "株式会社就職情報センター",
-      "score": "",
-      "amount": "957,000円",
-      "resultDate": "2026-06-05",
-      "foundIn": "ページ",
-      "recordedAt": "2026-11-26"
-    },
-    {
       "id": "city:city.mishima.shizuoka.jp/page/32290.html",
       "title": "【地域ブランド高付加価値化業務委託】公募型プロポーザル審査結果について",
       "org": "三島市",
@@ -1211,6 +1398,23 @@
       "resultDate": "2026-06-05",
       "foundIn": "PDF",
       "recordedAt": "2026-12-01"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/fukugyojinzai/index.htm",
+      "title": "令和8年度沼津市複業人材活用促進事業業務委託に係る公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/fukugyojinzai/index.htm",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社協働日本",
+      "score": "",
+      "amount": "1,347,500円",
+      "resultDate": "2026-06-05",
+      "foundIn": "ページ",
+      "recordedAt": "2026-11-30"
     },
     {
       "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/chiikikouryu/index.htm",
@@ -1230,21 +1434,21 @@
       "recordedAt": "2026-11-30"
     },
     {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/fukugyojinzai/index.htm",
-      "title": "令和8年度沼津市複業人材活用促進事業業務委託に係る公募型プロポーザル",
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/shushoku/index.htm",
+      "title": "令和8年度沼津市就職定着促進事業業務委託に係る公募型プロポーザル",
       "org": "沼津市",
       "source": "沼津市HP",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/fukugyojinzai/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/shushoku/index.htm",
       "tags": [
-        "その他"
+        "イベント"
       ],
       "proposal": true,
-      "winner": "株式会社協働日本",
+      "winner": "株式会社就職情報センター",
       "score": "",
-      "amount": "1,347,500円",
+      "amount": "957,000円",
       "resultDate": "2026-06-05",
       "foundIn": "ページ",
-      "recordedAt": "2026-11-30"
+      "recordedAt": "2026-11-26"
     },
     {
       "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016344.html",
@@ -1265,23 +1469,6 @@
       "recordedAt": "2026-11-26"
     },
     {
-      "id": "city:city.shizuoka.lg.jp/s9635/s013769.html",
-      "title": "公募型プロポーザル「文化施設貸館システム構築業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/s9635/s013769.html",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "winner": "株式会社メディア・ミックス静岡",
-      "score": "390/500点",
-      "amount": "",
-      "resultDate": "2026-06-03",
-      "foundIn": "ページ",
-      "recordedAt": "2026-11-26"
-    },
-    {
       "id": "city:city.fuji.shizuoka.jp/1040050000/p007751.html",
       "title": "令和8年度富士市自動運転バス実証運行業務委託公募型プロポーザルの実施について",
       "org": "富士市",
@@ -1297,6 +1484,23 @@
       "resultDate": "2026-06-03",
       "foundIn": "ページ",
       "recordedAt": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s9635/s013769.html",
+      "title": "公募型プロポーザル「文化施設貸館システム構築業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/s9635/s013769.html",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "winner": "株式会社メディア・ミックス静岡",
+      "score": "390/500点",
+      "amount": "",
+      "resultDate": "2026-06-03",
+      "foundIn": "ページ",
+      "recordedAt": "2026-11-26"
     },
     {
       "id": "city:city.shizuoka.lg.jp/s5478/s013109.html",
@@ -1350,21 +1554,21 @@
       "recordedAt": "2026-12-01"
     },
     {
-      "id": "city:city.shizuoka.lg.jp/s3278/s012600.html",
-      "title": "公募型プロポーザル「静岡市授産製品販売促進業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/s3278/s012600.html",
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/uij/index.htm",
+      "title": "令和8年度沼津市U・I・Jターン就職推進事業業務委託に係る公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/uij/index.htm",
       "tags": [
-        "デザイン・広報・映像"
+        "その他"
       ],
       "proposal": true,
-      "winner": "一般社団法人コネクトラボ",
-      "score": "409/500点",
-      "amount": "",
+      "winner": "株式会社東海道シグマ",
+      "score": "",
+      "amount": "2,821,500円",
       "resultDate": "2026-05-25",
       "foundIn": "ページ",
-      "recordedAt": "2026-11-26"
+      "recordedAt": "2026-12-01"
     },
     {
       "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/roudoufukushi/index.htm",
@@ -1382,6 +1586,40 @@
       "resultDate": "2026-05-25",
       "foundIn": "ページ",
       "recordedAt": "2026-11-26"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s3278/s012600.html",
+      "title": "公募型プロポーザル「静岡市授産製品販売促進業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/s3278/s012600.html",
+      "tags": [
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "winner": "一般社団法人コネクトラボ",
+      "score": "409/500点",
+      "amount": "",
+      "resultDate": "2026-05-25",
+      "foundIn": "ページ",
+      "recordedAt": "2026-11-26"
+    },
+    {
+      "id": "city:city.fuji.shizuoka.jp/1050050000/p007750.html",
+      "title": "国道139号西富士道路新IC詳細設計業務委託に係る公募型プロポーザルの実施結果について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "url": "https://www.city.fuji.shizuoka.jp/1050050000/p007750.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "大日コンサルタント株式会社",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-05-22",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
     },
     {
       "id": "city:city.mishima.shizuoka.jp/page/32302.html",
@@ -1418,6 +1656,23 @@
       "recordedAt": "2026-12-01"
     },
     {
+      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00042.html",
+      "title": "令和8年度推しまち焼津推進事業業務委託に関する公募型プロポーザルの実施",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00042.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社静岡博報堂",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-05-15",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
       "id": "city:city.shizuoka.lg.jp/s4523/s013078.html",
       "title": "公募型プロポーザル「令和8年度静岡市地域福祉共生センター地域福祉推進業務」",
       "org": "静岡市",
@@ -1431,6 +1686,23 @@
       "score": "168/250点",
       "amount": "",
       "resultDate": "2026-05-12",
+      "foundIn": "ページ",
+      "recordedAt": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s6925/s013094.html",
+      "title": "公募型プロポーザル「東静岡2号調整池活用事業」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/s6925/s013094.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社ジャパンクリノ",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-05-11",
       "foundIn": "ページ",
       "recordedAt": "2026-11-30"
     },
@@ -1469,23 +1741,6 @@
       "recordedAt": "2026-12-01"
     },
     {
-      "id": "city:city.shizuoka.lg.jp/s6925/s013094.html",
-      "title": "公募型プロポーザル「東静岡2号調整池活用事業」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/s6925/s013094.html",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "winner": "株式会社ジャパンクリノ",
-      "score": "",
-      "amount": "",
-      "resultDate": "2026-05-11",
-      "foundIn": "ページ",
-      "recordedAt": "2026-11-30"
-    },
-    {
       "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/seikatsukonkyu/index.htm",
       "title": "「令和8年度沼津市生活困窮者居住支援事業業務委託」に係る公募型プロポーザル",
       "org": "沼津市",
@@ -1520,6 +1775,23 @@
       "recordedAt": "2026-11-26"
     },
     {
+      "id": "city:city.fuji.shizuoka.jp/1005050000/p007728.html",
+      "title": "富士市フィールドワーク活性化業務に係る公募型プロポーザルの実施結果について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "url": "https://www.city.fuji.shizuoka.jp/1005050000/p007728.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社静岡新聞社",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-05-01",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
       "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016397.html",
       "title": "令和8年度 旧磐田市民文化会館等跡地利活用に係る官民連携導入調査業務委託プロポーザルの審査結果",
       "org": "磐田市",
@@ -1533,23 +1805,6 @@
       "score": "",
       "amount": "",
       "resultDate": "2026-04-30",
-      "foundIn": "ページ",
-      "recordedAt": "2026-12-01"
-    },
-    {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016379.html",
-      "title": "姉妹都市マウンテンビューでの産業交流に係る海外展開支援事業業務委託に係るプロポーザルの選定結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016379.html",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "winner": "株式会社 代表者名",
-      "score": "",
-      "amount": "",
-      "resultDate": "2026-04-28",
       "foundIn": "ページ",
       "recordedAt": "2026-12-01"
     },
@@ -1569,6 +1824,23 @@
       "resultDate": "2026-04-28",
       "foundIn": "ページ",
       "recordedAt": "2026-11-26"
+    },
+    {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016379.html",
+      "title": "姉妹都市マウンテンビューでの産業交流に係る海外展開支援事業業務委託に係るプロポーザルの選定結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016379.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社 代表者名",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-04-28",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
     },
     {
       "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/madoguchi/index.htm",
@@ -1623,6 +1895,23 @@
       "recordedAt": "2026-11-26"
     },
     {
+      "id": "city:city.fuji.shizuoka.jp/1035050000/p007741.html",
+      "title": "田子の浦港のにぎわい空間における飲食施設運営業務 公募型プロポーザル参加者の募集について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "url": "https://www.city.fuji.shizuoka.jp/1035050000/p007741.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "協同組合と協定締結に向けた交渉を行い",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-04-08",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
       "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/parade.html",
       "title": "市制75周年記念パレード開催事業業務委託プロポーザル",
       "org": "焼津市",
@@ -1638,6 +1927,57 @@
       "resultDate": "2026-04-01",
       "foundIn": "ページ",
       "recordedAt": "2026-11-26"
+    },
+    {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016260.html",
+      "title": "令和8年度磐田市プレミアム付商品券発行運営業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016260.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社JTB浜松支店",
+      "score": "502/600点",
+      "amount": "",
+      "resultDate": "2026-03-24",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016258.html",
+      "title": "いわた共創イノベーション推進事業業務委託に係るプロポーザルの選定結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016258.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社 代表者名",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-03-24",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
+      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社東海道シグマ",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-03-19",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
     },
     {
       "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00041.html",
@@ -1657,23 +1997,6 @@
       "recordedAt": "2026-11-26"
     },
     {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016264.html",
-      "title": "令和8年度磐田市人口ビジョン改訂支援業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016264.html",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "winner": "株式会社ぎょうせい東京支社",
-      "score": "",
-      "amount": "",
-      "resultDate": "2026-03-19",
-      "foundIn": "ページ",
-      "recordedAt": "2026-12-01"
-    },
-    {
       "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
       "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
       "org": "磐田市",
@@ -1689,6 +2012,23 @@
       "resultDate": "2026-03-19",
       "foundIn": "ページ",
       "recordedAt": "2026-11-30"
+    },
+    {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016264.html",
+      "title": "令和8年度磐田市人口ビジョン改訂支援業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016264.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社ぎょうせい東京支社",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-03-19",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
     },
     {
       "id": "city:city.shizuoka.lg.jp/s2873/s009133.html",
@@ -1742,6 +2082,23 @@
       "recordedAt": "2026-11-26"
     },
     {
+      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/hattorike.html",
+      "title": "焼津市「浜通り服部家」利活用事業公募型プロポーザルの実施",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/hattorike.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社吉村",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-03-11",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
       "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00038.html",
       "title": "令和8年度焼津市生活困窮者自立相談支援事業等業務委託に係る公募型プロポーザルについて",
       "org": "焼津市",
@@ -1757,6 +2114,23 @@
       "resultDate": "2026-02-25",
       "foundIn": "ページ",
       "recordedAt": "2026-11-30"
+    },
+    {
+      "id": "city:city.mishima.shizuoka.jp/page/28633.html",
+      "title": "三島市子どもの学習・生活支援事業業務委託に係る公募型プロポーザルの結果について",
+      "org": "三島市",
+      "source": "三島市HP",
+      "url": "https://www.city.mishima.shizuoka.jp/page/28633.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社トライグループ",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-02-20",
+      "foundIn": "PDF",
+      "recordedAt": "2026-12-01"
     },
     {
       "id": "city:city.fuji.shizuoka.jp/1035100000/p006870.html",
@@ -1793,6 +2167,23 @@
       "recordedAt": "2026-11-26"
     },
     {
+      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00039.html",
+      "title": "令和7年度焼津市生活応援商品券発送事業業務委託に関する公募型プロポーザルの実施",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00039.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社東海道シグマ",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-01-30",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
       "id": "city:city.fuji.shizuoka.jp/1040050000/p007745.html",
       "title": "令和7年度 ICT活用乗降調査業務 公募型プロポーザルの実施結果について",
       "org": "富士市",
@@ -1808,6 +2199,23 @@
       "resultDate": "2026-01-15",
       "foundIn": "ページ",
       "recordedAt": "2026-11-26"
+    },
+    {
+      "id": "city:city.susono.shizuoka.jp/jigyosha/20973.html",
+      "title": "裾野駅西口地区賑わい拠点整備事業 市有地活用公募型プロポーザル(結果の公表)",
+      "org": "裾野市",
+      "source": "裾野市HP",
+      "url": "https://www.city.susono.shizuoka.jp/jigyosha/20973.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "アイワマネージメント株式会社",
+      "score": "",
+      "amount": "",
+      "resultDate": "2026-01-13",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
     },
     {
       "id": "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/3056.html",
@@ -1827,6 +2235,23 @@
       "recordedAt": "2026-11-30"
     },
     {
+      "id": "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/3879.html",
+      "title": "函南町立小中学校外国語指導助手派遣業務委託公募型プロポーザルの実施",
+      "org": "函南町",
+      "source": "函南町HP",
+      "url": "https://www.town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/3879.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社ボーダーリンク",
+      "score": "",
+      "amount": "",
+      "resultDate": "2025-12-26",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
       "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016036.html",
       "title": "向陽学府調理場給食調理等業務委託プロポーザルの審査結果",
       "org": "磐田市",
@@ -1840,6 +2265,23 @@
       "score": "655/800点",
       "amount": "",
       "resultDate": "2025-12-22",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "id": "city:city.fuji.shizuoka.jp/1023100000/p007688.html",
+      "title": "富士市公立教育・保育施設持続可能性確保計画策定支援業務 公募型プロポーザルの実施結果について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "url": "https://www.city.fuji.shizuoka.jp/1023100000/p007688.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社パブリック・マネジメント・コンサルティング",
+      "score": "",
+      "amount": "",
+      "resultDate": "2025-12-08",
       "foundIn": "ページ",
       "recordedAt": "2026-12-01"
     },
@@ -1942,6 +2384,23 @@
       "score": "",
       "amount": "8,910,000円",
       "resultDate": "2025-11-18",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "id": "city:city.fuji.shizuoka.jp/1005050000/p007719.html",
+      "title": "新富士駅南口周辺都市機能形成基本計画策定支援業務委託公募型プロポーザルの実施結果について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "url": "https://www.city.fuji.shizuoka.jp/1005050000/p007719.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "日本工営都市空間株式会社",
+      "score": "",
+      "amount": "",
+      "resultDate": "2025-11-06",
       "foundIn": "ページ",
       "recordedAt": "2026-12-01"
     },
@@ -2082,6 +2541,23 @@
       "recordedAt": "2026-11-26"
     },
     {
+      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00033.html",
+      "title": "令和7年度大井川港の物流機能強化調査検討業務委託に係る公募型プロポーザル",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00033.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "三井共同建設コンサルタント株式会社",
+      "score": "",
+      "amount": "",
+      "resultDate": "2025-07-30",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
       "id": "city:city.fuji.shizuoka.jp/1040050000/p000994.html",
       "title": "令和7年度自動運転バスの社会実装に向けた推進体制等調査・検討業務委託公募型プロポーザル実施結果",
       "org": "富士市",
@@ -2218,6 +2694,23 @@
       "recordedAt": "2026-11-26"
     },
     {
+      "id": "city:city.fuji.shizuoka.jp/1035050000/p007728.html",
+      "title": "富士山麓環境共生事業に係る公募型プロポーザル実施結果",
+      "org": "富士市",
+      "source": "富士市HP",
+      "url": "https://www.city.fuji.shizuoka.jp/1035050000/p007728.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "株式会社 NTT",
+      "score": "",
+      "amount": "",
+      "resultDate": "2025-06-27",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
       "id": "city:city.fuji.shizuoka.jp/1040250000/p005497.html",
       "title": "吉原商店街周辺ウォーカブル推進計画策定支援業務委託 公募型プロポーザルの実施結果について",
       "org": "富士市",
@@ -2269,6 +2762,23 @@
       "recordedAt": "2026-11-30"
     },
     {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015400.html",
+      "title": "磐田市学校給食費等管理システム導入・運用保守業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015400.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "日本ソフトウエアマネジメント株式会社",
+      "score": "",
+      "amount": "",
+      "resultDate": "2025-06-13",
+      "foundIn": "ページ",
+      "recordedAt": "2026-11-30"
+    },
+    {
       "id": "city:city.fuji.shizuoka.jp/1040050000/p007735.html",
       "title": "用途地域等再検証ガイドライン策定業務公募型プロポーザル実施結果",
       "org": "富士市",
@@ -2286,21 +2796,21 @@
       "recordedAt": "2026-12-01"
     },
     {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015400.html",
-      "title": "磐田市学校給食費等管理システム導入・運用保守業務委託プロポーザルの審査結果",
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015350.html",
+      "title": "令和7年度第2期磐田市スポーツ推進計画策定支援業務委託に係るプロポーザルの審査結果",
       "org": "磐田市",
       "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015400.html",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015350.html",
       "tags": [
         "その他"
       ],
       "proposal": true,
-      "winner": "日本ソフトウエアマネジメント株式会社",
-      "score": "",
+      "winner": "株式会社サーベイリサーチセンター静岡事務所",
+      "score": "378/500点",
       "amount": "",
-      "resultDate": "2025-06-13",
+      "resultDate": "2025-06-06",
       "foundIn": "ページ",
-      "recordedAt": "2026-11-30"
+      "recordedAt": "2026-12-01"
     },
     {
       "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/p-80083.html",
@@ -2389,6 +2899,23 @@
       "recordedAt": "2026-11-26"
     },
     {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014564.html",
+      "title": "磐田市地域活動支援センターI型運営業務委託に係るプロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014564.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "社会福祉法人聖隷福祉事業団",
+      "score": "",
+      "amount": "",
+      "resultDate": "2025-01-30",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
       "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014510.html",
       "title": "磐田市南部障がい者相談支援センター運営業務委託に係るプロポーザルの審査結果",
       "org": "磐田市",
@@ -2404,6 +2931,74 @@
       "resultDate": "2025-01-14",
       "foundIn": "ページ",
       "recordedAt": "2026-11-30"
+    },
+    {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014509.html",
+      "title": "磐田市障がい者相談支援センター及び虐待防止センター運営業務委託に係るプロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014509.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "社会福祉法人福浜会",
+      "score": "",
+      "amount": "",
+      "resultDate": "2025-01-14",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1009059.html",
+      "title": "磐田市成年後見支援センター運営業務委託に係るプロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1009059.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "社会福祉法人磐田市社会福祉協議会",
+      "score": "",
+      "amount": "",
+      "resultDate": "2025-01-10",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014361.html",
+      "title": "磐田市子育て支援総合センター運営業務委託に係るプロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014361.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "社会福祉法人 聖隷福祉事業団",
+      "score": "",
+      "amount": "",
+      "resultDate": "2024-11-27",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
+    },
+    {
+      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00019.html",
+      "title": "令和6年度推しまち焼津推進事業業務委託に関する公募型プロポーザルの実施について",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00019.html",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "winner": "楽天グループ株式会社",
+      "score": "",
+      "amount": "",
+      "resultDate": "2024-10-08",
+      "foundIn": "ページ",
+      "recordedAt": "2026-12-01"
     },
     {
       "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1013646.html",
@@ -2493,11 +3088,11 @@
   ],
   "watch": [
     {
-      "id": "city:city.omaezaki.shizuoka.jp/kurashi/important/11440.html",
-      "url": "https://www.city.omaezaki.shizuoka.jp/kurashi/important/11440.html",
-      "title": "「第5次御前崎市地域福祉計画業務委託」公募型プロポーザルの実施について",
-      "org": "御前崎市",
-      "source": "御前崎市HP",
+      "id": "pref:1064497",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/1047032/1064497.html",
+      "title": "令和6年度点群データ活用プロジェクトに伴う研究課題授業支援業務委託企画提案募集について",
+      "org": "静岡県",
+      "source": "静岡県HP",
       "tags": [
         "その他"
       ],
@@ -2506,322 +3101,9 @@
       "lastCheck": "2026-12-01"
     },
     {
-      "id": "pref:1082171",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukurashi/1082171.html",
-      "title": "令和8年度移住情報発信コンサルタント業務の企画提案を募集します!",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "デザイン・広報・映像"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s5783/s013084.html",
-      "url": "https://www.city.shizuoka.lg.jp/s5783/s013084.html",
-      "title": "【事業者募集】蒲原屋内遊び場整備事業に係る現地見学会の開催案内",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1009059.html",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1009059.html",
-      "title": "磐田市成年後見支援センター運営業務委託に係るプロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s7259/s013074.html",
-      "url": "https://www.city.shizuoka.lg.jp/s7259/s013074.html",
-      "title": "【選定結果の公表】公募型プロポーザル「生きづらさを抱える方のためのオンラインの居場所プラットフォーム提供等業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s6725/s013237.html",
-      "url": "https://www.city.shizuoka.lg.jp/s6725/s013237.html",
-      "title": "【選定結果の公表】公募型プロポーザル「登呂遺跡駐車場管理運営業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1015200000/p008177.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1015200000/p008177.html",
-      "title": "富士市ワンストップ総合窓口システム更新事業業務委託公募型プロポーザルの実施結果について",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.susono.shizuoka.jp/jigyosha/20973.html",
-      "url": "https://www.city.susono.shizuoka.jp/jigyosha/20973.html",
-      "title": "裾野駅西口地区賑わい拠点整備事業 市有地活用公募型プロポーザル(結果の公表)",
-      "org": "裾野市",
-      "source": "裾野市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.ito.shizuoka.jp/gyosei/shiseijoho/nyusatsukanrenjoho/14546.html",
-      "url": "https://www.city.ito.shizuoka.jp/gyosei/shiseijoho/nyusatsukanrenjoho/14546.html",
-      "title": "伊東市セミセルフレジ導入業務に係る公募型プロポーザルの実施について",
-      "org": "伊東市",
-      "source": "伊東市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/wakuwaku/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/wakuwaku/index.htm",
-      "title": "令和8年度 市民文化センターわくわくプロジェクト開催業務委託に係る公募型プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.omaezaki.shizuoka.jp/soshiki/kikakuseisaku/kokusaikoryu/11220.html",
-      "url": "https://www.city.omaezaki.shizuoka.jp/soshiki/kikakuseisaku/kokusaikoryu/11220.html",
-      "title": "令和8年度 御前崎市中学生・高校生海外研修事業業務委託の公募型プロポーザルについて",
-      "org": "御前崎市",
-      "source": "御前崎市HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s2859/s013135.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2859/s013135.html",
-      "title": "静岡おみやげアイデアコンテスト商品化検討事業者の募集について",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": false,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1035050000/p007741.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1035050000/p007741.html",
-      "title": "田子の浦港のにぎわい空間における飲食施設運営業務 公募型プロポーザル参加者の募集について",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1035050000/p007750.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1035050000/p007750.html",
-      "title": "田子の浦港イルミネーション事業業務委託公募型プロポーザルの実施結果について",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1040200000/p006842.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1040200000/p006842.html",
-      "title": "都市公園民間活力導入可能性調査業務委託プロポーザル募集について",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015350.html",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015350.html",
-      "title": "令和7年度第2期磐田市スポーツ推進計画策定支援業務委託に係るプロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "pref:1082630",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsuchiji/1082630.html",
-      "title": "静岡県統合宛名システム再構築及び運用保守業務委託に係る企画提案の募集",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s2859/s013124.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2859/s013124.html",
-      "title": "【選定結果の公表】公募型プロポーザル「スタートアップと地域の共創促進プログラム運営業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.omaezaki.shizuoka.jp/soshiki/shokokanko/oshirase/11305.html",
-      "url": "https://www.city.omaezaki.shizuoka.jp/soshiki/shokokanko/oshirase/11305.html",
-      "title": "令和8年度商工業振興事業 御前崎市サーフタウン構想策定及び推進業務委託に伴う公募型プロポーザルの審査結果について",
-      "org": "御前崎市",
-      "source": "御前崎市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.omaezaki.shizuoka.jp/kurashi/kurashi_tetsuduki/5/11079.html",
-      "url": "https://www.city.omaezaki.shizuoka.jp/kurashi/kurashi_tetsuduki/5/11079.html",
-      "title": "令和8~10年度 地域振興事業(長期継続契約)御前崎市市民協働センター運営業務委託に伴う公募型プロポーザルの実施について",
-      "org": "御前崎市",
-      "source": "御前崎市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/cyclestation/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/cyclestation/index.htm",
-      "title": "「令和8年度NUMAZUサイクルステーション静浦東管理運営業務委託」に係る公募型プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "デザイン・広報・映像"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1035050000/p007736.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1035050000/p007736.html",
-      "title": "富士市CNFプラットフォーム活動プロモーション推進事業業務委託公募型プロポーザル参加者募集について",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "Web・IT",
-        "デザイン・広報・映像"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s4395/s012601.html",
-      "url": "https://www.city.shizuoka.lg.jp/s4395/s012601.html",
-      "title": "事業者募集「ヤングケアラー支援ヘルパー派遣事業」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": false,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/koukokuji/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/koukokuji/index.htm",
-      "title": "令和8年度 史跡興国寺城跡第1期整備(伝天守台周辺)基本設計等業務委託契約候補者選定に係るプロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/hattorike.html",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/hattorike.html",
-      "title": "【終了】焼津市「浜通り服部家」利活用事業公募型プロポーザルの実施",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "pref:1085789",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1085789.html",
-      "title": "令和8年度海洋実証フィールド調査業務委託公募型企画提案募集について",
+      "id": "pref:1083645",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1083645.html",
+      "title": "令和8年度鳥獣被害実態把握調査業務委託公募型企画提案募集について(終了しました)",
       "org": "静岡県",
       "source": "静岡県HP",
       "tags": [
@@ -2829,198 +3111,16 @@
       ],
       "proposal": true,
       "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "pref:1081546",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukurashi/1081546.html",
-      "title": "令和8年度静岡まるごと移住フェア運営補助業務の企画提案を募集します!",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:city.shizuoka.lg.jp/s3278/s012608.html",
-      "url": "https://www.city.shizuoka.lg.jp/s3278/s012608.html",
-      "title": "指定管理者募集「静岡市桜の園(身体障害者福祉施設)、静岡市桜の園(重度障害者生活訓練ホーム)、静岡市桜の園城北館」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": false,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/koseki_system/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/koseki_system/index.htm",
-      "title": "沼津市戸籍システム及びコンビニ交付システム構築業務委託契約候補者選定に係る公募型プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.fujinomiya.lg.jp/3010100000/p004170.html",
-      "url": "https://www.city.fujinomiya.lg.jp/3010100000/p004170.html",
-      "title": "令和8年度富士宮市立小中学校屋内運動場空調設備設置事業(設計施工一括発注方式) 公募型プロポーザル",
-      "org": "富士宮市",
-      "source": "富士宮市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1005050000/p007732.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1005050000/p007732.html",
-      "title": "インターナショナルスクールに関する課題整理業務 公募型プロポーザルの実施について",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016258.html",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016258.html",
-      "title": "いわた共創イノベーション推進事業業務委託に係るプロポーザルの選定結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s2746/s003884.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2746/s003884.html",
-      "title": "【選定結果の公表】公募型プロポーザル「中小企業等DX支援業務(デジタル実装による業務プロセス改善支援)」",
+      "id": "city:city.shizuoka.lg.jp/s7463/s012331.html",
+      "url": "https://www.city.shizuoka.lg.jp/s7463/s012331.html",
+      "title": "【選定結果の公表】公募型プロポーザル「静岡市デジタルデバイスを活用した保健指導サービス導入業務」",
       "org": "静岡市",
       "source": "静岡市HP",
       "tags": [
         "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1035050000/p007728.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1035050000/p007728.html",
-      "title": "富士山麓環境共生事業に係る公募型プロポーザル実施結果",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/uij/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/uij/index.htm",
-      "title": "令和8年度沼津市U・I・Jターン就職推進事業業務委託に係る公募型プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014564.html",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014564.html",
-      "title": "磐田市地域活動支援センターI型運営業務委託に係るプロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1023100000/p007688.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1023100000/p007688.html",
-      "title": "富士市公立教育・保育施設持続可能性確保計画策定支援業務 公募型プロポーザルの実施結果について",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.kakegawa.shizuoka.jp/gyosei/docs/1211120.html",
-      "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/1211120.html",
-      "title": "西部ふくしあ訪問看護事業者選定に係る公募型プロポーザルの実施について",
-      "org": "掛川市",
-      "source": "掛川市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-12-01",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/3879.html",
-      "url": "https://www.town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/3879.html",
-      "title": "函南町立小中学校外国語指導助手派遣業務委託公募型プロポーザルの実施",
-      "org": "函南町",
-      "source": "函南町HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1005050000/p007728.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1005050000/p007728.html",
-      "title": "富士市フィールドワーク活性化業務に係る公募型プロポーザルの実施結果について",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.susono.shizuoka.jp/jigyosha/22019.html",
-      "url": "https://www.city.susono.shizuoka.jp/jigyosha/22019.html",
-      "title": "岩波駅周辺整備事業(賑わい施設整備) 公募型プロポーザル",
-      "org": "裾野市",
-      "source": "裾野市HP",
-      "tags": [
-        "デザイン・広報・映像"
       ],
       "proposal": true,
       "since": "2026-11-26",
@@ -3040,11 +3140,77 @@
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:city.atami.lg.jp/jigyosha/nyusatsu/1013610.html",
-      "url": "https://www.city.atami.lg.jp/jigyosha/nyusatsu/1013610.html",
-      "title": "熱海市庁舎自動販売機設置事業者募集",
-      "org": "熱海市",
-      "source": "熱海市HP",
+      "id": "pref:1084822",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsusports/1084822.html",
+      "title": "令和8年度しずおかのお茶文化体験コンテンツ創造事業(インバウンド向け商品開発)企画運営業務委託にかかる企画提案募集について",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "イベント",
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.hamamatsu.shizuoka.jp/giji/bid/koukoku.html",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/giji/bid/koukoku.html",
+      "title": "市議会用タブレット端末レンタルサービス",
+      "org": "浜松市",
+      "source": "浜松市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": false,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s4523/s013152.html",
+      "url": "https://www.city.shizuoka.lg.jp/s4523/s013152.html",
+      "title": "【選定結果の公表】公募型プロポーザル「令和8年度インクルーシブ雇用推進業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/jinji_kenshu/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/jinji_kenshu/index.htm",
+      "title": "「沼津市職員集合研修業務委託」に係る公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/illumination.html",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/illumination.html",
+      "title": "令和8年度しずおか中部連携事業(焼津市ライトアップ・イルミネーション事業)企画・運営業務委託に関する公募型プロポーザル",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.susono.shizuoka.jp/jigyosha/7218.html",
+      "url": "https://www.city.susono.shizuoka.jp/jigyosha/7218.html",
+      "title": "指定管理者公募(裾野市民文化センター、裾野市民文化センター図書室)の予定",
+      "org": "裾野市",
+      "source": "裾野市HP",
       "tags": [
         "その他"
       ],
@@ -3053,65 +3219,64 @@
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00042.html",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00042.html",
-      "title": "【終了】令和8年度推しまち焼津推進事業業務委託に関する公募型プロポーザルの実施",
-      "org": "焼津市",
-      "source": "焼津市HP",
+      "id": "city:city.shizuoka.lg.jp/s7594/s012366.html",
+      "url": "https://www.city.shizuoka.lg.jp/s7594/s012366.html",
+      "title": "【再募集】企業派遣型地域活性化起業人(システム最適化アドバイザー)の募集",
+      "org": "静岡市",
+      "source": "静岡市HP",
       "tags": [
-        "その他"
+        "Web・IT"
       ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
+      "proposal": false,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00021.html",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00021.html",
-      "title": "【終了】令和6年度焼津漁港新港地区市単独用地活用事業に関する公募型プロポーザルの実施",
-      "org": "焼津市",
-      "source": "焼津市HP",
+      "id": "pref:1082980",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsusports/1082980.html",
+      "title": "令和8年度トークン×文化資源による地域の好循環創出事業提案募集について",
+      "org": "静岡県",
+      "source": "静岡県HP",
       "tags": [
-        "その他"
+        "Web・IT"
       ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
+      "proposal": false,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:city.fuji.shizuoka.jp/1005050000/p007736.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1005050000/p007736.html",
-      "title": "第六次富士市総合計画後期基本計画冊子デザインに係る業務公募型プロポーザルの実施について",
-      "org": "富士市",
-      "source": "富士市HP",
+      "id": "city:city.shizuoka.lg.jp/s4523/s013153.html",
+      "url": "https://www.city.shizuoka.lg.jp/s4523/s013153.html",
+      "title": "【選定結果の公表】公募型プロポーザル「令和8年度高齢者デジタルポイント事業実施業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
       "tags": [
-        "デザイン・広報・映像"
+        "Web・IT"
       ],
       "proposal": true,
       "since": "2026-11-26",
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:city.fujinomiya.lg.jp/1010350000/p004146.html",
-      "url": "https://www.city.fujinomiya.lg.jp/1010350000/p004146.html",
-      "title": "富士宮市公立保育園再編計画策定業務にかかる公募プロポーザル",
-      "org": "富士宮市",
-      "source": "富士宮市HP",
+      "id": "city:city.shizuoka.lg.jp/s4852/s013878.html",
+      "url": "https://www.city.shizuoka.lg.jp/s4852/s013878.html",
+      "title": "【質問の回答を掲載しました】インバウンド観光客調査システムの導入に係る情報提供依頼(RFI)の実施",
+      "org": "静岡市",
+      "source": "静岡市HP",
       "tags": [
-        "その他"
+        "Web・IT"
       ],
-      "proposal": true,
-      "since": "2026-11-30",
+      "proposal": false,
+      "since": "2026-11-26",
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:town.nagaizumi.lg.jp/soshiki/kodomo/pal/12271.html",
-      "url": "https://www.town.nagaizumi.lg.jp/soshiki/kodomo/pal/12271.html",
-      "title": "長泉町こども交流センター運営業務委託 公募型プロポーザルについて",
-      "org": "長泉町",
-      "source": "長泉町HP",
+      "id": "pref:1082171",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukurashi/1082171.html",
+      "title": "令和8年度移住情報発信コンサルタント業務の企画提案を募集します!",
+      "org": "静岡県",
+      "source": "静岡県HP",
       "tags": [
-        "Web・IT",
         "デザイン・広報・映像"
       ],
       "proposal": true,
@@ -3133,1565 +3298,15 @@
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:city.hamamatsu.shizuoka.jp/simink/bid/hakasaiseibipuropo.html",
-      "url": "https://www.city.hamamatsu.shizuoka.jp/simink/bid/hakasaiseibipuropo.html",
-      "title": "令和8年度浜松市市営墓園・墓地再整備計画策定及び基本設計業務(公募型プロポーザル)",
-      "org": "浜松市",
-      "source": "浜松市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00019.html",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00019.html",
-      "title": "【終了】令和6年度推しまち焼津推進事業業務委託に関する公募型プロポーザルの実施について",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "pref:1082196",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsusports/1082196.html",
-      "title": "東静岡地区整備官民連携手法検討業務委託に係る企画提案募集について",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "pref:1084822",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsusports/1084822.html",
-      "title": "令和8年度しずおかのお茶文化体験コンテンツ創造事業(インバウンド向け商品開発)企画運営業務委託にかかる企画提案募集について",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "イベント",
-        "デザイン・広報・映像"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "pref:1083241",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1083241.html",
-      "title": "令和8年度静岡県セルロース循環経済国際展示会運営業務の入札公告について",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": false,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "pref:1081371",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukenkou/1081371.html",
-      "title": "静岡県地域における不登校のこどもへの切れ目ない支援事業業務委託 企画提案の募集",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.susono.shizuoka.jp/jigyosha/7218.html",
-      "url": "https://www.city.susono.shizuoka.jp/jigyosha/7218.html",
-      "title": "指定管理者公募(裾野市民文化センター、裾野市民文化センター図書室)の予定",
-      "org": "裾野市",
-      "source": "裾野市HP",
+      "id": "city:city.atami.lg.jp/jigyosha/nyusatsu/1013610.html",
+      "url": "https://www.city.atami.lg.jp/jigyosha/nyusatsu/1013610.html",
+      "title": "熱海市庁舎自動販売機設置事業者募集",
+      "org": "熱海市",
+      "source": "熱海市HP",
       "tags": [
         "その他"
       ],
       "proposal": false,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s9847/s013044.html",
-      "url": "https://www.city.shizuoka.lg.jp/s9847/s013044.html",
-      "title": "公募型プロポーザル「道の駅「(仮称)蒲原」運営事業者選定支援業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s9276/s000003.html",
-      "url": "https://www.city.shizuoka.lg.jp/s9276/s000003.html",
-      "title": "【審査結果】公募型プロポーザル「静岡市駿河区広告付窓口番号案内表示システム等導入業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "Web・IT",
-        "デザイン・広報・映像"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014361.html",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014361.html",
-      "title": "磐田市子育て支援総合センター運営業務委託に係るプロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1005330000/p008634.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1005330000/p008634.html",
-      "title": "令和8年度 富士このみスタイル地域価値創造プロジェクト支援業務委託 公募型プロポーザルによる参加希望者の募集",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00039.html",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00039.html",
-      "title": "【終了】令和7年度焼津市生活応援商品券発送事業業務委託に関する公募型プロポーザルの実施",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/shinkoutsu/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/shinkoutsu/index.htm",
-      "title": "令和8年度 沼津市西部地域新交通導入検討支援業務委託に係るプロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "pref:1077990",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/1077988/1077990.html",
-      "title": "(募集終了)令和7年度静岡県職員募集総合案内等制作業務委託 企画提案の募集",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "デザイン・広報・映像"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s7524/s013085.html",
-      "url": "https://www.city.shizuoka.lg.jp/s7524/s013085.html",
-      "title": "【選定結果の公表】公募型プロポーザル「清水港沖実海域テストベッド整備検討業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s2746/s013162.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2746/s013162.html",
-      "title": "【選定結果の公表】公募型プロポーザル「AI活用促進に向けた法人研修業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s2746/s013120.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2746/s013120.html",
-      "title": "【選定結果の公表】公募型プロポーザル「食品関連海外展開支援実施業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "pref:1082241",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1082241.html",
-      "title": "浜名湖花博2024開催記念庭園の撤去に関する業務委託の入札公告について",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": false,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.hamamatsu.shizuoka.jp/giji/bid/koukoku.html",
-      "url": "https://www.city.hamamatsu.shizuoka.jp/giji/bid/koukoku.html",
-      "title": "市議会用タブレット端末レンタルサービス",
-      "org": "浜松市",
-      "source": "浜松市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": false,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "pref:1082709",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1082709.html",
-      "title": "令和8年度次世代産業関連プロジェクトと首都圏等スタートアップとのマッチング業務委託企画提案募集のお知らせ",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1050050000/p007750.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1050050000/p007750.html",
-      "title": "国道139号西富士道路新IC詳細設計業務委託に係る公募型プロポーザルの実施結果について",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.makinohara.shizuoka.jp/soshiki/43/63416.html",
-      "url": "https://www.city.makinohara.shizuoka.jp/soshiki/43/63416.html",
-      "title": "牧之原市生成AIサービスに関する情報提供依頼書(RFI)の実施",
-      "org": "牧之原市",
-      "source": "牧之原市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": false,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.susono.shizuoka.jp/jigyosha/22249.html",
-      "url": "https://www.city.susono.shizuoka.jp/jigyosha/22249.html",
-      "title": "裾野市水道料金等徴収業務委託公募型プロポーザルの実施",
-      "org": "裾野市",
-      "source": "裾野市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s6925/s013105.html",
-      "url": "https://www.city.shizuoka.lg.jp/s6925/s013105.html",
-      "title": "公募型プロポーザル「旧由比庁舎売払いに係る民間活用事業者募集」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "pref:1082215",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsuchiji/1082215.html",
-      "title": "令和8年度静岡県外部デジタル人材確保に向けた市町伴走支援業務委託に係る企画提案の募集",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.kakegawa.shizuoka.jp/gyosei/docs/1172807.html",
-      "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/1172807.html",
-      "title": "令和8年度掛川市タレントマネジメントシステム導入支援業務委託に関する公募型プロポーザル(審査結果を掲載しました)",
-      "org": "掛川市",
-      "source": "掛川市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016895.html",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016895.html",
-      "title": "令和8年度 はまぼう学府小中一体校等整備基本構想・基本計画策定業務受注者選定プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "pref:1023732",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukenkou/1023732.html",
-      "title": "【募集終了しました】令和2年度静岡県遠隔手話システム環境整備等委託業務について、企画提案を募集します。",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/r8careplan/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/r8careplan/index.htm",
-      "title": "令和8年度 沼津市ケアプラン点検支援業務委託契約候補者選定に係るプロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016646.html",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016646.html",
-      "title": "令和8年度御厨駅周辺まちづくり基礎資料作成業務に係るプロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/koukyokukan/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/koukyokukan/index.htm",
-      "title": "令和8年度 沼津市まちなか公共空間活用等促進業務委託に係るプロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/furusatoouen/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/furusatoouen/index.htm",
-      "title": "令和8年度 沼津市ふるさと応援推進業務委託契約候補者選定に係るプロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s5423/s015369.html",
-      "url": "https://www.city.shizuoka.lg.jp/s5423/s015369.html",
-      "title": "【選定結果の公表】公募型プロポーザル「令和8年度『ユニバーサルスポーツの聖地化』に係る社会的価値の可視化及び民間リソース獲得支援業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s2746/s003724.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2746/s003724.html",
-      "title": "台湾への食品販路拡大支援事業参加事業者の募集",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": false,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "pref:1082236",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1082236.html",
-      "title": "浜名湖花博2014開催記念庭園の撤去に関する業務委託の入札公告について",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": false,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "pref:1083645",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1083645.html",
-      "title": "令和8年度鳥獣被害実態把握調査業務委託公募型企画提案募集について(終了しました)",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1015400000/p007742.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1015400000/p007742.html",
-      "title": "富士市スポーツ施設個別施設計画策定支援業務委託 公募型プロポーザルの実施結果について",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016260.html",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016260.html",
-      "title": "令和8年度磐田市プレミアム付商品券発行運営業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s4523/s013153.html",
-      "url": "https://www.city.shizuoka.lg.jp/s4523/s013153.html",
-      "title": "【選定結果の公表】公募型プロポーザル「令和8年度高齢者デジタルポイント事業実施業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "pref:1085190",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/1072932/1085190.html",
-      "title": "令和8年度リノベーションまちづくりプレイヤー育成業務企画提案募集",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1005050000/p007719.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1005050000/p007719.html",
-      "title": "新富士駅南口周辺都市機能形成基本計画策定支援業務委託公募型プロポーザルの実施結果について",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "pref:1080266",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1080266.html",
-      "title": "令和8年度第二創業促進事業業務委託の公募型企画提案募集について",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/syushokumensetsu/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/syushokumensetsu/index.htm",
-      "title": "令和8年度 沼津市・清水町合同就職面接会開催事業業務委託に係る公募型プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.kakegawa.shizuoka.jp/gyosei/docs/1004794.html",
-      "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/1004794.html",
-      "title": "小笠掛川急患診療所医療事務等業務委託に係る公募型プロポーザルの実施について(審査結果追記)",
-      "org": "掛川市",
-      "source": "掛川市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s2746/s003750.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2746/s003750.html",
-      "title": "公募型プロポーザル「『第38回日本ものづくりワールド機械要素技術展』静岡市共同出展ブースに係る設営等業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.kakegawa.shizuoka.jp/gyosei/docs/982328.html",
-      "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/982328.html",
-      "title": "自動販売機設置事業者募集(令和8年3月19日入札実施)",
-      "org": "掛川市",
-      "source": "掛川市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": false,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1030050000/p007723.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1030050000/p007723.html",
-      "title": "富士市森林墓園管理システム導入業務委託に関する制限付き一般競争入札について",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": false,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/okuyamibook/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/okuyamibook/index.htm",
-      "title": "沼津市「おくやみハンドブック」協働発行事業に係る公募型プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s4523/s013133.html",
-      "url": "https://www.city.shizuoka.lg.jp/s4523/s013133.html",
-      "title": "【選定結果の公表】公募型プロポーザル「令和8年度静岡市生活支援体制整備業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/start-up-r7.html",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/start-up-r7.html",
-      "title": "【終了】令和7年度焼津市スタートアップトライアル優良商品実証・PR及び起業家育成事業業務委託に関する公募型プロポーザルの実施",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "tags": [
-        "デザイン・広報・映像"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s2934/s013104.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2934/s013104.html",
-      "title": "【選定結果の公表】公募型プロポーザル「静岡市移住プロモーション業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "デザイン・広報・映像"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/zaitakuiryo/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/zaitakuiryo/index.htm",
-      "title": "令和8年度 沼津市在宅医療・介護連携推進事業普及啓発講演会開催業務委託契約候補者選定に係るプロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s7463/s012365.html",
-      "url": "https://www.city.shizuoka.lg.jp/s7463/s012365.html",
-      "title": "【選定結果の公表】公募型プロポーザル「第3期保健事業実施計画(データヘルス計画)及び第4期特定健康診査等実施計画中間評価報告書作成支援業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "pref:1082221",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1082221.html",
-      "title": "(募集終了)令和8年度県産品ブランド価値向上業務委託公募型企画提案募集について",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s9328/danjo/s012300.html",
-      "url": "https://www.city.shizuoka.lg.jp/s9328/danjo/s012300.html",
-      "title": "【選定結果の公表】公募型プロポーザル「静岡市女性デジタル人材育成事業」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1035250000/p007721.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1035250000/p007721.html",
-      "title": "富士ヒノキ製玩具贈呈事業業務委託その2公募型プロポーザル実施結果",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1005330000/p008633.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1005330000/p008633.html",
-      "title": "令和8年度 移住定住応援企画「富士このみスタイル」事業実施業務委託 公募型プロポーザルによる参加希望者の募集",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1040050000/p007763.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1040050000/p007763.html",
-      "title": "令和8・9年度岩松北地区デマンドタクシー運行業務委託に係る公募型プロポーザルの実施について",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.kakegawa.shizuoka.jp/gyosei/docs/985175.html",
-      "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/985175.html",
-      "title": "(仮称)サンサンファーム運営事業者公募型プロポーザル (情報を更新しました)",
-      "org": "掛川市",
-      "source": "掛川市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "pref:1083005",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsuchiji/1083005.html",
-      "title": "令和8年度AI活用推進支援業務委託に係るプロポーザルの御案内",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015710.html",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015710.html",
-      "title": "磐田市立磐田なかよしこども園及び豊田西保育園給食調理等業務委託に係る公募型簡易プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.omaezaki.shizuoka.jp/kurashi/important/11345.html",
-      "url": "https://www.city.omaezaki.shizuoka.jp/kurashi/important/11345.html",
-      "title": "「避難行動要支援者管理システム構築業務委託」公募型プロポーザルの実施について",
-      "org": "御前崎市",
-      "source": "御前崎市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/jinji_kenshu/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/jinji_kenshu/index.htm",
-      "title": "「沼津市職員集合研修業務委託」に係る公募型プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00033.html",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00033.html",
-      "title": "【終了】令和7年度大井川港の物流機能強化調査検討業務委託に係る公募型プロポーザル",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.kakegawa.shizuoka.jp/gyosei/docs/812964.html",
-      "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/812964.html",
-      "title": "掛川市役所本庁舎カフェテリア業務委託事業者選定プロポーザル",
-      "org": "掛川市",
-      "source": "掛川市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1005050000/p007724.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1005050000/p007724.html",
-      "title": "富士市フィールドワーク活性化業務 公募型プロポーザルの実施について",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s8937/okushizuoka/s013097.html",
-      "url": "https://www.city.shizuoka.lg.jp/s8937/okushizuoka/s013097.html",
-      "title": "指定管理者募集「静岡市南アルプス井川オートキャンプ場」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": false,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s4852/s013878.html",
-      "url": "https://www.city.shizuoka.lg.jp/s4852/s013878.html",
-      "title": "【質問の回答を掲載しました】インバウンド観光客調査システムの導入に係る情報提供依頼(RFI)の実施",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": false,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/jidouunten2/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/jidouunten2/index.htm",
-      "title": "令和7年度 沼津まちなか自動運転実証にかかる信号連携業務委託に係る公募型見積合せ",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s5947/s012575.html",
-      "url": "https://www.city.shizuoka.lg.jp/s5947/s012575.html",
-      "title": "【選定結果の公表】公募型プロポーザル「静岡市振込通知オンライン化業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "pref:1082564",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsuchiji/1082564.html",
-      "title": "令和8年度行政手続のDX計画策定支援業務委託に係る企画提案の募集",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00043.html",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00043.html",
-      "title": "【終了】令和8年度焼津市ふるさと住民登録制度を活用した関係人口創出事業業務委託に関する公募型プロポーザルの実施",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s9342/s012365.html",
-      "url": "https://www.city.shizuoka.lg.jp/s9342/s012365.html",
-      "title": "【選定結果の公表】公募型プロポーザル「消耗品調達システム導入及び運用・保守業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s6925/s013092.html",
-      "url": "https://www.city.shizuoka.lg.jp/s6925/s013092.html",
-      "title": "【選定結果の公表】公募型プロポーザル「旧清沢小学校活用事業」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "pref:1063490",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukurashi/1063490.html",
-      "title": "<募集終了>令和6年度 静岡県衛星画像を活用した盛土監視体制強化業務委託の企画提案を募集します!",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s4751/s012567.html",
-      "url": "https://www.city.shizuoka.lg.jp/s4751/s012567.html",
-      "title": "【選定結果の公表】公募型プロポーザル「青葉シンボルロード再整備基本設計業務」公募型プロポーザル「青葉シンボルロード再整備基本設計業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "pref:1082980",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsusports/1082980.html",
-      "title": "令和8年度トークン×文化資源による地域の好循環創出事業提案募集について",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": false,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.omaezaki.shizuoka.jp/kurashi/important/11322.html",
-      "url": "https://www.city.omaezaki.shizuoka.jp/kurashi/important/11322.html",
-      "title": "「御前崎市役所西館空調機器賃貸借」公募型プロポーザル(審査結果)",
-      "org": "御前崎市",
-      "source": "御前崎市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.susono.shizuoka.jp/jigyosha/22504.html",
-      "url": "https://www.city.susono.shizuoka.jp/jigyosha/22504.html",
-      "title": "令和8~11年度市単事業裾野市立小中学校外国語指導助手(ALT)派遣業務委託に係るプロポーザル",
-      "org": "裾野市",
-      "source": "裾野市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1035170000/p004325.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1035170000/p004325.html",
-      "title": "旧藤田邸運営事業者選定に係る公募型プロポーザル実施結果",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.hamamatsu.shizuoka.jp/kosodate/202610_zikyoten.html",
-      "url": "https://www.city.hamamatsu.shizuoka.jp/kosodate/202610_zikyoten.html",
-      "title": "浜松市社会的養護自立支援拠点事業(公募型プロポーザル)",
-      "org": "浜松市",
-      "source": "浜松市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s2859/s013125.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2859/s013125.html",
-      "title": "【選定結果の公表】公募型プロポーザル「次世代起業人材育成事業運営業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/shimincollege/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/shimincollege/index.htm",
-      "title": "令和8年度 沼津市民カレッジ(Proud NUMAZUコース・リベラルアーツコース)開催運営業務委託プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "pref:1079370",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukenkou/1079370.html",
-      "title": "令和8年度静岡こども救急電話相談(#8000)運営業務委託の企画提案募集について",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/kodomonoibasho/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/kodomonoibasho/index.htm",
-      "title": "「令和8年度沼津市子どもの居場所づくりコーディネート事業業務委託」契約候補者選定に係るプロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s5423/s015333.html",
-      "url": "https://www.city.shizuoka.lg.jp/s5423/s015333.html",
-      "title": "【質問に対する回答の公表】公募型プロポーザル「静岡市清水ナショナルトレーニングセンター基本構想策定支援業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/workshop/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/workshop/index.htm",
-      "title": "令和8年度 文化芸術まるっと沼津ワークショップ開催業務委託に係る公募型プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/illumination.html",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/illumination.html",
-      "title": "令和8年度しずおか中部連携事業(焼津市ライトアップ・イルミネーション事業)企画・運営業務委託に関する公募型プロポーザル",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/shieijyutaku/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/shieijyutaku/index.htm",
-      "title": "令和8年度 沼津市営住宅の整備・管理に関する実施計画改定支援業務委託に係る公募型プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/kodomobunka/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/kodomobunka/index.htm",
-      "title": "令和8年度 子供文化芸術体験事業開催業務委託に係る公募型プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/fueaicenter/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/fueaicenter/index.htm",
-      "title": "令和8年度 沼津っ子ふれあいセンター在り方検討業務委託契約候補者選定に係るプロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.fujinomiya.lg.jp/1045100000/p003601.html",
-      "url": "https://www.city.fujinomiya.lg.jp/1045100000/p003601.html",
-      "title": "水道料金等徴収業務に関する公募型プロポーザル",
-      "org": "富士宮市",
-      "source": "富士宮市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s2746/s013101.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2746/s013101.html",
-      "title": "フランスのアンテナショップ「GOEN」への出展者募集",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": false,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:town.nagaizumi.lg.jp/soshiki/kyouikusuishin/3_1/12280.html",
-      "url": "https://www.town.nagaizumi.lg.jp/soshiki/kyouikusuishin/3_1/12280.html",
-      "title": "長泉町立小中学校英語指導助手派遣業務委託に係る公募型プロポーザルについて",
-      "org": "長泉町",
-      "source": "長泉町HP",
-      "tags": [
-        "Web・IT",
-        "デザイン・広報・映像"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.kikugawa.shizuoka.jp/shoukoukankou/2023kowa-kingubosyuu.html",
-      "url": "https://www.city.kikugawa.shizuoka.jp/shoukoukankou/2023kowa-kingubosyuu.html",
-      "title": "菊川市コワーキングスペース管理運営業務委託の公募型プロポーザルの実施について(募集)(2026年10月30日)",
-      "org": "菊川市",
-      "source": "菊川市HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "pref:1081895",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1081895.html",
-      "title": "令和8年度100億企業創出促進事業業務委託の公募型企画提案募集について",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.hamamatsu.shizuoka.jp/kosodate/202610_rupiro.html",
-      "url": "https://www.city.hamamatsu.shizuoka.jp/kosodate/202610_rupiro.html",
-      "title": "浜松市発達障害者支援センター運営事業(公募型プロポーザル)",
-      "org": "浜松市",
-      "source": "浜松市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s4852/s013877.html",
-      "url": "https://www.city.shizuoka.lg.jp/s4852/s013877.html",
-      "title": "【質問に対する回答の公表】公募型プロポーザル「お茶ツーリズム専門家派遣制度運営業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "pref:1086565",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1086565.html",
-      "title": "H2&FC EXPOブース設営業務委託公募型企画提案募集について",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s2873/s003673.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2873/s003673.html",
-      "title": "マタニティマーク入りグッズ協働事業者の募集",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": false,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s5698/s012550.html",
-      "url": "https://www.city.shizuoka.lg.jp/s5698/s012550.html",
-      "title": "【選定結果の公表】公募型プロポーザル「東静岡地区ペデストリアンデッキ概略設計作成業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "pref:1082795",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukenkou/1082795.html",
-      "title": "令和8年度 静岡県子育てポータルサイト開発等業務企画提案の募集",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.fuji.shizuoka.jp/1005330000/p008635.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1005330000/p008635.html",
-      "title": "令和8年度 若者ビジネスプラン作成チャレンジ支援事業業務委託 公募型プロポーザルによる参加希望者の募集",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/denwaoutou/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/denwaoutou/index.htm",
-      "title": "「令和8年度沼津市自動電話応答サービス導入事業業務委託」に係る公募型プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.hamamatsu.shizuoka.jp/kanko/furusato/furusato_puropo2026.html",
-      "url": "https://www.city.hamamatsu.shizuoka.jp/kanko/furusato/furusato_puropo2026.html",
-      "title": "浜松市ふるさと納税事業支援業務(公募型プロポーザル)",
-      "org": "浜松市",
-      "source": "浜松市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.susono.shizuoka.jp/jigyosha/22233.html",
-      "url": "https://www.city.susono.shizuoka.jp/jigyosha/22233.html",
-      "title": "指定管理者公募(裾野市民文化センター、裾野市民文化センター図書室)",
-      "org": "裾野市",
-      "source": "裾野市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": false,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00048.html",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00048.html",
-      "title": "令和8年度焼津市アバターを活用した自動運転移動サービス社会実装調査業務委託に係る公募型プロポーザル",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s2746/s013163.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2746/s013163.html",
-      "title": "【静岡県中部5市2町】食の商品開発チャレンジに参加する事業者の募集",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": false,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "pref:1085061",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsuchiji/1085061.html",
-      "title": "令和8年度県職員課題解決型DX実践研修(PBL)業務委託に係る企画提案の募集",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.mishima.shizuoka.jp/page/28633.html",
-      "url": "https://www.city.mishima.shizuoka.jp/page/28633.html",
-      "title": "三島市子どもの学習・生活支援事業業務委託に係る公募型プロポーザルの結果について",
-      "org": "三島市",
-      "source": "三島市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s7594/s012366.html",
-      "url": "https://www.city.shizuoka.lg.jp/s7594/s012366.html",
-      "title": "【再募集】企業派遣型地域活性化起業人(システム最適化アドバイザー)の募集",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": false,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.izu.shizuoka.jp/shigoto_sangyo/1/3/6863.html",
-      "url": "https://www.city.izu.shizuoka.jp/shigoto_sangyo/1/3/6863.html",
-      "title": "伊豆市包括施設管理業務委託に係る公募型プロポーザルの実施について",
-      "org": "伊豆市",
-      "source": "伊豆市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016680.html",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016680.html",
-      "title": "令和8年度磐田市産業用地開発可能性基本調査業務委託に係るプロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/kankoportal/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/kankoportal/index.htm",
-      "title": "「沼津市公式観光ポータルサイト リニューアル業務委託」に係る公募型プロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s4852/s013875.html",
-      "url": "https://www.city.shizuoka.lg.jp/s4852/s013875.html",
-      "title": "【選定結果の公表】公募型プロポーザル「メディアリレーション業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.fujinomiya.lg.jp/1023150000/p004140.html",
-      "url": "https://www.city.fujinomiya.lg.jp/1023150000/p004140.html",
-      "title": "令和8年度 妊娠出産子育てシェアサポート事業業務委託 公募型プロポーザル",
-      "org": "富士宮市",
-      "source": "富士宮市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/shogai-sodan.html",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/shogai-sodan.html",
-      "title": "焼津市障害者等相談支援事業業務委託に係る公募型プロポーザルについて",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014509.html",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014509.html",
-      "title": "磐田市障がい者相談支援センター及び虐待防止センター運営業務委託に係るプロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "pref:1083540",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1083540.html",
-      "title": "令和8年度静岡県企業立地セミナー等開催業務委託公募型企画提案募集について",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s2859/s013126.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2859/s013126.html",
-      "title": "【選定結果の公表】公募型プロポーザル「市内企業イノベーション創出支援事業運営業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
       "since": "2026-11-30",
       "lastCheck": "2026-11-30"
     },
@@ -4709,61 +3324,22 @@
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:city.shizuoka.lg.jp/s2498/s013008.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2498/s013008.html",
-      "title": "【選定結果の公表】公募型プロポーザル「障害者相談支援センター運営業務(精神)」",
-      "org": "静岡市",
-      "source": "静岡市HP",
+      "id": "pref:1086565",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1086565.html",
+      "title": "H2&FC EXPOブース設営業務委託公募型企画提案募集について",
+      "org": "静岡県",
+      "source": "静岡県HP",
       "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
-      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "since": "2026-11-30",
-      "lastCheck": ""
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s7463/s012331.html",
-      "url": "https://www.city.shizuoka.lg.jp/s7463/s012331.html",
-      "title": "【選定結果の公表】公募型プロポーザル「静岡市デジタルデバイスを活用した保健指導サービス導入業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "tags": [
-        "Web・IT"
+        "イベント"
       ],
       "proposal": true,
       "since": "2026-11-26",
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:city.fuji.shizuoka.jp/1015130000/p007723.html",
-      "url": "https://www.city.fuji.shizuoka.jp/1015130000/p007723.html",
-      "title": "令和8年度 女性のデジタルスキル習得講座業務委託 公募型プロポーザル参加者募集について",
-      "org": "富士市",
-      "source": "富士市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "pref:1084268",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1084268.html",
-      "title": "令和8年度企業立地補助金事業の効果分析等業務委託公募型企画提案募集について",
+      "id": "pref:1081371",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukenkou/1081371.html",
+      "title": "静岡県地域における不登校のこどもへの切れ目ない支援事業業務委託 企画提案の募集",
       "org": "静岡県",
       "source": "静岡県HP",
       "tags": [
@@ -4787,51 +3363,11 @@
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "pref:1023739",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukenkou/1023739.html",
-      "title": "【募集終了しました】令和3年度「新しい生活様式」における障害のある人への理解促進に係る動画制作業務委託について",
-      "org": "静岡県",
-      "source": "静岡県HP",
-      "tags": [
-        "デザイン・広報・映像"
-      ],
-      "proposal": false,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.susono.shizuoka.jp/jigyosha/13157.html",
-      "url": "https://www.city.susono.shizuoka.jp/jigyosha/13157.html",
-      "title": "指定管理者選定結果(スポーツ施設等)",
-      "org": "裾野市",
-      "source": "裾野市HP",
-      "tags": [
-        "その他"
-      ],
-      "proposal": false,
-      "since": "2026-11-30",
-      "lastCheck": "2026-12-01"
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/jidouunten3/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/jidouunten3/index.htm",
-      "title": "令和7年度 沼津市自動運転路車協調システム試行業務委託に係るプロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
-      "tags": [
-        "Web・IT",
-        "デザイン・広報・映像"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/bukkakoutou/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/bukkakoutou/index.htm",
-      "title": "令和7年度 沼津市物価高騰支援金支給事業業務委託契約候補者選定に係るプロポーザル",
-      "org": "沼津市",
-      "source": "沼津市HP",
+      "id": "city:city.shizuoka.lg.jp/s9328/danjo/s012300.html",
+      "url": "https://www.city.shizuoka.lg.jp/s9328/danjo/s012300.html",
+      "title": "【選定結果の公表】公募型プロポーザル「静岡市女性デジタル人材育成事業」",
+      "org": "静岡市",
+      "source": "静岡市HP",
       "tags": [
         "Web・IT"
       ],
@@ -4853,11 +3389,11 @@
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/hoiku_kodomoen.html",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/hoiku_kodomoen.html",
-      "title": "令和8年度焼津市認定こども園事業者の募集",
-      "org": "焼津市",
-      "source": "焼津市HP",
+      "id": "city:city.shizuoka.lg.jp/s2859/s013125.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2859/s013125.html",
+      "title": "【選定結果の公表】公募型プロポーザル「次世代起業人材育成事業運営業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
       "tags": [
         "その他"
       ],
@@ -4866,11 +3402,89 @@
       "lastCheck": "2026-12-01"
     },
     {
-      "id": "pref:1072280",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukurashi/1072280.html",
-      "title": "〈募集終了〉令和7年度静岡県衛星画像を活用した盛土監視体制強化業務委託の企画提案を募集します!",
-      "org": "静岡県",
-      "source": "静岡県HP",
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/jidouunten2/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/jidouunten2/index.htm",
+      "title": "令和7年度 沼津まちなか自動運転実証にかかる信号連携業務委託に係る公募型見積合せ",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/bukkakoutou/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/bukkakoutou/index.htm",
+      "title": "令和7年度 沼津市物価高騰支援金支給事業業務委託契約候補者選定に係るプロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.fuji.shizuoka.jp/1015130000/p007723.html",
+      "url": "https://www.city.fuji.shizuoka.jp/1015130000/p007723.html",
+      "title": "令和8年度 女性のデジタルスキル習得講座業務委託 公募型プロポーザル参加者募集について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s2547/s012632.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2547/s012632.html",
+      "title": "【質問に対する回答の公表】公募型プロポーザル「総務事務センター運営等業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.fuji.shizuoka.jp/1040050000/p007763.html",
+      "url": "https://www.city.fuji.shizuoka.jp/1040050000/p007763.html",
+      "title": "令和8・9年度岩松北地区デマンドタクシー運行業務委託に係る公募型プロポーザルの実施について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/zaitakuiryo/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/zaitakuiryo/index.htm",
+      "title": "令和8年度 沼津市在宅医療・介護連携推進事業普及啓発講演会開催業務委託契約候補者選定に係るプロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00048.html",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00048.html",
+      "title": "令和8年度焼津市アバターを活用した自動運転移動サービス社会実装調査業務委託に係る公募型プロポーザル",
+      "org": "焼津市",
+      "source": "焼津市HP",
       "tags": [
         "その他"
       ],
@@ -4892,9 +3506,35 @@
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:city.shizuoka.lg.jp/s2746/s013158.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2746/s013158.html",
-      "title": "【選定結果の公表】公募型プロポーザル「商品開発支援実施業務」",
+      "id": "city:city.shizuoka.lg.jp/s7524/s013085.html",
+      "url": "https://www.city.shizuoka.lg.jp/s7524/s013085.html",
+      "title": "【選定結果の公表】公募型プロポーザル「清水港沖実海域テストベッド整備検討業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.hamamatsu.shizuoka.jp/simink/bid/hakasaiseibipuropo.html",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/simink/bid/hakasaiseibipuropo.html",
+      "title": "令和8年度浜松市市営墓園・墓地再整備計画策定及び基本設計業務(公募型プロポーザル)",
+      "org": "浜松市",
+      "source": "浜松市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s5698/s012550.html",
+      "url": "https://www.city.shizuoka.lg.jp/s5698/s012550.html",
+      "title": "【選定結果の公表】公募型プロポーザル「東静岡地区ペデストリアンデッキ概略設計作成業務」",
       "org": "静岡市",
       "source": "静岡市HP",
       "tags": [
@@ -4905,9 +3545,9 @@
       "lastCheck": "2026-12-01"
     },
     {
-      "id": "pref:1064497",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/1047032/1064497.html",
-      "title": "令和6年度点群データ活用プロジェクトに伴う研究課題授業支援業務委託企画提案募集について",
+      "id": "pref:1084268",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1084268.html",
+      "title": "令和8年度企業立地補助金事業の効果分析等業務委託公募型企画提案募集について",
       "org": "静岡県",
       "source": "静岡県HP",
       "tags": [
@@ -4918,11 +3558,494 @@
       "lastCheck": "2026-12-01"
     },
     {
-      "id": "city:city.shizuoka.lg.jp/s5423/s015362.html",
-      "url": "https://www.city.shizuoka.lg.jp/s5423/s015362.html",
-      "title": "【質問に対する回答の公表】公募型プロポーザル「令和8年度静岡市清水ナショナルトレーニングセンター民間活力導入支援業務」",
+      "id": "city:city.shizuoka.lg.jp/s4395/s012601.html",
+      "url": "https://www.city.shizuoka.lg.jp/s4395/s012601.html",
+      "title": "事業者募集「ヤングケアラー支援ヘルパー派遣事業」",
       "org": "静岡市",
       "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": false,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s2873/s003673.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2873/s003673.html",
+      "title": "マタニティマーク入りグッズ協働事業者の募集",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": false,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s5423/s015369.html",
+      "url": "https://www.city.shizuoka.lg.jp/s5423/s015369.html",
+      "title": "【選定結果の公表】公募型プロポーザル「令和8年度『ユニバーサルスポーツの聖地化』に係る社会的価値の可視化及び民間リソース獲得支援業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/furusatoouen/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/furusatoouen/index.htm",
+      "title": "令和8年度 沼津市ふるさと応援推進業務委託契約候補者選定に係るプロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s4751/s012567.html",
+      "url": "https://www.city.shizuoka.lg.jp/s4751/s012567.html",
+      "title": "【選定結果の公表】公募型プロポーザル「青葉シンボルロード再整備基本設計業務」公募型プロポーザル「青葉シンボルロード再整備基本設計業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.susono.shizuoka.jp/jigyosha/22019.html",
+      "url": "https://www.city.susono.shizuoka.jp/jigyosha/22019.html",
+      "title": "岩波駅周辺整備事業(賑わい施設整備) 公募型プロポーザル",
+      "org": "裾野市",
+      "source": "裾野市HP",
+      "tags": [
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.fuji.shizuoka.jp/1035170000/p004325.html",
+      "url": "https://www.city.fuji.shizuoka.jp/1035170000/p004325.html",
+      "title": "旧藤田邸運営事業者選定に係る公募型プロポーザル実施結果",
+      "org": "富士市",
+      "source": "富士市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1085061",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsuchiji/1085061.html",
+      "title": "令和8年度県職員課題解決型DX実践研修(PBL)業務委託に係る企画提案の募集",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.fukuroi.shizuoka.jp/soshiki/29/1/15073.html",
+      "url": "https://www.city.fukuroi.shizuoka.jp/soshiki/29/1/15073.html",
+      "title": "袋井市森町広域行政組合例規データベース等更新業務委託プロポーザルについて",
+      "org": "袋井市",
+      "source": "袋井市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s2746/s013162.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2746/s013162.html",
+      "title": "【選定結果の公表】公募型プロポーザル「AI活用促進に向けた法人研修業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s2934/s013104.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2934/s013104.html",
+      "title": "【選定結果の公表】公募型プロポーザル「静岡市移住プロモーション業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/koukokuji/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/koukokuji/index.htm",
+      "title": "令和8年度 史跡興国寺城跡第1期整備(伝天守台周辺)基本設計等業務委託契約候補者選定に係るプロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "pref:1080266",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1080266.html",
+      "title": "令和8年度第二創業促進事業業務委託の公募型企画提案募集について",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.omaezaki.shizuoka.jp/soshiki/shokokanko/oshirase/11305.html",
+      "url": "https://www.city.omaezaki.shizuoka.jp/soshiki/shokokanko/oshirase/11305.html",
+      "title": "令和8年度商工業振興事業 御前崎市サーフタウン構想策定及び推進業務委託に伴う公募型プロポーザルの審査結果について",
+      "org": "御前崎市",
+      "source": "御前崎市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.kakegawa.shizuoka.jp/gyosei/docs/993968.html",
+      "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/993968.html",
+      "title": "掛川市立すこやかこども園給食業務委託契約候補者選定に係るプロポーザルの実施について【プロポーザル審査結果掲載しました】",
+      "org": "掛川市",
+      "source": "掛川市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s3278/s012608.html",
+      "url": "https://www.city.shizuoka.lg.jp/s3278/s012608.html",
+      "title": "指定管理者募集「静岡市桜の園(身体障害者福祉施設)、静岡市桜の園(重度障害者生活訓練ホーム)、静岡市桜の園城北館」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": false,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/syushokumensetsu/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/syushokumensetsu/index.htm",
+      "title": "令和8年度 沼津市・清水町合同就職面接会開催事業業務委託に係る公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.fuji.shizuoka.jp/1005330000/p008633.html",
+      "url": "https://www.city.fuji.shizuoka.jp/1005330000/p008633.html",
+      "title": "令和8年度 移住定住応援企画「富士このみスタイル」事業実施業務委託 公募型プロポーザルによる参加希望者の募集",
+      "org": "富士市",
+      "source": "富士市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.fuji.shizuoka.jp/1005050000/p007732.html",
+      "url": "https://www.city.fuji.shizuoka.jp/1005050000/p007732.html",
+      "title": "インターナショナルスクールに関する課題整理業務 公募型プロポーザルの実施について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/koseki_system/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/koseki_system/index.htm",
+      "title": "沼津市戸籍システム及びコンビニ交付システム構築業務委託契約候補者選定に係る公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/chiikihoukatsu/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/chiikihoukatsu/index.htm",
+      "title": "沼津市地域包括支援センター運営業務委託に関する公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s4523/s013133.html",
+      "url": "https://www.city.shizuoka.lg.jp/s4523/s013133.html",
+      "title": "【選定結果の公表】公募型プロポーザル「令和8年度静岡市生活支援体制整備業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s2859/s013141.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2859/s013141.html",
+      "title": "【事業者募集】公募型プロポーザル「常設型マッチングプラットフォーム構築業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "イベント",
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s2859/s013126.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2859/s013126.html",
+      "title": "【選定結果の公表】公募型プロポーザル「市内企業イノベーション創出支援事業運営業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.omaezaki.shizuoka.jp/kurashi/important/11345.html",
+      "url": "https://www.city.omaezaki.shizuoka.jp/kurashi/important/11345.html",
+      "title": "「避難行動要支援者管理システム構築業務委託」公募型プロポーザルの実施について",
+      "org": "御前崎市",
+      "source": "御前崎市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1082709",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1082709.html",
+      "title": "令和8年度次世代産業関連プロジェクトと首都圏等スタートアップとのマッチング業務委託企画提案募集のお知らせ",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1072280",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukurashi/1072280.html",
+      "title": "〈募集終了〉令和7年度静岡県衛星画像を活用した盛土監視体制強化業務委託の企画提案を募集します!",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s5423/s015333.html",
+      "url": "https://www.city.shizuoka.lg.jp/s5423/s015333.html",
+      "title": "【質問に対する回答の公表】公募型プロポーザル「静岡市清水ナショナルトレーニングセンター基本構想策定支援業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1082241",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1082241.html",
+      "title": "浜名湖花博2024開催記念庭園の撤去に関する業務委託の入札公告について",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": false,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1079370",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukenkou/1079370.html",
+      "title": "令和8年度静岡こども救急電話相談(#8000)運営業務委託の企画提案募集について",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.susono.shizuoka.jp/jigyosha/22504.html",
+      "url": "https://www.city.susono.shizuoka.jp/jigyosha/22504.html",
+      "title": "令和8~11年度市単事業裾野市立小中学校外国語指導助手(ALT)派遣業務委託に係るプロポーザル",
+      "org": "裾野市",
+      "source": "裾野市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00043.html",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00043.html",
+      "title": "【終了】令和8年度焼津市ふるさと住民登録制度を活用した関係人口創出事業業務委託に関する公募型プロポーザルの実施",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.fuji.shizuoka.jp/1005330000/p008634.html",
+      "url": "https://www.city.fuji.shizuoka.jp/1005330000/p008634.html",
+      "title": "令和8年度 富士このみスタイル地域価値創造プロジェクト支援業務委託 公募型プロポーザルによる参加希望者の募集",
+      "org": "富士市",
+      "source": "富士市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "pref:1082795",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukenkou/1082795.html",
+      "title": "令和8年度 静岡県子育てポータルサイト開発等業務企画提案の募集",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s5783/s013084.html",
+      "url": "https://www.city.shizuoka.lg.jp/s5783/s013084.html",
+      "title": "【事業者募集】蒲原屋内遊び場整備事業に係る現地見学会の開催案内",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1082236",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1082236.html",
+      "title": "浜名湖花博2014開催記念庭園の撤去に関する業務委託の入札公告について",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": false,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s9276/s000003.html",
+      "url": "https://www.city.shizuoka.lg.jp/s9276/s000003.html",
+      "title": "【審査結果】公募型プロポーザル「静岡市駿河区広告付窓口番号案内表示システム等導入業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "Web・IT",
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1081895",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1081895.html",
+      "title": "令和8年度100億企業創出促進事業業務委託の公募型企画提案募集について",
+      "org": "静岡県",
+      "source": "静岡県HP",
       "tags": [
         "その他"
       ],
@@ -4944,36 +4067,87 @@
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:city.shizuoka.lg.jp/s2859/s013141.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2859/s013141.html",
-      "title": "【事業者募集】公募型プロポーザル「常設型マッチングプラットフォーム構築業務」",
+      "id": "city:city.shizuoka.lg.jp/s2746/s013101.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2746/s013101.html",
+      "title": "フランスのアンテナショップ「GOEN」への出展者募集",
       "org": "静岡市",
       "source": "静岡市HP",
       "tags": [
-        "イベント",
-        "Web・IT"
+        "イベント"
       ],
-      "proposal": true,
+      "proposal": false,
       "since": "2026-11-26",
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "pref:1086871",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1086871.html",
-      "title": "令和8年度静岡県食肉センター完成式典実施業務の入札公告について",
+      "id": "pref:1054305",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/1047032/1054305.html",
+      "title": "令和5年度ふじのくに国際高校一日体験入学支援業務委託企画提案募集について",
       "org": "静岡県",
       "source": "静岡県HP",
       "tags": [
         "イベント"
       ],
       "proposal": true,
-      "since": "2026-11-27",
-      "lastCheck": "2026-11-29"
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
     },
     {
-      "id": "pref:1082882",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsuchiji/1082882.html",
-      "title": "令和8年度DX推進リーダー育成業務委託に係る企画提案の募集",
+      "id": "city:city.shizuoka.lg.jp/s2746/s013158.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2746/s013158.html",
+      "title": "【選定結果の公表】公募型プロポーザル「商品開発支援実施業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s5947/s012575.html",
+      "url": "https://www.city.shizuoka.lg.jp/s5947/s012575.html",
+      "title": "【選定結果の公表】公募型プロポーザル「静岡市振込通知オンライン化業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.hamamatsu.shizuoka.jp/kanko/furusato/furusato_puropo2026.html",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/kanko/furusato/furusato_puropo2026.html",
+      "title": "浜松市ふるさと納税事業支援業務(公募型プロポーザル)",
+      "org": "浜松市",
+      "source": "浜松市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "pref:1063490",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukurashi/1063490.html",
+      "title": "<募集終了>令和6年度 静岡県衛星画像を活用した盛土監視体制強化業務委託の企画提案を募集します!",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1023732",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukenkou/1023732.html",
+      "title": "【募集終了しました】令和2年度静岡県遠隔手話システム環境整備等委託業務について、企画提案を募集します。",
       "org": "静岡県",
       "source": "静岡県HP",
       "tags": [
@@ -4984,11 +4158,337 @@
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:city.shizuoka.lg.jp/s5436/s013055.html",
-      "url": "https://www.city.shizuoka.lg.jp/s5436/s013055.html",
-      "title": "【選定結果の公表】公募型プロポーザル「『静岡市のお茶』ブランド力向上に向けたマーケティング戦略構築等業務」",
+      "id": "pref:1083241",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1083241.html",
+      "title": "令和8年度静岡県セルロース循環経済国際展示会運営業務の入札公告について",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": false,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1082221",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1082221.html",
+      "title": "(募集終了)令和8年度県産品ブランド価値向上業務委託公募型企画提案募集について",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s7463/s012365.html",
+      "url": "https://www.city.shizuoka.lg.jp/s7463/s012365.html",
+      "title": "【選定結果の公表】公募型プロポーザル「第3期保健事業実施計画(データヘルス計画)及び第4期特定健康診査等実施計画中間評価報告書作成支援業務」",
       "org": "静岡市",
       "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/denwaoutou/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/denwaoutou/index.htm",
+      "title": "「令和8年度沼津市自動電話応答サービス導入事業業務委託」に係る公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/shogai-sodan.html",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/shogai-sodan.html",
+      "title": "焼津市障害者等相談支援事業業務委託に係る公募型プロポーザルについて",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s5423/s015362.html",
+      "url": "https://www.city.shizuoka.lg.jp/s5423/s015362.html",
+      "title": "【質問に対する回答の公表】公募型プロポーザル「令和8年度静岡市清水ナショナルトレーニングセンター民間活力導入支援業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.fujinomiya.lg.jp/1045100000/p003601.html",
+      "url": "https://www.city.fujinomiya.lg.jp/1045100000/p003601.html",
+      "title": "水道料金等徴収業務に関する公募型プロポーザル",
+      "org": "富士宮市",
+      "source": "富士宮市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.omaezaki.shizuoka.jp/kurashi/important/11322.html",
+      "url": "https://www.city.omaezaki.shizuoka.jp/kurashi/important/11322.html",
+      "title": "「御前崎市役所西館空調機器賃貸借」公募型プロポーザル(審査結果)",
+      "org": "御前崎市",
+      "source": "御前崎市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.kikugawa.shizuoka.jp/shoukoukankou/2023kowa-kingubosyuu.html",
+      "url": "https://www.city.kikugawa.shizuoka.jp/shoukoukankou/2023kowa-kingubosyuu.html",
+      "title": "菊川市コワーキングスペース管理運営業務委託の公募型プロポーザルの実施について(募集)(2026年10月30日)",
+      "org": "菊川市",
+      "source": "菊川市HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/kankoportal/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/kankoportal/index.htm",
+      "title": "「沼津市公式観光ポータルサイト リニューアル業務委託」に係る公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s2498/s013008.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2498/s013008.html",
+      "title": "【選定結果の公表】公募型プロポーザル「障害者相談支援センター運営業務(精神)」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s7259/s013074.html",
+      "url": "https://www.city.shizuoka.lg.jp/s7259/s013074.html",
+      "title": "【選定結果の公表】公募型プロポーザル「生きづらさを抱える方のためのオンラインの居場所プラットフォーム提供等業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s2859/s013135.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2859/s013135.html",
+      "title": "静岡おみやげアイデアコンテスト商品化検討事業者の募集について",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": false,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.kakegawa.shizuoka.jp/gyosei/docs/812964.html",
+      "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/812964.html",
+      "title": "掛川市役所本庁舎カフェテリア業務委託事業者選定プロポーザル",
+      "org": "掛川市",
+      "source": "掛川市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/shieijyutaku/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/shieijyutaku/index.htm",
+      "title": "令和8年度 沼津市営住宅の整備・管理に関する実施計画改定支援業務委託に係る公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "pref:1082564",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsuchiji/1082564.html",
+      "title": "令和8年度行政手続のDX計画策定支援業務委託に係る企画提案の募集",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.kakegawa.shizuoka.jp/gyosei/docs/1004794.html",
+      "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/1004794.html",
+      "title": "小笠掛川急患診療所医療事務等業務委託に係る公募型プロポーザルの実施について(審査結果追記)",
+      "org": "掛川市",
+      "source": "掛川市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/wakuwaku/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/wakuwaku/index.htm",
+      "title": "令和8年度 市民文化センターわくわくプロジェクト開催業務委託に係る公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/workshop/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/workshop/index.htm",
+      "title": "令和8年度 文化芸術まるっと沼津ワークショップ開催業務委託に係る公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.susono.shizuoka.jp/jigyosha/13157.html",
+      "url": "https://www.city.susono.shizuoka.jp/jigyosha/13157.html",
+      "title": "指定管理者選定結果(スポーツ施設等)",
+      "org": "裾野市",
+      "source": "裾野市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": false,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.fuji.shizuoka.jp/1005050000/p007724.html",
+      "url": "https://www.city.fuji.shizuoka.jp/1005050000/p007724.html",
+      "title": "富士市フィールドワーク活性化業務 公募型プロポーザルの実施について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s4852/s013875.html",
+      "url": "https://www.city.shizuoka.lg.jp/s4852/s013875.html",
+      "title": "【選定結果の公表】公募型プロポーザル「メディアリレーション業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s4852/s013877.html",
+      "url": "https://www.city.shizuoka.lg.jp/s4852/s013877.html",
+      "title": "【質問に対する回答の公表】公募型プロポーザル「お茶ツーリズム専門家派遣制度運営業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:town.nagaizumi.lg.jp/soshiki/kyouikusuishin/3_1/12280.html",
+      "url": "https://www.town.nagaizumi.lg.jp/soshiki/kyouikusuishin/3_1/12280.html",
+      "title": "長泉町立小中学校英語指導助手派遣業務委託に係る公募型プロポーザルについて",
+      "org": "長泉町",
+      "source": "長泉町HP",
+      "tags": [
+        "Web・IT",
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.hamamatsu.shizuoka.jp/kosodate/202610_rupiro.html",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/kosodate/202610_rupiro.html",
+      "title": "浜松市発達障害者支援センター運営事業(公募型プロポーザル)",
+      "org": "浜松市",
+      "source": "浜松市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/cyclestation/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/cyclestation/index.htm",
+      "title": "「令和8年度NUMAZUサイクルステーション静浦東管理運営業務委託」に係る公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
       "tags": [
         "デザイン・広報・映像"
       ],
@@ -5010,11 +4510,11 @@
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:city.shizuoka.lg.jp/s4523/s013152.html",
-      "url": "https://www.city.shizuoka.lg.jp/s4523/s013152.html",
-      "title": "【選定結果の公表】公募型プロポーザル「令和8年度インクルーシブ雇用推進業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
+      "id": "pref:1085789",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1085789.html",
+      "title": "令和8年度海洋実証フィールド調査業務委託公募型企画提案募集について",
+      "org": "静岡県",
+      "source": "静岡県HP",
       "tags": [
         "その他"
       ],
@@ -5023,24 +4523,11 @@
       "lastCheck": "2026-12-01"
     },
     {
-      "id": "city:city.fukuroi.shizuoka.jp/soshiki/29/1/15073.html",
-      "url": "https://www.city.fukuroi.shizuoka.jp/soshiki/29/1/15073.html",
-      "title": "袋井市森町広域行政組合例規データベース等更新業務委託プロポーザルについて",
-      "org": "袋井市",
-      "source": "袋井市HP",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "since": "2026-11-26",
-      "lastCheck": "2026-11-30"
-    },
-    {
-      "id": "pref:1054305",
-      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/1047032/1054305.html",
-      "title": "令和5年度ふじのくに国際高校一日体験入学支援業務委託企画提案募集について",
-      "org": "静岡県",
-      "source": "静岡県HP",
+      "id": "city:city.shizuoka.lg.jp/s2746/s003750.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2746/s003750.html",
+      "title": "公募型プロポーザル「『第38回日本ものづくりワールド機械要素技術展』静岡市共同出展ブースに係る設営等業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
       "tags": [
         "イベント"
       ],
@@ -5049,11 +4536,24 @@
       "lastCheck": "2026-11-30"
     },
     {
-      "id": "city:city.kakegawa.shizuoka.jp/gyosei/docs/993968.html",
-      "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/993968.html",
-      "title": "掛川市立すこやかこども園給食業務委託契約候補者選定に係るプロポーザルの実施について【プロポーザル審査結果掲載しました】",
-      "org": "掛川市",
-      "source": "掛川市HP",
+      "id": "pref:1083005",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsuchiji/1083005.html",
+      "title": "令和8年度AI活用推進支援業務委託に係るプロポーザルの御案内",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.ito.shizuoka.jp/gyosei/shiseijoho/nyusatsukanrenjoho/14546.html",
+      "url": "https://www.city.ito.shizuoka.jp/gyosei/shiseijoho/nyusatsukanrenjoho/14546.html",
+      "title": "伊東市セミセルフレジ導入業務に係る公募型プロポーザルの実施について",
+      "org": "伊東市",
+      "source": "伊東市HP",
       "tags": [
         "その他"
       ],
@@ -5062,9 +4562,22 @@
       "lastCheck": "2026-12-01"
     },
     {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/chiikihoukatsu/index.htm",
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/chiikihoukatsu/index.htm",
-      "title": "沼津市地域包括支援センター運営業務委託に関する公募型プロポーザル",
+      "id": "city:city.fuji.shizuoka.jp/1005050000/p007736.html",
+      "url": "https://www.city.fuji.shizuoka.jp/1005050000/p007736.html",
+      "title": "第六次富士市総合計画後期基本計画冊子デザインに係る業務公募型プロポーザルの実施について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "tags": [
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/okuyamibook/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/okuyamibook/index.htm",
+      "title": "沼津市「おくやみハンドブック」協働発行事業に係る公募型プロポーザル",
       "org": "沼津市",
       "source": "沼津市HP",
       "tags": [
@@ -5075,11 +4588,323 @@
       "lastCheck": "2026-12-01"
     },
     {
-      "id": "city:city.shizuoka.lg.jp/s2547/s012632.html",
-      "url": "https://www.city.shizuoka.lg.jp/s2547/s012632.html",
-      "title": "【質問に対する回答の公表】公募型プロポーザル「総務事務センター運営等業務」",
+      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00021.html",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00021.html",
+      "title": "【終了】令和6年度焼津漁港新港地区市単独用地活用事業に関する公募型プロポーザルの実施",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "pref:1082196",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsusports/1082196.html",
+      "title": "東静岡地区整備官民連携手法検討業務委託に係る企画提案募集について",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/hoiku_kodomoen.html",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/hoiku_kodomoen.html",
+      "title": "令和8年度焼津市認定こども園事業者の募集",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s9342/s012365.html",
+      "url": "https://www.city.shizuoka.lg.jp/s9342/s012365.html",
+      "title": "【選定結果の公表】公募型プロポーザル「消耗品調達システム導入及び運用・保守業務」",
       "org": "静岡市",
       "source": "静岡市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/fueaicenter/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/fueaicenter/index.htm",
+      "title": "令和8年度 沼津っ子ふれあいセンター在り方検討業務委託契約候補者選定に係るプロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s6925/s013092.html",
+      "url": "https://www.city.shizuoka.lg.jp/s6925/s013092.html",
+      "title": "【選定結果の公表】公募型プロポーザル「旧清沢小学校活用事業」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.omaezaki.shizuoka.jp/soshiki/kikakuseisaku/kokusaikoryu/11220.html",
+      "url": "https://www.city.omaezaki.shizuoka.jp/soshiki/kikakuseisaku/kokusaikoryu/11220.html",
+      "title": "令和8年度 御前崎市中学生・高校生海外研修事業業務委託の公募型プロポーザルについて",
+      "org": "御前崎市",
+      "source": "御前崎市HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.kakegawa.shizuoka.jp/gyosei/docs/982328.html",
+      "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/982328.html",
+      "title": "自動販売機設置事業者募集(令和8年3月19日入札実施)",
+      "org": "掛川市",
+      "source": "掛川市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": false,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s2859/s013124.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2859/s013124.html",
+      "title": "【選定結果の公表】公募型プロポーザル「スタートアップと地域の共創促進プログラム運営業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/shimincollege/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/shimincollege/index.htm",
+      "title": "令和8年度 沼津市民カレッジ(Proud NUMAZUコース・リベラルアーツコース)開催運営業務委託プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.kakegawa.shizuoka.jp/gyosei/docs/1172807.html",
+      "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/1172807.html",
+      "title": "令和8年度掛川市タレントマネジメントシステム導入支援業務委託に関する公募型プロポーザル(審査結果を掲載しました)",
+      "org": "掛川市",
+      "source": "掛川市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.fuji.shizuoka.jp/1015200000/p008177.html",
+      "url": "https://www.city.fuji.shizuoka.jp/1015200000/p008177.html",
+      "title": "富士市ワンストップ総合窓口システム更新事業業務委託公募型プロポーザルの実施結果について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.makinohara.shizuoka.jp/soshiki/43/63416.html",
+      "url": "https://www.city.makinohara.shizuoka.jp/soshiki/43/63416.html",
+      "title": "牧之原市生成AIサービスに関する情報提供依頼書(RFI)の実施",
+      "org": "牧之原市",
+      "source": "牧之原市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": false,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1081546",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukurashi/1081546.html",
+      "title": "令和8年度静岡まるごと移住フェア運営補助業務の企画提案を募集します!",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s2746/s013163.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2746/s013163.html",
+      "title": "【静岡県中部5市2町】食の商品開発チャレンジに参加する事業者の募集",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": false,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.fujinomiya.lg.jp/1010350000/p004146.html",
+      "url": "https://www.city.fujinomiya.lg.jp/1010350000/p004146.html",
+      "title": "富士宮市公立保育園再編計画策定業務にかかる公募プロポーザル",
+      "org": "富士宮市",
+      "source": "富士宮市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/r8careplan/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/r8careplan/index.htm",
+      "title": "令和8年度 沼津市ケアプラン点検支援業務委託契約候補者選定に係るプロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.fuji.shizuoka.jp/1005330000/p008635.html",
+      "url": "https://www.city.fuji.shizuoka.jp/1005330000/p008635.html",
+      "title": "令和8年度 若者ビジネスプラン作成チャレンジ支援事業業務委託 公募型プロポーザルによる参加希望者の募集",
+      "org": "富士市",
+      "source": "富士市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s2746/s003724.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2746/s003724.html",
+      "title": "台湾への食品販路拡大支援事業参加事業者の募集",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": false,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015710.html",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1015710.html",
+      "title": "磐田市立磐田なかよしこども園及び豊田西保育園給食調理等業務委託に係る公募型簡易プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.susono.shizuoka.jp/jigyosha/22233.html",
+      "url": "https://www.city.susono.shizuoka.jp/jigyosha/22233.html",
+      "title": "指定管理者公募(裾野市民文化センター、裾野市民文化センター図書室)",
+      "org": "裾野市",
+      "source": "裾野市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": false,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.kakegawa.shizuoka.jp/gyosei/docs/985175.html",
+      "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/985175.html",
+      "title": "(仮称)サンサンファーム運営事業者公募型プロポーザル (情報を更新しました)",
+      "org": "掛川市",
+      "source": "掛川市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s8937/okushizuoka/s013097.html",
+      "url": "https://www.city.shizuoka.lg.jp/s8937/okushizuoka/s013097.html",
+      "title": "指定管理者募集「静岡市南アルプス井川オートキャンプ場」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": false,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "pref:1085190",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/1072932/1085190.html",
+      "title": "令和8年度リノベーションまちづくりプレイヤー育成業務企画提案募集",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.omaezaki.shizuoka.jp/kurashi/important/11440.html",
+      "url": "https://www.city.omaezaki.shizuoka.jp/kurashi/important/11440.html",
+      "title": "「第5次御前崎市地域福祉計画業務委託」公募型プロポーザルの実施について",
+      "org": "御前崎市",
+      "source": "御前崎市HP",
       "tags": [
         "その他"
       ],
@@ -5099,6 +4924,321 @@
       "proposal": true,
       "since": "2026-11-30",
       "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.fuji.shizuoka.jp/1035050000/p007736.html",
+      "url": "https://www.city.fuji.shizuoka.jp/1035050000/p007736.html",
+      "title": "富士市CNFプラットフォーム活動プロモーション推進事業業務委託公募型プロポーザル参加者募集について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "tags": [
+        "Web・IT",
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/kodomonoibasho/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/kodomonoibasho/index.htm",
+      "title": "「令和8年度沼津市子どもの居場所づくりコーディネート事業業務委託」契約候補者選定に係るプロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s9847/s013044.html",
+      "url": "https://www.city.shizuoka.lg.jp/s9847/s013044.html",
+      "title": "公募型プロポーザル「道の駅「(仮称)蒲原」運営事業者選定支援業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/shinkoutsu/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/shinkoutsu/index.htm",
+      "title": "令和8年度 沼津市西部地域新交通導入検討支援業務委託に係るプロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s5436/s013055.html",
+      "url": "https://www.city.shizuoka.lg.jp/s5436/s013055.html",
+      "title": "【選定結果の公表】公募型プロポーザル「『静岡市のお茶』ブランド力向上に向けたマーケティング戦略構築等業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2025/jidouunten3/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/jidouunten3/index.htm",
+      "title": "令和7年度 沼津市自動運転路車協調システム試行業務委託に係るプロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "Web・IT",
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.fuji.shizuoka.jp/1035250000/p007721.html",
+      "url": "https://www.city.fuji.shizuoka.jp/1035250000/p007721.html",
+      "title": "富士ヒノキ製玩具贈呈事業業務委託その2公募型プロポーザル実施結果",
+      "org": "富士市",
+      "source": "富士市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s2746/s003884.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2746/s003884.html",
+      "title": "【選定結果の公表】公募型プロポーザル「中小企業等DX支援業務(デジタル実装による業務プロセス改善支援)」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.fuji.shizuoka.jp/1030050000/p007723.html",
+      "url": "https://www.city.fuji.shizuoka.jp/1030050000/p007723.html",
+      "title": "富士市森林墓園管理システム導入業務委託に関する制限付き一般競争入札について",
+      "org": "富士市",
+      "source": "富士市HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": false,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:town.nagaizumi.lg.jp/soshiki/kodomo/pal/12271.html",
+      "url": "https://www.town.nagaizumi.lg.jp/soshiki/kodomo/pal/12271.html",
+      "title": "長泉町こども交流センター運営業務委託 公募型プロポーザルについて",
+      "org": "長泉町",
+      "source": "長泉町HP",
+      "tags": [
+        "Web・IT",
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1077990",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/1077988/1077990.html",
+      "title": "(募集終了)令和7年度静岡県職員募集総合案内等制作業務委託 企画提案の募集",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1082215",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsuchiji/1082215.html",
+      "title": "令和8年度静岡県外部デジタル人材確保に向けた市町伴走支援業務委託に係る企画提案の募集",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/kodomobunka/index.htm",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/kodomobunka/index.htm",
+      "title": "令和8年度 子供文化芸術体験事業開催業務委託に係る公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/start-up-r7.html",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/start-up-r7.html",
+      "title": "【終了】令和7年度焼津市スタートアップトライアル優良商品実証・PR及び起業家育成事業業務委託に関する公募型プロポーザルの実施",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "tags": [
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1023739",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukenkou/1023739.html",
+      "title": "【募集終了しました】令和3年度「新しい生活様式」における障害のある人への理解促進に係る動画制作業務委託について",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "デザイン・広報・映像"
+      ],
+      "proposal": false,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1083540",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1083540.html",
+      "title": "令和8年度静岡県企業立地セミナー等開催業務委託公募型企画提案募集について",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1082882",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsuchiji/1082882.html",
+      "title": "令和8年度DX推進リーダー育成業務委託に係る企画提案の募集",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.fujinomiya.lg.jp/1023150000/p004140.html",
+      "url": "https://www.city.fujinomiya.lg.jp/1023150000/p004140.html",
+      "title": "令和8年度 妊娠出産子育てシェアサポート事業業務委託 公募型プロポーザル",
+      "org": "富士宮市",
+      "source": "富士宮市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1082630",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsuchiji/1082630.html",
+      "title": "静岡県統合宛名システム再構築及び運用保守業務委託に係る企画提案の募集",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "since": "2026-11-26",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "pref:1086871",
+      "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1086871.html",
+      "title": "令和8年度静岡県食肉センター完成式典実施業務の入札公告について",
+      "org": "静岡県",
+      "source": "静岡県HP",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": true,
+      "since": "2026-11-27",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.hamamatsu.shizuoka.jp/kosodate/202610_zikyoten.html",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/kosodate/202610_zikyoten.html",
+      "title": "浜松市社会的養護自立支援拠点事業(公募型プロポーザル)",
+      "org": "浜松市",
+      "source": "浜松市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.shizuoka.lg.jp/s2746/s013120.html",
+      "url": "https://www.city.shizuoka.lg.jp/s2746/s013120.html",
+      "title": "【選定結果の公表】公募型プロポーザル「食品関連海外展開支援実施業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-11-30"
+    },
+    {
+      "id": "city:city.kakegawa.shizuoka.jp/gyosei/docs/1211120.html",
+      "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/1211120.html",
+      "title": "西部ふくしあ訪問看護事業者選定に係る公募型プロポーザルの実施について",
+      "org": "掛川市",
+      "source": "掛川市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-12-01",
+      "lastCheck": "2026-12-01"
+    },
+    {
+      "id": "city:city.omaezaki.shizuoka.jp/kurashi/kurashi_tetsuduki/5/11079.html",
+      "url": "https://www.city.omaezaki.shizuoka.jp/kurashi/kurashi_tetsuduki/5/11079.html",
+      "title": "令和8~10年度 地域振興事業(長期継続契約)御前崎市市民協働センター運営業務委託に伴う公募型プロポーザルの実施について",
+      "org": "御前崎市",
+      "source": "御前崎市HP",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "since": "2026-11-30",
+      "lastCheck": "2026-12-01"
     }
   ],
   "checked": {
