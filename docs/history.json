@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T14:47:22+09:00",
+  "updatedAt": "2026-12-01T15:11:36+09:00",
   "forecast": [
     {
       "key": "磐田市|向陽学府調理場給食調理等",
@@ -130,22 +130,6 @@
       "lastBudget": 0
     },
     {
-      "key": "焼津市|焼津市生活応援商品券発送",
-      "expected": "2026-12-21",
-      "title": "令和7年度焼津市生活応援商品券発送事業業務委託に関する公募型プロポーザルの実施",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00039.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2025-12-21",
-      "years": 1,
-      "lastWinner": "株式会社東海道シグマ",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "磐田市|磐田市地域活動支援センターI型運営",
       "expected": "2026-12-21",
       "title": "磐田市地域活動支援センターI型運営業務委託に係るプロポーザルの審査結果",
@@ -158,6 +142,22 @@
       "lastDate": "2024-12-21",
       "years": 1,
       "lastWinner": "社会福祉法人聖隷福祉事業団",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "焼津市|焼津市生活応援商品券発送",
+      "expected": "2026-12-21",
+      "title": "令和7年度焼津市生活応援商品券発送事業業務委託に関する公募型プロポーザルの実施",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00039.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2025-12-21",
+      "years": 1,
+      "lastWinner": "株式会社東海道シグマ",
       "lastAmount": "",
       "lastBudget": 0
     },

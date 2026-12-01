@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T14:47:22+09:00",
+  "updatedAt": "2026-12-01T15:11:36+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -7,9 +7,7 @@
     "デザイン・広報・映像",
     "その他"
   ],
-  "errors": [
-    "官公需ポータルの取得に失敗: The response ended prematurely. (ResponseEnded)"
-  ],
+  "errors": [],
   "items": [
     {
       "id": "city:city.hamamatsu.shizuoka.jp/c-doboku-e/bid/higashihamakita/higasiku/r8/r8kosonnbokubassai.html",
@@ -1583,6 +1581,7 @@
     "kkj:c2hpenVva2EvaXdhdGFfY2l0eS8yMDI2LzIwMjYwODA1XzAyMDI4Cg==": "2026-11-26",
     "kkj:c2hpenVva2EvaXdhdGFfY2l0eS8yMDI2LzIwMjYwODA3XzAyMDI5Cg==": "2026-11-26",
     "kkj:c2hpenVva2EvaXdhdGFfY2l0eS8yMDI2LzIwMjYxMDI2XzAyMTA2Cg==": "2026-11-26",
+    "kkj:c2hpenVva2EvaXdhdGFfY2l0eS8yMDI2LzIwMjYxMDI5XzAyMTExCg==": "2026-12-01",
     "kkj:c2hpenVva2EvaXdhdGFfY2l0eS8yMDI2LzIwMjYxMDIzXzAyMTA1Cg==": "2026-11-26",
     "kkj:c2hpenVva2Evc2hpbW9kYV9jaXR5LzIwMjYvMjAyNjA1MTNfMDAwMTcK": "2026-11-26",
     "kkj:c2hpenVva2Evc2hpbW9kYV9jaXR5LzIwMjYvMjAyNjA4MDdfMDAwMjcK": "2026-11-26",
