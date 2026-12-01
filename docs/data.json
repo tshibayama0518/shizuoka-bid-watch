@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:11:36+09:00",
+  "updatedAt": "2026-12-02T08:03:39+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -24,6 +24,22 @@
       "summary": "業務委託名 令和8年度中央区中央分離帯枯損木等伐採業務 業務委託の場所 浜松市中央区流通元町地内外(中央区管内) 業務内容 本業務は、中央分離帯植栽帯内の枯損木および連続性のない又は、まばらな低木を伐採し植栽帯内の健全な育成を図るとともに街路の景観を維持する業務である。 履行期間 契約日の翌日から令和9年3月26日まで 入札日時・場所 令和8年12月23日(水曜日)午前10時00分から 中央土木整備事務所内1階会議室(浜松市中央区北寺島…",
       "closed": false,
       "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1013392.html",
+      "source": "磐田市HP",
+      "title": "磐田市教育支援センター運営事業業務",
+      "org": "磐田市",
+      "city": "磐田市",
+      "kind": "",
+      "tags": [],
+      "proposal": true,
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1013392.html",
+      "published": "2026-12-01",
+      "deadline": "",
+      "summary": "ページ番号 1013392 磐田市教育支援センター運営事業業務の受託者を募集 業務名 磐田市教育支援センター運営事業業務 募集期間 令和8年12月1日(火曜)から令和8年12月15日(火曜)まで 応募条件 実施要領及び仕様書のとおり 添付ファイル 01 実施要領 (PDF 440.4KB) (別紙)審査基準 (PDF 244.4KB) (要領様式第1号)参加表明書 (Word 55.5KB) (要領様式第2号)質問書 (Word 52.…",
+      "closed": false,
+      "firstSeen": "2026-12-02"
     },
     {
       "id": "city:city.shimada.shizuoka.jp/gyosei-docs/919922595.html",
@@ -948,29 +964,6 @@
       "enriched": true
     },
     {
-      "id": "city:city.hamamatsu.shizuoka.jp/sports/sports/arenapuropo.html",
-      "source": "浜松市HP",
-      "title": "浜松アリーナリニューアル整備基本計画策定業務(公募型プロポーザル)",
-      "org": "浜松市",
-      "city": "浜松市",
-      "kind": "",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "url": "https://www.city.hamamatsu.shizuoka.jp/sports/sports/arenapuropo.html",
-      "published": "2026-11-05",
-      "deadline": "2026-12-01",
-      "summary": "業務委託名 浜松アリーナリニューアル整備基本計画策定業務 業務委託の場所 浜松市内 業務内容 業務説明資料のとおり 業務期間 契約締結日から令和10年1月31日まで スケジュール 公告 浜松市公告第583号:令和8年11月5日(木曜日) 参加資格確認申請書の提出期限 令和8年11月18日(水曜日)午後5時 参加資格確認結果通知書の交付 令和8年12月1日(火曜日)までに交付 質疑応答書の提出期限 令和8年11月18日(水曜日)午後5時 …",
-      "closed": false,
-      "firstSeen": "2026-11-26",
-      "budget": 89397000,
-      "budgetLabel": "上限金額",
-      "region": "*浜松市内に本店",
-      "qual": false,
-      "enriched": true
-    },
-    {
       "id": "city:city.shizuoka.lg.jp/s4852/s013886.html",
       "source": "静岡市HP",
       "title": "指定管理者募集「静岡市東海道広重美術館及び静岡市由比本陣施設」",
@@ -1366,6 +1359,7 @@
     "city:city.ito.shizuoka.jp/gyosei/shiseijoho/nyusatsukanrenjoho/14546.html": "2026-11-26",
     "city:city.ito.shizuoka.jp/gyosei/shiseijoho/nyusatsukanrenjoho/14787.html": "2026-11-26",
     "city:city.ito.shizuoka.jp/gyosei/shiseijoho/nyusatsukanrenjoho/14828.html": "2026-11-26",
+    "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1013392.html": "2026-12-02",
     "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016344.html": "2026-11-26",
     "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016892.html": "2026-11-26",
     "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1017158.html": "2026-11-26",
