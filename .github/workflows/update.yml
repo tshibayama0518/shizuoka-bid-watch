@@ -9,6 +9,10 @@ on:
         description: 'まとめメールも送る（Gmail設定時。通常の手動実行では送らない）'
         type: boolean
         default: false
+      mail_only:
+        description: 'データ更新はせず、今あるデータでまとめメールだけすぐ送る'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -26,6 +30,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: PDF読み取りツールを準備
+        if: ${{ !inputs.mail_only }}
         run: |
           if ! command -v pdftotext > /dev/null; then
             sudo apt-get update -q > /dev/null
@@ -34,12 +39,14 @@ jobs:
           pdftotext -v
 
       - name: 案件を収集
+        if: ${{ !inputs.mail_only }}
         shell: pwsh
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: ./scripts/collect.ps1
 
       - name: 変更をコミット
+        if: ${{ !inputs.mail_only }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -57,7 +64,7 @@ jobs:
           MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
           MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
-          SEND_NOW: ${{ github.event_name == 'schedule' || inputs.send_mail == true }}
+          SEND_NOW: ${{ github.event_name == 'schedule' || inputs.send_mail == true || inputs.mail_only == true }}
         run: |
           n=$(python3 scripts/daily_mail.py docs/data.json)
           echo "新着: $n 件"
