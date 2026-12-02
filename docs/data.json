@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:03:39+09:00",
+  "updatedAt": "2026-12-03T08:13:13+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -9,6 +9,75 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "city:city.kosai.shizuoka.jp/sangyo_shigoto/nyusatsu_keiyaku/20447.html",
+      "source": "湖西市HP",
+      "title": "【公募型見積り合わせ】備蓄食(アルファ米・保存水・カレー)購入",
+      "org": "湖西市",
+      "city": "湖西市",
+      "kind": "",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "url": "https://www.city.kosai.shizuoka.jp/sangyo_shigoto/nyusatsu_keiyaku/20447.html",
+      "published": "2026-12-02",
+      "deadline": "2026-12-16",
+      "summary": "令和8年度 学校給食センター備蓄食(アルファ米)購入 令和8年度 学校給食センター備蓄食(保存水)購入 令和8年度 学校給食センター備蓄食(カレー)購入 令和8年12月2日掲載 令和8年12月2日 3件の物品供給契約に当たって、公募による見積り合わせを行います。 見積書の提出期限は令和8年12月16日正午です。 公示(公募型見積り合わせ) (PDFファイル: 95.3KB) 様式集 (圧縮ファイル: 33.2KB) 仕様書・請書・契約約…",
+      "closed": false,
+      "firstSeen": "2026-12-03",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": false,
+      "enriched": true
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/koukokuji2/index.htm",
+      "source": "沼津市HP",
+      "title": "令和8年度 史跡興国寺城跡 伝天守台石垣解体調査業務委託契約候補者選定に係るプロポーザル",
+      "org": "沼津市",
+      "city": "沼津市",
+      "kind": "",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/koukokuji2/index.htm",
+      "published": "2026-12-02",
+      "deadline": "2026-12-22",
+      "summary": "の実施について 2026年12月2日更新 史跡興国寺城跡は、北條早雲(伊勢宗瑞)旗揚げの城として知られ、戦国時代に東駿河地域の軍事的拠点機能を果たした城郭です。その重要性から平成6年度には国史跡指定を受け、これまで沼津市は用地取得、発掘調査等を実施して史跡の保存や内容解明に努めてきました。その結果をもとに令和7年度には『史跡興国寺城跡整備基本計画』を策定しました。 本業務は、こうした課題に対応するため、『史跡興国寺城跡整備基本計画』に基…",
+      "closed": false,
+      "firstSeen": "2026-12-03",
+      "budget": 14729000,
+      "budgetLabel": "提案限度額",
+      "region": "",
+      "qual": true,
+      "enriched": true
+    },
+    {
+      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/kosodate-guidebook.html",
+      "source": "焼津市HP",
+      "title": "令和9年度焼津市子育てガイドブック作成業務委託に関する公募型プロポーザル",
+      "org": "焼津市",
+      "city": "焼津市",
+      "kind": "",
+      "tags": [
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/kosodate-guidebook.html",
+      "published": "2026-12-02",
+      "deadline": "2026-12-09",
+      "summary": "公募型プロポーザルの公告 令和9年度焼津市子育てガイドブック作成業務委託について、公募型プロポーザルを実施するので次のとおり公告します。 公告(PDF:52KB) (別ウインドウで開きます) 業務の概要 委託業務名 令和9年度焼津市子育てガイドブック作成業務委託 業務内容 焼津市の子育て支援制度及び子育て関連施設の情報を、子育て世帯に分かりやすく、また、利用しやすいよう周知するための子育てガイドブックを作成する。 詳細は実施要領、仕様書…",
+      "closed": false,
+      "firstSeen": "2026-12-03",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": true,
+      "enriched": true
+    },
     {
       "id": "city:city.hamamatsu.shizuoka.jp/c-doboku-e/bid/higashihamakita/higasiku/r8/r8kosonnbokubassai.html",
       "source": "浜松市HP",
@@ -783,29 +852,6 @@
       "enriched": true
     },
     {
-      "id": "city:city.shizuoka.lg.jp/s6725/s013246.html",
-      "source": "静岡市HP",
-      "title": "公募型プロポーザル「静岡市立登呂博物館ミュージアムショップ運営業務」",
-      "org": "静岡市",
-      "city": "静岡市",
-      "kind": "",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "url": "https://www.city.shizuoka.lg.jp/s6725/s013246.html",
-      "published": "2026-11-13",
-      "deadline": "2026-12-02",
-      "summary": "静岡市では、特別史跡登呂遺跡と一体化した博物館として、静岡市立登呂博物館を設置、運営しています。 本プロポーザルでは、博物館内に設置するミュージアムショップを運営するのにふさわしい事業者を募集・選定します。 質問の回答 質問はありませんでした。 募集概要 業務名 静岡市立登呂博物館ミュージアムショップ運営業務 募集要項 令和9年度静岡市立登呂博物館ミュージアムショップ運営業務公募型プロポーザル実施要項(PDF:192KB) のとおり 業…",
-      "closed": false,
-      "firstSeen": "2026-11-26",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
       "id": "city:city.shizuoka.lg.jp/s8937/s012509.html",
       "source": "静岡市HP",
       "title": "静岡市賤機都市山村交流センター指定管理者募集(非公募)",
@@ -1384,6 +1430,7 @@
     "city:city.kakegawa.shizuoka.jp/gyosei/docs/982328.html": "2026-11-26",
     "city:city.kakegawa.shizuoka.jp/gyosei/docs/985175.html": "2026-11-26",
     "city:city.kikugawa.shizuoka.jp/shoukoukankou/2023kowa-kingubosyuu.html": "2026-11-26",
+    "city:city.kosai.shizuoka.jp/sangyo_shigoto/nyusatsu_keiyaku/20447.html": "2026-12-03",
     "city:city.kosai.shizuoka.jp/sangyo_shigoto/nyusatsu_keiyaku/nyusatsu_koubo/20278.html": "2026-11-26",
     "city:city.kosai.shizuoka.jp/sangyo_shigoto/nyusatsu_keiyaku/nyusatsu_koubo/9874.html": "2026-11-26",
     "city:city.kosai.shizuoka.jp/soshikiichiran/joho/gyomuannai/4/request_for_proposal/20150.html": "2026-11-26",
@@ -1446,6 +1493,7 @@
     "city:city.numazu.shizuoka.jp/business/proposal/2026/kodomobunka/index.htm": "2026-11-26",
     "city:city.numazu.shizuoka.jp/business/proposal/2026/koseki_system/index.htm": "2026-11-26",
     "city:city.numazu.shizuoka.jp/business/proposal/2026/koukokuji/index.htm": "2026-11-26",
+    "city:city.numazu.shizuoka.jp/business/proposal/2026/koukokuji2/index.htm": "2026-12-03",
     "city:city.numazu.shizuoka.jp/business/proposal/2026/koukyokukan/index.htm": "2026-11-26",
     "city:city.numazu.shizuoka.jp/business/proposal/2026/kyuyo/index.htm": "2026-11-27",
     "city:city.numazu.shizuoka.jp/business/proposal/2026/okuyamibook/index.htm": "2026-11-26",
@@ -1531,6 +1579,7 @@
     "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00046.html": "2026-11-26",
     "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00048.html": "2026-11-26",
     "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00049.html": "2026-11-26",
+    "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/kosodate-guidebook.html": "2026-12-03",
     "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/p-80022.html": "2026-11-26",
     "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/p-80056.html": "2026-11-26",
     "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/p-80064.html": "2026-11-26",
@@ -1608,6 +1657,7 @@
     "pref:1030496": "2026-11-26",
     "pref:1054305": "2026-11-26",
     "pref:1064497": "2026-11-26",
+    "pref:1078807": "2026-12-03",
     "pref:1079370": "2026-11-26",
     "pref:1080266": "2026-11-26",
     "pref:1081371": "2026-11-26",

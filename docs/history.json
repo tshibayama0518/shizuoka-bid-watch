@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:03:39+09:00",
+  "updatedAt": "2026-12-03T08:13:13+09:00",
   "forecast": [
     {
       "key": "磐田市|向陽学府調理場給食調理等",
@@ -287,6 +287,22 @@
       "lastDate": "2026-02-04",
       "years": 1,
       "lastWinner": "一般社団法人てのひら",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "静岡市|静岡市生活困窮世帯ひとり親家庭等の子どもへの学習支援業務及び静岡市生活困窮世帯ひとり親家庭等の子どもへの生活支援",
+      "expected": "2027-02-05",
+      "title": "公募型プロポーザル「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの学習支援業務」及び「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの生活支援業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/s2873/s009133.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-05",
+      "years": 1,
+      "lastWinner": "一般社団法人静岡市母子寡婦福祉会",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -1308,6 +1324,23 @@
         "budget": 0
       }
     ],
+    "沼津市|史跡興国寺城跡伝天守台石垣解体調査": [
+      {
+        "date": "2026-12-02",
+        "est": "2026-12-02",
+        "kind": "notice",
+        "title": "令和8年度 史跡興国寺城跡 伝天守台石垣解体調査業務委託契約候補者選定に係るプロポーザル",
+        "org": "沼津市",
+        "source": "沼津市HP",
+        "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/koukokuji2/index.htm",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 14729000
+      }
+    ],
     "沼津市|沼津まちなか自動運転実証マネジメント等": [
       {
         "date": "2025-11-19",
@@ -1801,6 +1834,23 @@
         "budget": 89397000
       }
     ],
+    "湖西市|公募型見積り合わせ備蓄食アルファ米保存水カレー購入": [
+      {
+        "date": "2026-12-02",
+        "est": "2026-12-02",
+        "kind": "notice",
+        "title": "【公募型見積り合わせ】備蓄食(アルファ米・保存水・カレー)購入",
+        "org": "湖西市",
+        "source": "湖西市HP",
+        "url": "https://www.city.kosai.shizuoka.jp/sangyo_shigoto/nyusatsu_keiyaku/20447.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "湖西市|湖西市立小中学校ICT支援員配置": [
       {
         "date": "2026-11-16",
@@ -2118,6 +2168,23 @@
         "budget": 0
       }
     ],
+    "焼津市|焼津市アバターを活用した自動運転移動サービス社会実装調査": [
+      {
+        "date": "2026-12-01",
+        "est": "2026-10-22",
+        "kind": "result",
+        "title": "令和8年度焼津市アバターを活用した自動運転移動サービス社会実装調査業務委託に係る公募型プロポーザル",
+        "org": "焼津市",
+        "source": "焼津市HP",
+        "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00048.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "NTT西日本株式会社",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "焼津市|焼津市グループウェア更新": [
       {
         "date": "2026-08-10",
@@ -2265,6 +2332,23 @@
           "その他"
         ],
         "winner": "株式会社ジャパンインターナショナル総合研究所",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "焼津市|焼津市子育てガイドブック作成": [
+      {
+        "date": "2026-12-02",
+        "est": "2026-12-02",
+        "kind": "notice",
+        "title": "令和9年度焼津市子育てガイドブック作成業務委託に関する公募型プロポーザル",
+        "org": "焼津市",
+        "source": "焼津市HP",
+        "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/kosodate-guidebook.html",
+        "tags": [
+          "デザイン・広報・映像"
+        ],
+        "winner": "",
         "amount": "",
         "budget": 0
       }
