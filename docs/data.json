@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:13:13+09:00",
+  "updatedAt": "2026-12-04T08:02:39+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -7,8 +7,33 @@
     "デザイン・広報・映像",
     "その他"
   ],
-  "errors": [],
+  "errors": [
+    "御殿場市の一覧ページから案件を1件も取得できませんでした（サイト構成が変わった可能性があります）"
+  ],
   "items": [
+    {
+      "id": "city:city.kosai.shizuoka.jp/soshikiichiran/shisankeieika/gyomuannai/6/20477.html",
+      "source": "湖西市HP",
+      "title": "令和 8 年度不用金属製什器等売払に係る一般競争入札",
+      "org": "湖西市",
+      "city": "湖西市",
+      "kind": "",
+      "tags": [
+        "デザイン・広報・映像"
+      ],
+      "proposal": false,
+      "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/shisankeieika/gyomuannai/6/20477.html",
+      "published": "2026-12-03",
+      "deadline": "2026-12-09",
+      "summary": "令和 8 年度不用金属製什器等売払に係る一般競争入札 標題の件について入札書の提出を希望される方は添付様式を確認の上、提出をお願いします。 入札公告 1.件名 令和8年度不用金属製什器等売却 2.公告等 入札実施要領(PDFファイル:263.7KB) 入札公告(PDFファイル:167KB) 3.提出物 入札書(様式第2号)(PDFファイル:60.3KB) 4.提出期日 令和8年12月16日17時必着(詳細は広告参照のこと) 仕様書 (P…",
+      "closed": false,
+      "firstSeen": "2026-12-04",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": false,
+      "enriched": true
+    },
     {
       "id": "city:city.kosai.shizuoka.jp/sangyo_shigoto/nyusatsu_keiyaku/20447.html",
       "source": "湖西市HP",
@@ -215,98 +240,6 @@
       "firstSeen": "2026-12-01",
       "budget": 3979800,
       "budgetLabel": "見積上限額",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
-      "id": "city:city.fujinomiya.lg.jp/1035300000/p002587.html",
-      "source": "富士宮市HP",
-      "title": "富士宮市生活困窮者家計改善支援事業委託業務 公募型プロポーザル",
-      "org": "富士宮市",
-      "city": "富士宮市",
-      "kind": "",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "url": "https://www.city.fujinomiya.lg.jp/1035300000/p002587.html",
-      "published": "2026-11-27",
-      "deadline": "2026-12-03",
-      "summary": "富士宮市生活困窮者家計改善支援事業委託業務の公募型プロポーザルを実施します。 富士宮市生活困窮者家計改善支援事業委託業務 事業の目的 本事業は、家計収支の均衡がとれていないなど、家計に課題を抱える生活困窮者・特定被保護者からの相談に応じ、相談者とともに家計の状況を明らかにして家計の改善の意欲を引き出した上で、家計の視点から必要な情報提供や専門的な助言・指導等を行うことにより、相談者自身の家計を管理する力を高め、早期に生活が再生されること…",
-      "closed": false,
-      "firstSeen": "2026-11-28",
-      "budget": 39264000,
-      "budgetLabel": "上限金額",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
-      "id": "city:city.fujinomiya.lg.jp/1035300000/p002588.html",
-      "source": "富士宮市HP",
-      "title": "富士宮市生活困窮者自立相談支援事業委託業務 公募型プロポーザル",
-      "org": "富士宮市",
-      "city": "富士宮市",
-      "kind": "",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "url": "https://www.city.fujinomiya.lg.jp/1035300000/p002588.html",
-      "published": "2026-11-27",
-      "deadline": "2026-12-03",
-      "summary": "富士宮市生活困窮者自立相談支援事業委託業務の公募型プロポーザルを実施します。 富士宮市生活困窮者自立相談支援事業委託業務 事業の目的 生活困窮者が抱える多様で複合的な問題について、生活困窮者及び生活困窮者の家族その他の関係者からの相談に応じ、本人の状態に応じた包括的かつ継続的な相談支援等を実施し、並びに関係機関との連絡調整を行うとともに、富士宮市における地域課題を把握し、制度横断的な支援体制を構築することにより、生活困窮者の自立の促進を…",
-      "closed": false,
-      "firstSeen": "2026-11-28",
-      "budget": 73315000,
-      "budgetLabel": "上限金額",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
-      "id": "city:city.fujinomiya.lg.jp/1035300000/p002589.html",
-      "source": "富士宮市HP",
-      "title": "富士宮市生活困窮者就労準備支援事業委託業務 公募型プロポーザル",
-      "org": "富士宮市",
-      "city": "富士宮市",
-      "kind": "",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "url": "https://www.city.fujinomiya.lg.jp/1035300000/p002589.html",
-      "published": "2026-11-27",
-      "deadline": "2026-12-03",
-      "summary": "富士宮市生活困窮者就労準備支援事業委託業務の公募型プロポーザルを実施します。 富士宮市生活困窮者就労準備支援事業委託業務 事業の目的 本事業は、就労に必要な実践的な知識・技能等が不足しているだけではなく、複合的な課題があり、生活リズムが崩れている、社会との関わりに不安を抱えている、就労意欲が低下している等の理由で就労に向けた準備が整っていない生活困窮者に対して、一般就労に向けた準備としての基礎能力の形成からの支援を、計画的かつ一貫して実…",
-      "closed": false,
-      "firstSeen": "2026-11-28",
-      "budget": 57453000,
-      "budgetLabel": "上限金額",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
-      "id": "city:city.fujinomiya.lg.jp/1035300000/p002590.html",
-      "source": "富士宮市HP",
-      "title": "富士宮市生活困窮者子どもの学習・生活支援事業委託業務 公募型プロポーザル",
-      "org": "富士宮市",
-      "city": "富士宮市",
-      "kind": "",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "url": "https://www.city.fujinomiya.lg.jp/1035300000/p002590.html",
-      "published": "2026-11-27",
-      "deadline": "2026-12-03",
-      "summary": "富士宮市生活困窮者子どもの学習・生活支援事業委託業務の公募型プロポーザルを実施します。 富士宮市生活困窮者子どもの学習・生活支援事業委託業務 事業の目的 本事業は、生活困窮世帯の子どもたちが健やかに育成される環境を整備するため、学習支援、保護者も含めた生活習慣・育成環境の改善及び子どもへの居場所の提供等の取組を推進することを目的とする。 事業の概要 (1)業務名:富士宮市生活困窮者子どもの学習・生活支援事業委託業務 (2)事業内容:別添…",
-      "closed": false,
-      "firstSeen": "2026-11-28",
-      "budget": 41085000,
-      "budgetLabel": "上限金額",
       "region": "",
       "qual": false,
       "enriched": true
@@ -1439,6 +1372,7 @@
     "city:city.kosai.shizuoka.jp/soshikiichiran/keiyakukensashitsu/gyomuannai/2/1/2/20228.html": "2026-11-26",
     "city:city.kosai.shizuoka.jp/soshikiichiran/keiyakukensashitsu/gyomuannai/2/1/2/20335.html": "2026-11-26",
     "city:city.kosai.shizuoka.jp/soshikiichiran/kenkozoshinka/nyuusatu/20340.html": "2026-11-26",
+    "city:city.kosai.shizuoka.jp/soshikiichiran/shisankeieika/gyomuannai/6/20477.html": "2026-12-04",
     "city:city.kosai.shizuoka.jp/soshikiichiran/toshokan/gyomuannai/nyusatsu/20254.html": "2026-11-26",
     "city:city.kosai.shizuoka.jp/soshikiichiran/toshokan/gyomuannai/nyusatsu/20255.html": "2026-11-26",
     "city:city.makinohara.shizuoka.jp/soshiki/43/61816.html": "2026-11-26",

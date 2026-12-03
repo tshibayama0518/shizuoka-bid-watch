@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:13:13+09:00",
+  "updatedAt": "2026-12-04T08:02:39+09:00",
   "forecast": [
     {
       "key": "磐田市|向陽学府調理場給食調理等",
@@ -259,22 +259,6 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市立中学校における採点支援システム提供",
-      "expected": "2027-02-04",
-      "title": "磐田市立中学校における採点支援システム提供業務プロポーザル審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016254.html",
-      "tags": [
-        "Web・IT"
-      ],
-      "lastDate": "2026-02-04",
-      "years": 1,
-      "lastWinner": "株式会社シンプルエデュケーション",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "静岡市|子どもの学習意欲向上",
       "expected": "2027-02-04",
       "title": "公募型プロポーザル「子どもの学習意欲向上事業」",
@@ -287,6 +271,22 @@
       "lastDate": "2026-02-04",
       "years": 1,
       "lastWinner": "一般社団法人てのひら",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市立中学校における採点支援システム提供",
+      "expected": "2027-02-04",
+      "title": "磐田市立中学校における採点支援システム提供業務プロポーザル審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016254.html",
+      "tags": [
+        "Web・IT"
+      ],
+      "lastDate": "2026-02-04",
+      "years": 1,
+      "lastWinner": "株式会社シンプルエデュケーション",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -1832,6 +1832,23 @@
         "winner": "",
         "amount": "",
         "budget": 89397000
+      }
+    ],
+    "湖西市|不用金属製什器等売払に係る一般競争入札": [
+      {
+        "date": "2026-12-03",
+        "est": "2026-12-03",
+        "kind": "notice",
+        "title": "令和 8 年度不用金属製什器等売払に係る一般競争入札",
+        "org": "湖西市",
+        "source": "湖西市HP",
+        "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/shisankeieika/gyomuannai/6/20477.html",
+        "tags": [
+          "デザイン・広報・映像"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
       }
     ],
     "湖西市|公募型見積り合わせ備蓄食アルファ米保存水カレー購入": [
