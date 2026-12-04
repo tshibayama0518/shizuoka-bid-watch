@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:20:20+09:00",
+  "updatedAt": "2026-12-04T12:47:44+09:00",
   "forecast": [
     {
       "key": "磐田市|向陽学府調理場給食調理等",
@@ -341,6 +341,23 @@
         "budget": 0
       }
     ],
+    "するが企画観光局|メディアマーケティング次年度計画策定業務の実施についてご案内": [
+      {
+        "date": "2026-12-04",
+        "est": "2026-12-04",
+        "kind": "notice",
+        "title": "令和8年度 メディアマーケティング次年度計画策定業務の公募型プロポーザルの実施について(ご案内)",
+        "org": "するが企画観光局",
+        "source": "するが企画観光局HP",
+        "url": "https://www.visit-shizuoka.com/business/news/detail_83.html",
+        "tags": [
+          "デザイン・広報・映像"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "三島市|SNS活用プロモーション": [
       {
         "date": "2026-08-03",
@@ -525,6 +542,57 @@
         ],
         "winner": "株式会社環境アセスメントセンター",
         "amount": "4,400,000円",
+        "budget": 0
+      }
+    ],
+    "吉田町|再生可能エネルギーによる持続可能なまちづくり実現に向けた調査設計": [
+      {
+        "date": "2026-12-04",
+        "est": "2026-10-25",
+        "kind": "result",
+        "title": "令和8年度再生可能エネルギーによる持続可能なまちづくり実現に向けた調査設計業務委託プロポーザル",
+        "org": "吉田町",
+        "source": "吉田町HP",
+        "url": "https://www.town.yoshida.shizuoka.jp/9816.htm",
+        "tags": [
+          "デザイン・広報・映像"
+        ],
+        "winner": "株式会社オリエンタルコンサルタンツ静岡事務所",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "吉田町|実施方針の公表についてPFI": [
+      {
+        "date": "2026-12-04",
+        "est": "2026-12-04",
+        "kind": "notice",
+        "title": "実施方針の公表について(PFI事業)",
+        "org": "吉田町",
+        "source": "吉田町HP",
+        "url": "https://www.town.yoshida.shizuoka.jp/9604.htm",
+        "tags": [
+          "デザイン・広報・映像"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "吉田町|実施方針の策定の見通しの公表についてPFI": [
+      {
+        "date": "2026-12-04",
+        "est": "2026-12-04",
+        "kind": "notice",
+        "title": "実施方針の策定の見通しの公表について(PFI事業)",
+        "org": "吉田町",
+        "source": "吉田町HP",
+        "url": "https://www.town.yoshida.shizuoka.jp/9581.htm",
+        "tags": [
+          "デザイン・広報・映像"
+        ],
+        "winner": "",
+        "amount": "",
         "budget": 0
       }
     ],
@@ -1320,6 +1388,23 @@
           "その他"
         ],
         "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "東伊豆町|町有財産管理システム導入": [
+      {
+        "date": "2026-09-28",
+        "est": "2026-08-19",
+        "kind": "result",
+        "title": "令和8年度 町有財産管理システム導入業務委託に係る公募型プロポーザルの実施について",
+        "org": "東伊豆町",
+        "source": "東伊豆町HP",
+        "url": "https://www.town.higashiizu.lg.jp/shigoto_sangyo/proposal/2626.html",
+        "tags": [
+          "Web・IT"
+        ],
+        "winner": "国際航業株式会社",
         "amount": "",
         "budget": 0
       }
@@ -3565,6 +3650,40 @@
         "budget": 0
       }
     ],
+    "静岡大学|浜松キャンパス就活イベントの企画運営": [
+      {
+        "date": "2026-12-04",
+        "est": "2026-12-04",
+        "kind": "notice",
+        "title": "令和9年度浜松キャンパス就活イベントの企画・運営",
+        "org": "静岡大学",
+        "source": "静岡大学HP",
+        "url": "https://www.shizuoka.ac.jp/outline/info/chotatsu/kobo/document/2026/2026kobo6.pdf",
+        "tags": [
+          "イベント"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "静岡大学|静岡大学浜松キャンパス求人連携デジタルサイネージ設置運営": [
+      {
+        "date": "2026-12-04",
+        "est": "2026-12-04",
+        "kind": "notice",
+        "title": "静岡大学浜松キャンパス求人連携デジタルサイネージ設置運営業務",
+        "org": "静岡大学",
+        "source": "静岡大学HP",
+        "url": "https://www.shizuoka.ac.jp/outline/info/chotatsu/kobo/document/2026/2026kobo5.pdf",
+        "tags": [
+          "Web・IT"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "静岡市|SDGs推進イベント事業会場設営及び運営": [
       {
         "date": "2026-06-24",
@@ -4176,6 +4295,23 @@
         "winner": "",
         "amount": "",
         "budget": 0
+      }
+    ],
+    "静岡県産業振興財団|RoboNext静岡県ブースに係る設営等": [
+      {
+        "date": "2026-12-04",
+        "est": "2026-12-04",
+        "kind": "notice",
+        "title": "「RoboNext2026」静岡県ブースに係る設営等業務 企画提案コンペの実施について",
+        "org": "静岡県産業振興財団",
+        "source": "静岡県産業振興財団HP",
+        "url": "https://www.ric-shizuoka.or.jp/news_topics/news.php?id=174",
+        "tags": [
+          "イベント"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 2080000
       }
     ],
     "静岡県磐田市|磐田市課税原票管理システムサーバ関連機器賃貸借制限付一般競争入札": [
