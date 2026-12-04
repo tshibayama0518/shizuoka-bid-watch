@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:54:15+09:00",
+  "updatedAt": "2026-12-04T12:20:20+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -9,6 +9,29 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "city:aoi-forum.jp/info/13146/",
+      "source": "AOI機構（AOIフォーラム）HP",
+      "title": "令和8年度第2回AOIフォーラムビジネス交流会運営業務委託に係る受託事業者の募集",
+      "org": "AOI機構（AOIフォーラム）",
+      "city": "AOI機構（AOIフォーラム）",
+      "kind": "",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": false,
+      "url": "https://aoi-forum.jp/info/13146/",
+      "published": "2026-12-03",
+      "deadline": "2026-12-10",
+      "summary": "令和8年度第2回AOIフォーラムビジネス交流会運営業務受託事業者の募集について その他 2026.12.03 令和8年度第2回AOIフォーラムビジネス交流会運営業務を受託する事業者を募集します。参加を希望する事業者は、仕様書等を確認の上、期限までに見積書を提出してください。 令和8年12月3日 1 業務の内容 (1)業務名 令和8年度第2回AOIフォーラムビジネス交流会運営業務 (2)業務内容 令和8年度第2回AOIフォーラムビジネス交…",
+      "closed": false,
+      "firstSeen": "2026-12-04",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": false,
+      "enriched": true
+    },
     {
       "id": "city:city.kosai.shizuoka.jp/soshikiichiran/shisankeieika/gyomuannai/6/20477.html",
       "source": "湖西市HP",
@@ -1273,6 +1296,7 @@
     }
   ],
   "seen": {
+    "city:aoi-forum.jp/info/13146/": "2026-12-04",
     "city:city.atami.lg.jp/jigyosha/nyusatsu/1001735/1018602.html": "2026-11-26",
     "city:city.atami.lg.jp/jigyosha/nyusatsu/1001735/1019212.html": "2026-11-26",
     "city:city.atami.lg.jp/jigyosha/nyusatsu/1013610.html": "2026-11-26",
