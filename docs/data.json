@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:02:39+09:00",
+  "updatedAt": "2026-12-04T09:54:15+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -7,9 +7,7 @@
     "デザイン・広報・映像",
     "その他"
   ],
-  "errors": [
-    "御殿場市の一覧ページから案件を1件も取得できませんでした（サイト構成が変わった可能性があります）"
-  ],
+  "errors": [],
   "items": [
     {
       "id": "city:city.kosai.shizuoka.jp/soshikiichiran/shisankeieika/gyomuannai/6/20477.html",
