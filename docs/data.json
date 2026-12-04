@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:22:19+09:00",
+  "updatedAt": "2026-12-05T07:16:03+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -398,30 +398,6 @@
       "summary": "第32回静岡県議会議員選挙 第32回静岡県議会議員選挙有権者臨時啓発業務に係る委託業者を選定するため、プロポーザルを実施します。 詳細は、以下の資料をご覧ください。 説明会資料(令和8年12月1日開催) (PDF 865.8KB) (様式1)参加表明書 (Word 9.1KB) (様式2)企画提案書 (Word 12.0KB) (様式3・4)誓約書 (Word 16.5KB) PDFファイルをご覧いただくには、「Adobe(R) Rea…",
       "closed": false,
       "firstSeen": "2026-11-27",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
-      "id": "kkj:c2hpenVva2EvYXRhbWlfY2l0eS8yMDI2LzIwMjYxMTI3XzAwMzMxCg==",
-      "source": "官公需ポータル",
-      "title": "市制施行90周年記念事業広報物・記念品等作成業務委託",
-      "org": "静岡県熱海市",
-      "city": "熱海市",
-      "kind": "役務",
-      "tags": [
-        "イベント",
-        "デザイン・広報・映像"
-      ],
-      "proposal": false,
-      "url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/365/3-1kou.pdf",
-      "published": "2026-11-27",
-      "deadline": "2026-12-04",
-      "summary": "市制施行90周年記念事業広報物・記念品等作成業務委託 下記の業務委託について、制限付一般競争入札を行うので、熱海市契約規則(平成20年熱海市規則第16号)第7条の規定に基づき公告し執行する。 熱海市 市長 齊 藤 栄1 入札執行者 熱海市 市長 齊 藤 栄2 入札に付する事項(1) 入札番号(2) 委託業務名(3) 委託場所(4) 委託概要等(5) 委託期限(6) 委託予定価格3 入札に参加する者に必要な資格に関する事項(1) 地方自治…",
-      "closed": false,
-      "firstSeen": "2026-11-28",
       "budget": 0,
       "budgetLabel": "",
       "region": "",
@@ -850,29 +826,6 @@
       "summary": "郵便入札の公告(令和8年12月11日入札)158~160号 令和8年度入札公告を次のとおり行います。 「郵便入札の執行について」の内容を必ずご確認ください。 郵便入札の執行について 公告 公告日 令和8年11月13日(金曜日) 縦覧期間 令和8年11月13日(金曜日)午前9時から 令和8年12月10日(木曜日)午後5時まで 設計図書等への質疑受付期限 令和8年12月2日(水曜日)午後5時まで 入札書提出期限 令和8年12月10日(木曜日…",
       "closed": false,
       "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s5783/s013093.html",
-      "source": "静岡市HP",
-      "title": "公募型プロポーザル「静岡市長田屋内遊び場整備運営事業」",
-      "org": "静岡市",
-      "city": "静岡市",
-      "kind": "",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "url": "https://www.city.shizuoka.lg.jp/s5783/s013093.html",
-      "published": "2026-11-13",
-      "deadline": "2026-12-04",
-      "summary": "市では、旧蒲原保健福祉センター及び旧長田保健福祉センターを活用し、天候に左右されずに安心して遊べる「屋内型こどもの遊び場」の整備を進めています。 旧長田保健福祉センターを活用した屋内型こどもの遊び場の整備の実施にあたり、公募型プロポーザル方式にて事業者の募集を行います。 質問に対する回答(2026年10月30日) 質問・回答一覧(PDF:5,934KB) 参考資料_アスベスト試験成績表(PDF:2,821KB) 訂正済み資料 指定管理業…",
-      "closed": false,
-      "firstSeen": "2026-11-26",
-      "budget": 136428000,
-      "budgetLabel": "提案上限額",
-      "region": "・静岡市内に営業所",
-      "qual": true,
-      "enriched": true
     },
     {
       "id": "city:city.shizuoka.lg.jp/s8937/s012509.html",
@@ -1378,6 +1331,7 @@
     "city:city.fuji.shizuoka.jp/1005330000/p008634.html": "2026-11-26",
     "city:city.fuji.shizuoka.jp/1005330000/p008635.html": "2026-11-26",
     "city:city.fuji.shizuoka.jp/1015130000/p007723.html": "2026-11-26",
+    "city:city.fuji.shizuoka.jp/1020070000/p005504.html": "2026-12-05",
     "city:city.fuji.shizuoka.jp/1023100000/p007694.html": "2026-11-26",
     "city:city.fuji.shizuoka.jp/1030050000/p007723.html": "2026-11-26",
     "city:city.fuji.shizuoka.jp/1035050000/p007736.html": "2026-11-26",
