@@ -122,6 +122,74 @@
       "allowEmpty": true
     },
     {
+      "name": "東伊豆町",
+      "lists": [],
+      "updateJson": "https://www.town.higashiizu.lg.jp/index.update.json",
+      "updateNamePattern": "^(?!.*(結果|資格)).*(プロポーザル|企画提案|コンペ|公募型|業務委託|受託者|事業者募集|事業者を募集|指定管理者募集|指定管理者の募集|入札公告|一般競争入札)"
+    },
+    {
+      "name": "川根本町",
+      "lists": [],
+      "updateJson": "https://www.town.kawanehon.shizuoka.jp/index.update.json",
+      "updateNamePattern": "^(?!.*(結果|資格)).*(プロポーザル|企画提案|コンペ|公募型|業務委託|受託者|事業者募集|事業者を募集|指定管理者募集|指定管理者の募集|入札公告|一般競争入札)"
+    },
+    {
+      "name": "森町",
+      "lists": [],
+      "updateJson": "https://www.town.morimachi.shizuoka.jp/index.update.json",
+      "updateNamePattern": "^(?!.*(結果|資格)).*(プロポーザル|企画提案|コンペ|公募型|業務委託|受託者|事業者募集|事業者を募集|指定管理者募集|指定管理者の募集|入札公告|一般競争入札)"
+    },
+    {
+      "name": "吉田町",
+      "lists": ["https://www.town.yoshida.shizuoka.jp/1222.htm"],
+      "linkPattern": "^https://www\\.town\\.yoshida\\.shizuoka\\.jp/\\d+\\.htm$",
+      "titlePattern": "^(?!.*(返礼品|結果)).*(プロポーザル|企画提案|PFI|業務委託|事業者募集|事業者を募集|指定管理者募集|指定管理者の募集|入札公告)",
+      "allowEmpty": true
+    },
+    {
+      "name": "小山町",
+      "lists": ["https://www.fuji-oyama.jp/soshiki/list1-1.html"],
+      "linkPattern": "^https://www\\.fuji-oyama\\.jp/page/\\d+\\.html$",
+      "titlePattern": "^(?!.*(結果|職員)).*(プロポーザル|企画提案|コンペ|業務委託|事業者募集|事業者を募集|指定管理者募集|入札公告|一般競争入札)",
+      "allowEmpty": true
+    },
+    {
+      "name": "松崎町",
+      "lists": ["https://www.town.matsuzaki.shizuoka.jp/docs/"],
+      "linkPattern": "^https://www\\.town\\.matsuzaki\\.shizuoka\\.jp/docs/\\d+/$",
+      "titlePattern": "^(?!.*(結果|資格)).*(プロポーザル|企画提案|コンペ|業務委託|事業者募集|事業者を募集|指定管理者募集|指定管理者の募集|入札公告|一般競争入札)",
+      "allowEmpty": true
+    },
+    {
+      "name": "静岡県産業振興財団",
+      "lists": ["https://www.ric-shizuoka.or.jp/news_topics/"],
+      "linkPattern": "^https://www\\.ric-shizuoka\\.or\\.jp/news_topics/news\\.php\\?id=\\d+$",
+      "titlePattern": "^(?!.*職員).*(企画提案|コンペ|プロポーザル|業務委託|委託業務|入札)",
+      "allowEmpty": true
+    },
+    {
+      "name": "するが企画観光局",
+      "lists": ["https://www.visit-shizuoka.com/business/news/index.html"],
+      "itemPattern": "<h3>(?<title>[^<]+)</h3>\\s*<div>(?:(?!</section>).)*?<a href=\"(?<url>[^\"]+)\"",
+      "linkPattern": "^https://www\\.visit-shizuoka\\.com/(business/news/detail_\\d+\\.html|lsc/upfile/.+\\.pdf)$",
+      "titlePattern": "プロポーザル|企画提案|コンペ|業務委託|委託|事業者募集|事業者の募集|入札",
+      "allowEmpty": true
+    },
+    {
+      "name": "静岡大学",
+      "lists": ["https://www.shizuoka.ac.jp/outline/info/chotatsu/kobo/"],
+      "linkPattern": "^https://www\\.shizuoka\\.ac\\.jp/outline/info/chotatsu/kobo/document/20(2[6-9]|[3-9]\\d)/\\d{4}kobo\\d+\\.pdf$",
+      "titlePattern": "^(?!【終了)",
+      "allowEmpty": true
+    },
+    {
+      "name": "伊豆半島ジオパーク推進協議会",
+      "lists": ["https://izugeopark.org/news/"],
+      "linkPattern": "^https://izugeopark\\.org/\\d{4}/\\d{2}/\\d{2}/[^/]+/\\?post_id=\\d+$",
+      "titlePattern": "プロポーザル|企画提案|コンペ|業務委託|委託|事業者募集|入札",
+      "allowEmpty": true
+    },
+    {
       "name": "静岡県立病院機構",
       "lists": [
         "https://www.shizuoka-pho.jp/auction-information/index.html",

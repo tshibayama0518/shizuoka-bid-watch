@@ -445,10 +445,12 @@ foreach ($c in $config.cities) {
                 if ($c.emptyPattern -and $h -match $c.emptyPattern) { $saysEmpty = $true }
                 $s = $h.IndexOf($(if ($c.bodyStart) { $c.bodyStart } else { '<h1' })); if ($s -lt 0) { $s = 0 }
                 $n = 0
-                foreach ($m in [regex]::Matches($h.Substring($s), '<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>')) {
-                    $href = ([Uri]::new([Uri]$lu, [System.Net.WebUtility]::HtmlDecode($m.Groups[1].Value))).AbsoluteUri
+                # itemPattern: タイトルがリンクの外（見出しなど）にある一覧用。名前付きグループ title と url を持つ正規表現
+                $itemRe = $(if ($c.itemPattern) { [regex]::new($c.itemPattern, 'Singleline') } else { [regex]::new('<a[^>]+href="(?<url>[^"]+)"[^>]*>(?<title>.*?)</a>') })
+                foreach ($m in $itemRe.Matches($h.Substring($s))) {
+                    $href = ([Uri]::new([Uri]$lu, [System.Net.WebUtility]::HtmlDecode($m.Groups['url'].Value))).AbsoluteUri
                     if ($href -notmatch $c.linkPattern) { continue }
-                    $t = ([regex]::Replace($m.Groups[2].Value, '<[^>]+>', '')).Trim()
+                    $t = ([regex]::Replace($m.Groups['title'].Value, '<[^>]+>', '')).Trim()
                     if ($t.Length -lt 4) { continue }
                     if ($c.titlePattern -and $t -notmatch $c.titlePattern) { continue }
                     $links += [pscustomobject]@{ url = $href; title = $t }
