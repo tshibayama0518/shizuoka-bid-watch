@@ -451,6 +451,9 @@ foreach ($c in $config.cities) {
                     $href = ([Uri]::new([Uri]$lu, [System.Net.WebUtility]::HtmlDecode($m.Groups['url'].Value))).AbsoluteUri
                     if ($href -notmatch $c.linkPattern) { continue }
                     $t = ([regex]::Replace($m.Groups['title'].Value, '<[^>]+>', '')).Trim()
+                    # itemPattern の任意グループ: date（一覧の掲載日。先頭に付けて掲載日として読ませる）、status（「受付終了」など）
+                    if ($m.Groups['status'].Success -and $m.Groups['status'].Value -match $closedRe) { $t = "$t（$($m.Groups['status'].Value.Trim())）" }
+                    if ($m.Groups['date'].Success -and $m.Groups['date'].Value) { $t = "$($m.Groups['date'].Value.Trim()) $t" }
                     if ($t.Length -lt 4) { continue }
                     if ($c.titlePattern -and $t -notmatch $c.titlePattern) { continue }
                     $links += [pscustomobject]@{ url = $href; title = $t }
@@ -485,7 +488,7 @@ foreach ($c in $config.cities) {
             $title = [regex]::Replace($title, '\s+', ' ').Trim()
             # 一覧のタイトル先頭に「2026-11-25NEW」のような日付がある場合は掲載日として使い、タイトルからは外す
             $listDate = ''
-            $ldm = [regex]::Match($title, '^(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})\s*(NEW|CHECK|New|new)?\s*')
+            $ldm = [regex]::Match($title, '^(\d{4})\s*[-/.年]\s*(\d{1,2})\s*[-/.月]\s*(\d{1,2})\s*日?\s*(NEW|CHECK|New|new)?\s*')
             if ($ldm.Success) {
                 $listDate = '{0}-{1:00}-{2:00}' -f [int]$ldm.Groups[1].Value, [int]$ldm.Groups[2].Value, [int]$ldm.Groups[3].Value
                 $title = $title.Substring($ldm.Length).Trim()

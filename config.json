@@ -143,7 +143,7 @@
       "name": "吉田町",
       "lists": ["https://www.town.yoshida.shizuoka.jp/1222.htm"],
       "linkPattern": "^https://www\\.town\\.yoshida\\.shizuoka\\.jp/\\d+\\.htm$",
-      "titlePattern": "^(?!.*(返礼品|結果)).*(プロポーザル|企画提案|PFI|業務委託|事業者募集|事業者を募集|指定管理者募集|指定管理者の募集|入札公告)",
+      "titlePattern": "^(?!.*(返礼品|結果)).*(プロポーザル|企画提案|業務委託|事業者募集|事業者を募集|指定管理者募集|指定管理者の募集|入札公告)",
       "allowEmpty": true
     },
     {
@@ -163,6 +163,7 @@
     {
       "name": "静岡県産業振興財団",
       "lists": ["https://www.ric-shizuoka.or.jp/news_topics/"],
+      "itemPattern": "<span class=\"date\">(?<date>[^<]+)</span>(?:(?!</li>).)*?<a\\s+href=\"(?<url>news\\.php\\?id=\\d+)\">(?<title>[^<]+)</a>\\s*</span>\\s*<span class=\"condition [a-z]+\">(?<status>[^<]*)</span>",
       "linkPattern": "^https://www\\.ric-shizuoka\\.or\\.jp/news_topics/news\\.php\\?id=\\d+$",
       "titlePattern": "^(?!.*職員).*(企画提案|コンペ|プロポーザル|業務委託|委託業務|入札)",
       "allowEmpty": true
@@ -170,7 +171,7 @@
     {
       "name": "するが企画観光局",
       "lists": ["https://www.visit-shizuoka.com/business/news/index.html"],
-      "itemPattern": "<h3>(?<title>[^<]+)</h3>\\s*<div>(?:(?!</section>).)*?<a href=\"(?<url>[^\"]+)\"",
+      "itemPattern": "<h3>(?<title>[^<]+)</h3>\\s*<div>\\s*<time[^>]*>(?<date>[^<]+)</time>(?:(?!</section>).)*?<a href=\"(?<url>[^\"]+)\"",
       "linkPattern": "^https://www\\.visit-shizuoka\\.com/(business/news/detail_\\d+\\.html|lsc/upfile/.+\\.pdf)$",
       "titlePattern": "プロポーザル|企画提案|コンペ|業務委託|委託|事業者募集|事業者の募集|入札",
       "allowEmpty": true
