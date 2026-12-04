@@ -436,10 +436,13 @@ foreach ($c in $config.cities) {
     try {
         $links = @()
         $jsonPages = 0
+        $saysEmpty = $false
         foreach ($lu in @($c.lists)) {
             if (-not $lu) { continue }
             try {
                 $h = Get-Html $lu
+                # 「現在、公告はありません」のように一覧が空だと明記されているときは、作り変えの警告を出さない
+                if ($c.emptyPattern -and $h -match $c.emptyPattern) { $saysEmpty = $true }
                 $s = $h.IndexOf($(if ($c.bodyStart) { $c.bodyStart } else { '<h1' })); if ($s -lt 0) { $s = 0 }
                 $n = 0
                 foreach ($m in [regex]::Matches($h.Substring($s), '<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>')) {
@@ -463,7 +466,7 @@ foreach ($c in $config.cities) {
             } catch { $errors += "$($c.name)の更新情報取得に失敗"; Write-Warning $errors[-1] }
         }
         # サイトの作り変えなどで1件も拾えなくなったら、一覧ページに警告を出す
-        if (@($c.lists | Where-Object { $_ }).Count -gt 0 -and -not $c.allowEmpty -and -not $c.updateJson -and @($links).Count -eq 0) {
+        if (@($c.lists | Where-Object { $_ }).Count -gt 0 -and -not $c.allowEmpty -and -not $c.updateJson -and -not $saysEmpty -and @($links).Count -eq 0) {
             $errors += "$($c.name)の一覧ページから案件を1件も取得できませんでした（サイト構成が変わった可能性があります）"
             Write-Warning $errors[-1]
         }

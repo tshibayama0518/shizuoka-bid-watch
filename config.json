@@ -149,7 +149,8 @@
       "name": "御殿場市",
       "lists": ["https://www.city.gotemba.lg.jp/bid/"],
       "linkPattern": "^https://www\\.city\\.gotemba\\.lg\\.jp/bid/bid-(p-info|1)/[^/]+/\\d+\\.html$",
-      "titlePattern": "プロポーザル|公告|委託|募集"
+      "titlePattern": "プロポーザル|公告|委託|募集",
+      "emptyPattern": "現在、公告はありません"
     },
     {
       "name": "下田市",
