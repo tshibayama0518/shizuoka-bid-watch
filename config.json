@@ -114,6 +114,14 @@
       "titlePattern": "プロポーザル|企画提案|公募|事業者募集|事業者を募集|業務委託|委託事業者|入札"
     },
     {
+      "name": "AOI機構（AOIフォーラム）",
+      "lists": ["https://aoi-forum.jp/info/"],
+      "linkPattern": "^https://aoi-forum\\.jp/info/\\d+/$",
+      "titlePattern": "プロポーザル|企画提案|コンペ|公募|募集|業務委託|委託|受託|入札",
+      "titleTail": "\\s*(?:その他|イベント|ニュース|会報誌|会員情報|コラム|プレスリリース)?\\s*(\\d{4})\\.(\\d{1,2})\\.(\\d{1,2})$",
+      "allowEmpty": true
+    },
+    {
       "name": "静岡県立病院機構",
       "lists": [
         "https://www.shizuoka-pho.jp/auction-information/index.html",

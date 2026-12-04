@@ -487,6 +487,13 @@ foreach ($c in $config.cities) {
             if ($ldm.Success) {
                 $listDate = '{0}-{1:00}-{2:00}' -f [int]$ldm.Groups[1].Value, [int]$ldm.Groups[2].Value, [int]$ldm.Groups[3].Value
                 $title = $title.Substring($ldm.Length).Trim()
+            } elseif ($c.titleTail) {
+                # 「タイトルその他2026.12.03」のように末尾にカテゴリ・日付がある一覧（AOIフォーラムなど）。titleTail は (年)(月)(日) を含む正規表現
+                $tdm = [regex]::Match($title, $c.titleTail)
+                if ($tdm.Success) {
+                    $listDate = '{0}-{1:00}-{2:00}' -f [int]$tdm.Groups[1].Value, [int]$tdm.Groups[2].Value, [int]$tdm.Groups[3].Value
+                    $title = $title.Substring(0, $tdm.Index).Trim()
+                }
             }
             $closed = [bool]($title -match $closedRe)
             if ($items.ContainsKey($id)) {
