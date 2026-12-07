@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:13:11+09:00",
+  "updatedAt": "2026-12-08T07:27:03+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -9,6 +9,38 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/1/6851.html",
+      "source": "函南町HP",
+      "title": "制限付一般競争入札の公告(令和8年12月22日執行予定)",
+      "org": "函南町",
+      "city": "函南町",
+      "kind": "",
+      "tags": [],
+      "proposal": false,
+      "url": "https://www.town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/1/6851.html",
+      "published": "2026-12-07",
+      "deadline": "",
+      "summary": "入札公告一覧 公告一覧 公告日 入札日 入札番号 件名 入札参加資格 施行箇所 契約期間 最低制限価格 前払金 部分払金 令和8年12月4日 令和8年12月22日 制171 給与支払報告書パンチ業務(単価契約)(PDFファイル:83.5KB) 保守管理等 函南町平井地内 契約締結の日から令和9年3月19日 無 無 有 (注釈)件名をクリックすると入札ごとの告示内容の詳細が表示されます。 (注釈)告示内容詳細をご覧になる場合、Adobe …",
+      "closed": false,
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/1/6854.html",
+      "source": "函南町HP",
+      "title": "工事等希望型一般競争入札の公告(令和8年12月22日執行予定)",
+      "org": "函南町",
+      "city": "函南町",
+      "kind": "",
+      "tags": [],
+      "proposal": false,
+      "url": "https://www.town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/1/6854.html",
+      "published": "2026-12-07",
+      "deadline": "",
+      "summary": "入札公告一覧 公告一覧 公告日 入札日 入札番号 件名 入札参加資格 施行箇所 契約期間 最低制限価格 前払金 部分払金 令和8年12月4日 令和8年12月22日 希172電 町道2-23号線分筆登記業務(PDFファイル:100.2KB) 測量業者又は土地家屋調査士 函南町桑原地内 契約締結の日から令和9年2月26日 有 無 無 (注釈)件名をクリックすると入札ごとの告示内容の詳細が表示されます。 (注釈)告示内容詳細をご覧になる場合、…",
+      "closed": false,
+      "firstSeen": "2026-12-08"
+    },
     {
       "id": "city:city.kikugawa.shizuoka.jp/shoukoukankou/koubo.html",
       "source": "菊川市HP",
@@ -224,30 +256,6 @@
       "summary": "ページ番号 1013392 磐田市教育支援センター運営事業業務の受託者を募集 業務名 磐田市教育支援センター運営事業業務 募集期間 令和8年12月1日(火曜)から令和8年12月15日(火曜)まで 応募条件 実施要領及び仕様書のとおり 添付ファイル 01 実施要領 (PDF 440.4KB) (別紙)審査基準 (PDF 244.4KB) (要領様式第1号)参加表明書 (Word 55.5KB) (要領様式第2号)質問書 (Word 52.…",
       "closed": false,
       "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "city:city.shimada.shizuoka.jp/gyosei-docs/919922595.html",
-      "source": "島田市HP",
-      "title": "中央公園庭球場 ネーミングライツ・パートナー募集(質問・回答更新)",
-      "org": "島田市",
-      "city": "島田市",
-      "kind": "",
-      "tags": [
-        "イベント",
-        "Web・IT"
-      ],
-      "proposal": false,
-      "url": "https://www.city.shimada.shizuoka.jp/gyosei-docs/919922595.html",
-      "published": "2026-12-01",
-      "deadline": "2026-12-07",
-      "summary": "中央公園庭球場 ネーミングライツ・パートナー募集 - 島田市公式ホームページ 島田市サイト-行政情報 Accessibility 音声読み上げ 背景色 白 黄 青 黒 緑茶 サイズ 小 中 大 行政情報トップ 各課への お問い合わせ よくあるご質問 施設検索 くらし・福祉 戸籍・住民の手続き 年金・保険・税 交通・空港 水道・下水道 ごみ・環境 動物・ペット 結婚・離婚 引越し・住まい 就職・労働 健康・医療 福祉・介護 イベント・参加…",
-      "closed": false,
-      "firstSeen": "2026-12-01",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "島田市内に主たる事務所",
-      "qual": false,
-      "enriched": true
     },
     {
       "id": "city:city.hamamatsu.shizuoka.jp/shigaichi/bid/nishikamoe02.html",
@@ -789,29 +797,6 @@
       "enriched": true
     },
     {
-      "id": "city:city.kosai.shizuoka.jp/sangyo_shigoto/nyusatsu_keiyaku/nyusatsu_koubo/9874.html",
-      "source": "湖西市HP",
-      "title": "湖西市立小中学校ICT支援員配置業務委託に係る公募型プロポーザルの実施について",
-      "org": "湖西市",
-      "city": "湖西市",
-      "kind": "",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "url": "https://www.city.kosai.shizuoka.jp/sangyo_shigoto/nyusatsu_keiyaku/nyusatsu_koubo/9874.html",
-      "published": "2026-11-16",
-      "deadline": "2026-12-07",
-      "summary": "湖西市立小中学校ICT支援員配置業務委託 湖西市教育委員会では、湖西市立小中学校におけるICT機器を活用した授業の支援、研修、教材作成等の支援をするICT支援員を学校に配置する「ICT支援員配置業務委託」の実施に当たり、専門性及び実績等により当該業務に最も優れた者を事業者に選定するため、以下のとおり公募型プロポーザルを行います。 業務概要 業務名称:湖西市立小中学校ICT支援員配置業務委託 事業内容:実施要領及び仕様書のとおり 履行期間…",
-      "closed": false,
-      "firstSeen": "2026-11-26",
-      "budget": 68607000,
-      "budgetLabel": "限度額",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
       "id": "city:city.izunokuni.shizuoka.jp/zaimu/shisei/nyusatsu/20261211yuubin.html",
       "source": "伊豆の国市HP",
       "title": "郵便入札の公告(令和8年12月11日)",
@@ -983,29 +968,6 @@
       "budgetLabel": "",
       "region": "",
       "qual": true,
-      "enriched": true
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s4852/s013886.html",
-      "source": "静岡市HP",
-      "title": "指定管理者募集「静岡市東海道広重美術館及び静岡市由比本陣施設」",
-      "org": "静岡市",
-      "city": "静岡市",
-      "kind": "",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "url": "https://www.city.shizuoka.lg.jp/s4852/s013886.html",
-      "published": "2026-11-05",
-      "deadline": "2026-12-07",
-      "summary": "静岡市東海道広重美術館及び静岡市由比本陣施設の管理運営は、指定管理者制度を適用しています。民間の企業・団体、または団体で構成されるグループからの申請(企画・提案)を受け、より優れた提案を行った企業・団体、またはグループを指定管理者として指定し、管理・運営をお任せします。 募集要項(PDF:479KB) をよくお読みの上、ご応募ください。 (注記)令和8(2026)年10月29日 募集要項について一部修正しました。 事業概要 業務名 静岡…",
-      "closed": false,
-      "firstSeen": "2026-11-26",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "市内に事業所",
-      "qual": false,
       "enriched": true
     },
     {
@@ -1193,52 +1155,6 @@
       "published": "2026-10-26",
       "deadline": "",
       "summary": "令和8年度 磐田市課税原票管理システムサーバ関連機器賃貸借 制限付一般競争入札 下記の業務委託について、制限付一般競争入札を行いますので、磐田市契約規則(平成17年磐田市規則第32号)第8条の規定に基づき公告します。令和8年10月26日磐田市長 草地 博昭(公印省略)記1 入札執行者 磐田市長 草地 博昭2 入札に付する事項(1) 入札番号 市民税第6号(2) 件 名 令和8年度磐田市課税原票管理システムサーバ関連機器賃貸借(3) 履行…",
-      "closed": false,
-      "firstSeen": "2026-11-26",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s6925/s013102.html",
-      "source": "静岡市HP",
-      "title": "【質問及び回答の公表】公募型プロポーザル「東静岡地区市有地民間活用事業」",
-      "org": "静岡市",
-      "city": "静岡市",
-      "kind": "",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "url": "https://www.city.shizuoka.lg.jp/s6925/s013102.html",
-      "published": "2026-10-23",
-      "deadline": "",
-      "summary": "募集要項の公表(2026年9月11日) 募集要項を以下のとおり公表します。 募集要項(PDF:1,009KB) 様式集(1~11、13~20)(ワード:60KB) 様式12(エクセル:21KB) 事業イメージ(PDF:267KB) 契約書等(資料2~7)(PDF:493KB) 東静岡地区まちづくり基本構想(本編)(PDF:5,509KB) 静岡市アリーナ基本計画(PDF:3,374KB) 静岡市アリーナ事業者提案概要(PDF:1,093…",
-      "closed": false,
-      "firstSeen": "2026-11-26",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
-      "id": "city:hellonavi.jp/business/news/402",
-      "source": "静岡県観光協会HP",
-      "title": "令和8年度 高付加価値旅行者誘客に向けたコンテンツ等高度化のための 伴走支援事業における伴走支援事業者募集について",
-      "org": "静岡県観光協会",
-      "city": "静岡県観光協会",
-      "kind": "",
-      "tags": [
-        "デザイン・広報・映像"
-      ],
-      "proposal": false,
-      "url": "https://hellonavi.jp/business/news/402",
-      "published": "2026-10-23",
-      "deadline": "",
-      "summary": "※現在、多くの方から申し込みを頂いております。今後、支援希望者の審査を進めるうえで、本伴走支援事業者数の上限に達した場合、既に応募している事業者さまについてもお断りさせていただく可能性があることご容赦ください。 欧米豪からのインバウンド高付加価値旅行者(1人当たり消費額100万円以上)の誘客に向け、県内事業者を対象に専門家による伴走支援を実施します。 本事業では、各事業者が抱える課題に応じた支援メニューを策定し、専門家が課題の整理から改…",
       "closed": false,
       "firstSeen": "2026-11-26",
       "budget": 0,
@@ -1535,6 +1451,8 @@
     "city:town.higashiizu.lg.jp/shigoto_sangyo/proposal/2626.html": "2026-12-04",
     "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/1/6827.html": "2026-11-26",
     "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/1/6830.html": "2026-11-26",
+    "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/1/6851.html": "2026-12-08",
+    "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/1/6854.html": "2026-12-08",
     "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/3056.html": "2026-11-26",
     "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/3879.html": "2026-11-26",
     "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/6359.html": "2026-11-26",
