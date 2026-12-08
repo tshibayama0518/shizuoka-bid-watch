@@ -437,7 +437,18 @@ foreach ($c in $config.cities) {
         $links = @()
         $jsonPages = 0
         $saysEmpty = $false
-        foreach ($lu in @($c.lists)) {
+        $listUrls = @($c.lists)
+        # listsFrom: 「各課のお知らせ」の目次のように、一覧ページへのリンク集から一覧ページを毎回拾う（url と linkPattern）
+        if ($c.listsFrom) {
+            try {
+                $ih = Get-Html $c.listsFrom.url
+                foreach ($m in [regex]::Matches($ih, 'href="([^"]+)"')) {
+                    $u = ([Uri]::new([Uri]$c.listsFrom.url, [System.Net.WebUtility]::HtmlDecode($m.Groups[1].Value))).AbsoluteUri
+                    if ($u -match $c.listsFrom.linkPattern -and $listUrls -notcontains $u) { $listUrls += $u }
+                }
+            } catch { $errors += "$($c.name)の一覧ページ目次の取得に失敗: $($c.listsFrom.url)"; Write-Warning $errors[-1] }
+        }
+        foreach ($lu in $listUrls) {
             if (-not $lu) { continue }
             try {
                 $h = Get-Html $lu

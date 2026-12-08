@@ -83,10 +83,15 @@
       "name": "島田市",
       "lists": [
         "https://www.city.shimada.shizuoka.jp/gyosei/s-business/nyusatu/",
-        "https://www.city.shimada.shizuoka.jp/gyosei/s-business/nyusatu/hatyu/"
+        "https://www.city.shimada.shizuoka.jp/gyosei/s-business/nyusatu/hatyu/",
+        "https://www.city.shimada.shizuoka.jp/gyosei/s-business/gyo-kanbun/"
       ],
+      "listsFrom": {
+        "url": "https://www.city.shimada.shizuoka.jp/division-new/",
+        "linkPattern": "^https://www\\.city\\.shimada\\.shizuoka\\.jp/division-new/divi[0-9_]+/$"
+      },
       "linkPattern": "^https://www\\.city\\.shimada\\.shizuoka\\.jp/[a-z]+-docs/[^/]+\\.html$",
-      "titlePattern": "プロポーザル|提案|公募|委託|募集|入札の|競争入札"
+      "titlePattern": "^(?!.*(職員|参加者|入居者|会員|ボランティア|結果|締結|優先交渉|助成|指定納付|国庫事業|県事業)).*(プロポーザル|企画提案|提案募集|コンペ|公募|業務委託|委託事業者|受託者|事業者募集|事業者を募集|事業者の募集|入札の|競争入札|入札公告)"
     },
     {
       "name": "袋井市",
