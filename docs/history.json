@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:22:10+09:00",
+  "updatedAt": "2026-12-09T08:48:30+09:00",
   "forecast": [
     {
       "key": "磐田市|向陽学府調理場給食調理等",
@@ -82,22 +82,6 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市障がい者相談支援センター及び虐待防止センター運営",
-      "expected": "2026-12-05",
-      "title": "磐田市障がい者相談支援センター及び虐待防止センター運営業務委託に係るプロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014509.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2024-12-05",
-      "years": 1,
-      "lastWinner": "社会福祉法人福浜会",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "磐田市|磐田市南部障がい者相談支援センター運営",
       "expected": "2026-12-05",
       "title": "磐田市南部障がい者相談支援センター運営業務委託に係るプロポーザルの審査結果",
@@ -110,6 +94,22 @@
       "lastDate": "2024-12-05",
       "years": 1,
       "lastWinner": "社会福祉法人聖隷福祉事業団",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市障がい者相談支援センター及び虐待防止センター運営",
+      "expected": "2026-12-05",
+      "title": "磐田市障がい者相談支援センター及び虐待防止センター運営業務委託に係るプロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014509.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2024-12-05",
+      "years": 1,
+      "lastWinner": "社会福祉法人福浜会",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -259,22 +259,6 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市立中学校における採点支援システム提供",
-      "expected": "2027-02-04",
-      "title": "磐田市立中学校における採点支援システム提供業務プロポーザル審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016254.html",
-      "tags": [
-        "Web・IT"
-      ],
-      "lastDate": "2026-02-04",
-      "years": 1,
-      "lastWinner": "株式会社シンプルエデュケーション",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "静岡市|子どもの学習意欲向上",
       "expected": "2027-02-04",
       "title": "公募型プロポーザル「子どもの学習意欲向上事業」",
@@ -287,6 +271,22 @@
       "lastDate": "2026-02-04",
       "years": 1,
       "lastWinner": "一般社団法人てのひら",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市立中学校における採点支援システム提供",
+      "expected": "2027-02-04",
+      "title": "磐田市立中学校における採点支援システム提供業務プロポーザル審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016254.html",
+      "tags": [
+        "Web・IT"
+      ],
+      "lastDate": "2026-02-04",
+      "years": 1,
+      "lastWinner": "株式会社シンプルエデュケーション",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -323,22 +323,6 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市公民連携コーディネート",
-      "expected": "2027-02-07",
-      "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-07",
-      "years": 1,
-      "lastWinner": "株式会社地方創生テクノロジーラボ",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "磐田市|磐田市UIJターン就職地元定着促進",
       "expected": "2027-02-07",
       "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
@@ -351,6 +335,22 @@
       "lastDate": "2026-02-07",
       "years": 1,
       "lastWinner": "株式会社東海道シグマ",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市公民連携コーディネート",
+      "expected": "2027-02-07",
+      "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-07",
+      "years": 1,
+      "lastWinner": "株式会社地方創生テクノロジーラボ",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -1370,6 +1370,23 @@
         "budget": 0
       }
     ],
+    "島田市|AI劣化診断システム導入及び漏水調査業務委託に係る制限付き一般競争入札": [
+      {
+        "date": "2026-04-22",
+        "est": "2026-03-13",
+        "kind": "result",
+        "title": "AI劣化診断システム導入及び漏水調査業務委託に係る制限付き一般競争入札の実施について",
+        "org": "島田市",
+        "source": "島田市HP",
+        "url": "https://www.city.shimada.shizuoka.jp/kurashi-docs/893312764.html",
+        "tags": [
+          "Web・IT"
+        ],
+        "winner": "フジ地中情報株式会社",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "島田市|中央公園庭球場ネーミングライツパートナー募集質問回答更新": [
       {
         "date": "2026-12-01",
@@ -1379,6 +1396,113 @@
         "org": "島田市",
         "source": "島田市HP",
         "url": "https://www.city.shimada.shizuoka.jp/gyosei-docs/919922595.html",
+        "tags": [
+          "イベント",
+          "Web・IT"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "島田市|島田市デジタルプロモーション": [
+      {
+        "date": "2026-07-06",
+        "est": "2026-05-27",
+        "kind": "result",
+        "title": "令和8年度島田市デジタルプロモーション業務委託公募型プロポーザル",
+        "org": "島田市",
+        "source": "島田市HP",
+        "url": "https://www.city.shimada.shizuoka.jp/gyosei-docs/903022703.html",
+        "tags": [
+          "イベント",
+          "Web・IT",
+          "デザイン・広報・映像"
+        ],
+        "winner": "株式会社ジェイ・エヌ・エス",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "島田市|島田市立小中学校設置高速カラー複合機賃貸借": [
+      {
+        "date": "2026-12-09",
+        "est": "2026-10-30",
+        "kind": "result",
+        "title": "島田市立小中学校設置高速カラー複合機賃貸借業務に係る公募型プロポーザル",
+        "org": "島田市",
+        "source": "島田市HP",
+        "url": "https://www.city.shimada.shizuoka.jp/kurashi-docs/916874131.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社ミヤムラ",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "島田市|島田市緑茶化計画ウェブサイトリニューアル": [
+      {
+        "date": "2026-12-08",
+        "est": "2026-12-08",
+        "kind": "notice",
+        "title": "令和8年度島田市緑茶化計画ウェブサイトリニューアル業務委託公募型プロポーザル",
+        "org": "島田市",
+        "source": "島田市HP",
+        "url": "https://www.city.shimada.shizuoka.jp/gyosei-docs/925547854.html",
+        "tags": [
+          "イベント",
+          "Web・IT"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 3500000
+      }
+    ],
+    "島田市|島田市観光商品造成": [
+      {
+        "date": "2026-12-09",
+        "est": "2026-10-30",
+        "kind": "result",
+        "title": "島田市観光商品造成事業に係る公募型プロポーザルの実施",
+        "org": "島田市",
+        "source": "島田市HP",
+        "url": "https://www.city.shimada.shizuoka.jp/gyosei-docs/211821816.html",
+        "tags": [
+          "イベント",
+          "Web・IT"
+        ],
+        "winner": "株式会社地域ブランディング研究所",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "島田市|川根温泉課題調査": [
+      {
+        "date": "2026-12-09",
+        "est": "2026-12-09",
+        "kind": "notice",
+        "title": "川根温泉課題調査委託業務の事業者選定に係る公募型プロポーザル",
+        "org": "島田市",
+        "source": "島田市HP",
+        "url": "https://www.city.shimada.shizuoka.jp/gyosei-docs/kawaneonsen.html",
+        "tags": [
+          "デザイン・広報・映像"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "島田市|海外高度人材受入促進セミナー海外合同面接会事前説明会": [
+      {
+        "date": "2026-12-09",
+        "est": "2026-12-09",
+        "kind": "notice",
+        "title": "海外高度人材受入促進セミナー (海外合同面接会 事前説明会)事業者募集について",
+        "org": "島田市",
+        "source": "島田市HP",
+        "url": "https://www.city.shimada.shizuoka.jp/gyosei-docs/812190496.html",
         "tags": [
           "イベント",
           "Web・IT"
@@ -1402,6 +1526,24 @@
         ],
         "winner": "株式会社東海道シグマ",
         "amount": "27,000千円",
+        "budget": 0
+      }
+    ],
+    "島田市|駅前緑地内における店舗設置管理運営事業者": [
+      {
+        "date": "2026-12-09",
+        "est": "2026-12-09",
+        "kind": "notice",
+        "title": "駅前緑地内における店舗設置管理運営事業者の募集",
+        "org": "島田市",
+        "source": "島田市HP",
+        "url": "https://www.city.shimada.shizuoka.jp/gyosei-docs/33873626.html",
+        "tags": [
+          "イベント",
+          "Web・IT"
+        ],
+        "winner": "",
+        "amount": "",
         "budget": 0
       }
     ],
