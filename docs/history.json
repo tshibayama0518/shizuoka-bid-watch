@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:27:03+09:00",
+  "updatedAt": "2026-12-09T07:22:10+09:00",
   "forecast": [
     {
       "key": "磐田市|向陽学府調理場給食調理等",
@@ -323,6 +323,22 @@
       "lastBudget": 0
     },
     {
+      "key": "磐田市|磐田市公民連携コーディネート",
+      "expected": "2027-02-07",
+      "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-07",
+      "years": 1,
+      "lastWinner": "株式会社地方創生テクノロジーラボ",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
       "key": "磐田市|磐田市UIJターン就職地元定着促進",
       "expected": "2027-02-07",
       "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
@@ -351,22 +367,6 @@
       "lastDate": "2026-02-07",
       "years": 1,
       "lastWinner": "株式会社otta",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
-      "key": "磐田市|磐田市公民連携コーディネート",
-      "expected": "2027-02-07",
-      "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-07",
-      "years": 1,
-      "lastWinner": "株式会社地方創生テクノロジーラボ",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -675,6 +675,23 @@
         "winner": "",
         "amount": "",
         "budget": 0
+      }
+    ],
+    "富士宮市|妊娠出産子育てシェアサポート": [
+      {
+        "date": "2026-12-08",
+        "est": "2026-12-08",
+        "kind": "notice",
+        "title": "令和9年度 妊娠出産子育てシェアサポート事業業務委託 公募型プロポーザル",
+        "org": "富士宮市",
+        "source": "富士宮市HP",
+        "url": "https://www.city.fujinomiya.lg.jp/1023150000/p004152.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 3000000
       }
     ],
     "富士宮市|富士宮市生活困窮者子どもの学習生活支援": [
@@ -1964,6 +1981,23 @@
         "winner": "",
         "amount": "",
         "budget": 0
+      }
+    ],
+    "浜松市|小中学校体育館等空調設備整備事業アドバイザリー": [
+      {
+        "date": "2026-12-08",
+        "est": "2026-12-08",
+        "kind": "notice",
+        "title": "小中学校体育館等空調設備整備事業アドバイザリー業務(公募型プロポーザル)",
+        "org": "浜松市",
+        "source": "浜松市HP",
+        "url": "https://www.city.hamamatsu.shizuoka.jp/shisetsu/bid/koukoku614.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 45485000
       }
     ],
     "浜松市|市議会用タブレット端末レンタルサービス": [
@@ -4337,6 +4371,23 @@
         "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsukeizaisangyou/1086871.html",
         "tags": [
           "イベント"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "静岡県下田市|下財第241号債務負担地籍調査支援システム導入入札関係書類": [
+      {
+        "date": "2026-12-07",
+        "est": "2026-12-07",
+        "kind": "notice",
+        "title": "下財第241号 令和8年度(債務負担)地籍調査支援システム導入 入札関係書類",
+        "org": "静岡県下田市",
+        "source": "官公需ポータル",
+        "url": "https://www.city.shimoda.shizuoka.jp/file/1.%E5%85%A5%E6%9C%AD%E5%9F%B7%E8%A1%8C%E5%85%AC%E5%91%8A%EF%BC%88%E4%B8%8B%E8%B2%A1%E7%AC%AC241%E5%8F%B7%EF%BC%89.pdf",
+        "tags": [
+          "Web・IT"
         ],
         "winner": "",
         "amount": "",
