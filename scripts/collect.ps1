@@ -411,7 +411,7 @@ try {
 # ---------- 3. 市のサイト (静岡市・焼津市・藤枝市・富士市 など config.cities) ----------
 function Read-DetailPage([string]$url, [string]$start = '<h1') {
     $h = Get-Html $url
-    $dm = [regex]::Match($h, '(?:更新日|掲載日|公開日|公開開始日|作成日|登録日|公告日)[^0-9令]{0,40}?(?:(\d{4})年|令和\s*(\d{1,2})\s*年)\s*(\d{1,2})月\s*(\d{1,2})日')
+    $dm = [regex]::Match($h, '(?:更新日|掲載日|公開日|公開開始日|作成日|登録日|公告日)(?:<[^>]*>|[^0-9令<]){0,40}?(?:(\d{4})年|令和\s*(\d{1,2})\s*年)\s*(\d{1,2})月\s*(\d{1,2})日')
     if (-not $dm.Success) {
         # 「2026年6月16日更新」「(令和8年6月17日掲載)」のように日付の後ろに書く形式
         $dm = [regex]::Match($h, '(?:(\d{4})年|令和\s*(\d{1,2})\s*年)\s*(\d{1,2})月\s*(\d{1,2})日\s*(?:更新|掲載|公開)')
@@ -629,7 +629,7 @@ foreach ($w in @($watch.Values | Sort-Object lastCheck)) {
         }
     }
     if ($res) {
-        $dm = [regex]::Match($h, '(?:更新日|掲載日|公開日|公告日)[^0-9令]{0,40}?(?:(\d{4})年|令和\s*(\d{1,2})\s*年)\s*(\d{1,2})月\s*(\d{1,2})日')
+        $dm = [regex]::Match($h, '(?:更新日|掲載日|公開日|公告日)(?:<[^>]*>|[^0-9令<]){0,40}?(?:(\d{4})年|令和\s*(\d{1,2})\s*年)\s*(\d{1,2})月\s*(\d{1,2})日')
         if (-not $dm.Success) { $dm = [regex]::Match($h, '(?:(\d{4})年|令和\s*(\d{1,2})\s*年)\s*(\d{1,2})月\s*(\d{1,2})日\s*(?:更新|掲載|公開)') }
         $rdate = $Today
         if ($dm.Success) { $y = $(if ($dm.Groups[1].Success) { [int]$dm.Groups[1].Value } else { 2018 + [int]$dm.Groups[2].Value }); $rdate = '{0}-{1:00}-{2:00}' -f $y, [int]$dm.Groups[3].Value, [int]$dm.Groups[4].Value }
