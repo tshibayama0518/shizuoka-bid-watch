@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:04:41+09:00",
+  "updatedAt": "2026-12-09T16:12:25+09:00",
   "forecast": [
     {
       "key": "磐田市|向陽学府調理場給食調理等",
@@ -355,6 +355,22 @@
       "lastBudget": 0
     },
     {
+      "key": "磐田市|磐田市UIJターン就職地元定着促進",
+      "expected": "2027-02-07",
+      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-07",
+      "years": 1,
+      "lastWinner": "株式会社東海道シグマ",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
       "key": "焼津市|デジタルを活用した地域見守りサービス包括連携協定",
       "expected": "2027-02-07",
       "title": "デジタルを活用した地域見守りサービス包括連携協定事業者募集",
@@ -383,22 +399,6 @@
       "lastDate": "2026-02-07",
       "years": 1,
       "lastWinner": "株式会社地方創生テクノロジーラボ",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
-      "key": "磐田市|磐田市UIJターン就職地元定着促進",
-      "expected": "2027-02-07",
-      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-07",
-      "years": 1,
-      "lastWinner": "株式会社東海道シグマ",
       "lastAmount": "",
       "lastBudget": 0
     },
