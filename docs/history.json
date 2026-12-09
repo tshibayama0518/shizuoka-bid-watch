@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:26:04+09:00",
+  "updatedAt": "2026-12-09T09:35:32+09:00",
   "forecast": [
     {
       "key": "磐田市|向陽学府調理場給食調理等",
@@ -82,22 +82,6 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市障がい者相談支援センター及び虐待防止センター運営",
-      "expected": "2026-12-05",
-      "title": "磐田市障がい者相談支援センター及び虐待防止センター運営業務委託に係るプロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014509.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2024-12-05",
-      "years": 1,
-      "lastWinner": "社会福祉法人福浜会",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "磐田市|磐田市南部障がい者相談支援センター運営",
       "expected": "2026-12-05",
       "title": "磐田市南部障がい者相談支援センター運営業務委託に係るプロポーザルの審査結果",
@@ -110,6 +94,22 @@
       "lastDate": "2024-12-05",
       "years": 1,
       "lastWinner": "社会福祉法人聖隷福祉事業団",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市障がい者相談支援センター及び虐待防止センター運営",
+      "expected": "2026-12-05",
+      "title": "磐田市障がい者相談支援センター及び虐待防止センター運営業務委託に係るプロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014509.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2024-12-05",
+      "years": 1,
+      "lastWinner": "社会福祉法人福浜会",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -275,6 +275,22 @@
       "lastBudget": 0
     },
     {
+      "key": "磐田市|磐田市立中学校における採点支援システム提供",
+      "expected": "2027-02-04",
+      "title": "磐田市立中学校における採点支援システム提供業務プロポーザル審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016254.html",
+      "tags": [
+        "Web・IT"
+      ],
+      "lastDate": "2026-02-04",
+      "years": 1,
+      "lastWinner": "株式会社シンプルエデュケーション",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
       "key": "静岡市|子どもの学習意欲向上",
       "expected": "2027-02-04",
       "title": "公募型プロポーザル「子どもの学習意欲向上事業」",
@@ -307,18 +323,18 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市立中学校における採点支援システム提供",
-      "expected": "2027-02-04",
-      "title": "磐田市立中学校における採点支援システム提供業務プロポーザル審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016254.html",
+      "key": "静岡市|静岡市生活困窮世帯ひとり親家庭等の子どもへの学習支援業務及び静岡市生活困窮世帯ひとり親家庭等の子どもへの生活支援",
+      "expected": "2027-02-05",
+      "title": "公募型プロポーザル「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの学習支援業務」及び「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの生活支援業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/s2873/s009133.html",
       "tags": [
-        "Web・IT"
+        "その他"
       ],
-      "lastDate": "2026-02-04",
+      "lastDate": "2026-02-05",
       "years": 1,
-      "lastWinner": "株式会社シンプルエデュケーション",
+      "lastWinner": "一般社団法人静岡市母子寡婦福祉会",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -339,18 +355,18 @@
       "lastBudget": 0
     },
     {
-      "key": "静岡市|静岡市生活困窮世帯ひとり親家庭等の子どもへの学習支援業務及び静岡市生活困窮世帯ひとり親家庭等の子どもへの生活支援",
-      "expected": "2027-02-05",
-      "title": "公募型プロポーザル「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの学習支援業務」及び「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの生活支援業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/s2873/s009133.html",
+      "key": "焼津市|デジタルを活用した地域見守りサービス包括連携協定",
+      "expected": "2027-02-07",
+      "title": "デジタルを活用した地域見守りサービス包括連携協定事業者募集",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00041.html",
       "tags": [
-        "その他"
+        "Web・IT"
       ],
-      "lastDate": "2026-02-05",
+      "lastDate": "2026-02-07",
       "years": 1,
-      "lastWinner": "一般社団法人静岡市母子寡婦福祉会",
+      "lastWinner": "株式会社otta",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -371,18 +387,18 @@
       "lastBudget": 0
     },
     {
-      "key": "焼津市|デジタルを活用した地域見守りサービス包括連携協定",
+      "key": "磐田市|磐田市UIJターン就職地元定着促進",
       "expected": "2027-02-07",
-      "title": "デジタルを活用した地域見守りサービス包括連携協定事業者募集",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00041.html",
+      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
       "tags": [
-        "Web・IT"
+        "その他"
       ],
       "lastDate": "2026-02-07",
       "years": 1,
-      "lastWinner": "株式会社otta",
+      "lastWinner": "株式会社東海道シグマ",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -399,22 +415,6 @@
       "lastDate": "2026-02-07",
       "years": 1,
       "lastWinner": "株式会社ぎょうせい東京支社",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
-      "key": "磐田市|磐田市UIJターン就職地元定着促進",
-      "expected": "2027-02-07",
-      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-07",
-      "years": 1,
-      "lastWinner": "株式会社東海道シグマ",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -1062,6 +1062,23 @@
         "winner": "株式会社静岡新聞社",
         "amount": "",
         "budget": 0
+      }
+    ],
+    "富士市|富士市ユニバーサル就労支援センター運営業務参加者": [
+      {
+        "date": "2026-12-04",
+        "est": "2026-12-04",
+        "kind": "notice",
+        "title": "富士市ユニバーサル就労支援センター運営業務に係る公募型プロポーザル参加者の募集について",
+        "org": "富士市",
+        "source": "富士市HP",
+        "url": "https://www.city.fuji.shizuoka.jp/1020070000/p005504.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 517411937
       }
     ],
     "富士市|富士市公共交通利用促進ワークショップ企画運営": [
@@ -1729,6 +1746,23 @@
         "winner": "国際航業株式会社",
         "amount": "",
         "budget": 0
+      }
+    ],
+    "森町|森町行政事務等包括": [
+      {
+        "date": "2026-11-13",
+        "est": "2026-11-13",
+        "kind": "notice",
+        "title": "森町行政事務等包括業務委託にかかる公募型プロポーザルの実施について",
+        "org": "森町",
+        "source": "森町HP",
+        "url": "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/somuka/shokuingakari/1/7064.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 333782000
       }
     ],
     "沼津市|労働福祉関連セミナー": [
@@ -3101,6 +3135,24 @@
         "budget": 0
       }
     ],
+    "熱海市|11月制限付一般競争入札委託": [
+      {
+        "date": "2026-11-27",
+        "est": "2026-11-27",
+        "kind": "notice",
+        "title": "令和8年11月制限付一般競争入札(委託)",
+        "org": "熱海市",
+        "source": "熱海市HP",
+        "url": "https://www.city.atami.lg.jp/jigyosha/nyusatsu/1002400/1018486/1019324/index.html",
+        "tags": [
+          "イベント",
+          "デザイン・広報・映像"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "熱海市|公募型物品入札見積合せ": [
       {
         "date": "2026-12-09",
@@ -3951,6 +4003,23 @@
         "winner": "",
         "amount": "",
         "budget": 0
+      }
+    ],
+    "裾野市|岩波駅周辺整備事業賑わい施設整備": [
+      {
+        "date": "2026-10-15",
+        "est": "2026-10-15",
+        "kind": "notice",
+        "title": "岩波駅周辺整備事業(賑わい施設整備) 公募型プロポーザル",
+        "org": "裾野市",
+        "source": "裾野市HP",
+        "url": "https://www.city.susono.shizuoka.jp/jigyosha/22019.html",
+        "tags": [
+          "デザイン・広報・映像"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 1315600000
       }
     ],
     "裾野市|県補助事業_共創型実証フィールド創出事業企画運営業務委託契約": [
@@ -4884,6 +4953,23 @@
         "winner": "",
         "amount": "",
         "budget": 136428000
+      }
+    ],
+    "静岡市|静岡県中部5市2町食の商品開発チャレンジに参加する事業者": [
+      {
+        "date": "2026-12-02",
+        "est": "2026-12-02",
+        "kind": "notice",
+        "title": "【静岡県中部5市2町】食の商品開発チャレンジに参加する事業者の募集",
+        "org": "静岡市",
+        "source": "静岡市HP",
+        "url": "https://www.city.shizuoka.lg.jp/s2746/s013163.html",
+        "tags": [
+          "デザイン・広報・映像"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
       }
     ],
     "静岡県|価格転嫁に係る動画冊子制作": [
