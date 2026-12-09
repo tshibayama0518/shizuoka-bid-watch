@@ -154,6 +154,9 @@ $seenIds = @{}
 if ($old -and $old.seen) { foreach ($p in $old.seen.PSObject.Properties) { $seenIds[$p.Name] = $p.Value } }
 foreach ($k in $items.Keys) { if (-not $seenIds.ContainsKey($k)) { $seenIds[$k] = $Today } }
 $oldIds = @{}; foreach ($k in $seenIds.Keys) { $oldIds[$k] = 1 }
+# listsDiscover で見つけた一覧ページ（サイト名ごとに { date, urls }）。数日おきに探し直す
+$discovered = [ordered]@{}
+if ($old -and $old.discovered) { foreach ($p in $old.discovered.PSObject.Properties) { $discovered[$p.Name] = $p.Value } }
 $closedRe = '募集終了|受付終了|終了しました|【終了】|結果|事業者決定|受託者決定|決定しました|決定について|選定しました|中止|締め切りました|締切りました'
 
 function Add-Item($obj) {
@@ -464,6 +467,62 @@ foreach ($c in $config.cities) {
                 }
             } catch { $errors += "$($c.name)の一覧ページ目次の取得に失敗: $($c.listsFrom.url)"; Write-Warning $errors[-1] }
         }
+        # listsDiscover: 各課の「お知らせ」ページのように、サイトのあちこちにある一覧ページを自動で探す。
+        #   roots（分類トップ）→ そこからリンクされた follow に合うページ → その中で文字が titlePattern に合うリンクを一覧ページとみなす。
+        #   毎回は重いので everyDays 日おきに探し直し、結果は data.json の discovered に残す
+        if ($c.listsDiscover) {
+            $dc = $c.listsDiscover
+            $prev = $discovered[$c.name]
+            $every = $(if ($dc.everyDays) { [int]$dc.everyDays } else { 7 })
+            if (-not $prev -or -not $prev.date -or $prev.date -le $Now.AddDays(-$every).ToString('yyyy-MM-dd') -or $env:REDISCOVER) {
+                $fetch = {
+                    param($u)
+                    try {
+                        $r = Invoke-WebRequest -Uri $u -UseBasicParsing -TimeoutSec 60 -UserAgent 'shizuoka-bid-watch/1.0'
+                        [pscustomobject]@{ url = $u; html = [System.Text.Encoding]::UTF8.GetString($r.RawContentStream.ToArray()) }
+                    } catch { [pscustomobject]@{ url = $u; html = $null } }
+                }
+                $getMany = {
+                    param($urls)
+                    if ($PSVersionTable.PSVersion.Major -ge 7) {
+                        $fs = $fetch.ToString()
+                        $urls | ForEach-Object -ThrottleLimit 6 -Parallel { & ([scriptblock]::Create($using:fs)) $_ }
+                    } else { foreach ($u in $urls) { & $fetch $u } }
+                }
+                $pages1 = @(); $found = @(); $failed = 0
+                foreach ($p in (& $getMany @($dc.roots))) {
+                    if (-not $p.html) { $failed++; continue }
+                    foreach ($m in [regex]::Matches($p.html, '<a[^>]+href="([^"]+)"[^>]*>([^<]*)')) {
+                        $u = ([Uri]::new([Uri]$p.url, [System.Net.WebUtility]::HtmlDecode($m.Groups[1].Value))).AbsoluteUri
+                        if ($u -match $dc.follow -and $pages1 -notcontains $u) { $pages1 += $u }
+                        $t = $m.Groups[2].Value.Trim()
+                        if ($t -match $dc.titlePattern -and -not ($dc.exclude -and $t -match $dc.exclude) -and -not ($dc.linkPattern -and $u -notmatch $dc.linkPattern) -and $found -notcontains $u) { $found += $u }
+                    }
+                }
+                foreach ($p in (& $getMany $pages1)) {
+                    if (-not $p.html) { $failed++; continue }
+                    foreach ($m in [regex]::Matches($p.html, '<a[^>]+href="([^"]+)"[^>]*>([^<]*)')) {
+                        $t = $m.Groups[2].Value.Trim()
+                        if ($t -notmatch $dc.titlePattern -or ($dc.exclude -and $t -match $dc.exclude)) { continue }
+                        $u = ([Uri]::new([Uri]$p.url, [System.Net.WebUtility]::HtmlDecode($m.Groups[1].Value))).AbsoluteUri
+                        if ($dc.linkPattern -and $u -notmatch $dc.linkPattern) { continue }
+                        if ($found -notcontains $u) { $found += $u }
+                    }
+                }
+                Write-Host "$($c.name): 一覧ページを探索 $($pages1.Count) ページ → $($found.Count) 件（取得失敗 $failed）"
+                # 取得失敗が多い・極端に減ったときは前回の結果を使い続ける
+                $prevCount = $(if ($prev -and $prev.urls) { @($prev.urls).Count } else { 0 })
+                if ($found.Count -gt 0 -and $failed -le [Math]::Max(10, $pages1.Count / 10) -and $found.Count -ge $prevCount * 0.7) {
+                    $new = @($found | Where-Object { -not $prev -or @($prev.urls) -notcontains $_ })
+                    if ($prev -and $new.Count) { Write-Host "  新しく見つかった一覧ページ: $($new -join ', ')" }
+                    $prev = [pscustomobject]@{ date = $Today; urls = @($found | Sort-Object) }
+                    $discovered[$c.name] = $prev
+                } else {
+                    $errors += "$($c.name)の一覧ページ探索がうまくいかず、前回の結果（$prevCount 件）を使いました"; Write-Warning $errors[-1]
+                }
+            }
+            if ($prev -and $prev.urls) { foreach ($u in $prev.urls) { if ($listUrls -notcontains $u) { $listUrls += $u } } }
+        }
         foreach ($lu in $listUrls) {
             if (-not $lu) { continue }
             try {
@@ -762,6 +821,7 @@ $out = [ordered]@{
     errors    = $errors
     items     = $all
     seen      = $seenOut
+    discovered = $discovered
 }
 New-Item -ItemType Directory -Force (Join-Path $Root 'docs') | Out-Null
 [IO.File]::WriteAllText($dataPath, (ConvertTo-Json -InputObject $out -Depth 6), $Utf8NoBom)
