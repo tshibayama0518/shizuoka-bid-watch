@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:12:25+09:00",
+  "updatedAt": "2026-12-10T07:32:33+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -9,6 +9,22 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "city:city.izu.shizuoka.jp/shigoto_sangyo/1/2/7034.html",
+      "source": "伊豆市HP",
+      "title": "制限付き一般競争入札公告(12月10日公告 電子入札案件)",
+      "org": "伊豆市",
+      "city": "伊豆市",
+      "kind": "",
+      "tags": [],
+      "proposal": false,
+      "url": "https://www.city.izu.shizuoka.jp/shigoto_sangyo/1/2/7034.html",
+      "published": "2026-12-10",
+      "deadline": "",
+      "summary": "入札案件 入札番号 案件名 8-15-(制一)51 令和8年度 観光地域づくり整備事業 湯道ほたる館改修工事 8-15-(制一)101 令和8年度 防災・安全交付金事業 市道横瀬大平線他2路線交通安全施設整備工事 8-15-(制一)102 令和8年度 県単独急傾斜地崩壊対策事業 熊坂根岸急傾斜地崩壊危険区域指定に伴う測量設計業務委託 ・本案件は、電子入札システムを使用し入札を行います。 ・電子入札システムにより入札参加できない方は、 契…",
+      "closed": false,
+      "firstSeen": "2026-12-10"
+    },
     {
       "id": "city:city.kosai.shizuoka.jp/soshikiichiran/keiyakukensashitsu/gyomuannai/2/1/2/20492.html",
       "source": "湖西市HP",
@@ -24,6 +40,29 @@
       "summary": "令和8年12月9日 【電子入札】(事後審査型)制限付一般競争入札のお知らせ このページの案件については、静岡県共同利用電子入札システムにより執行します。 (注意)入札公告等も 静岡県共同利用電子入札システム によりご確認ください。 静岡県共同利用電子入札システム 日程 開札執行日:令和9年1月6日(水曜日) 申請締切日:令和8年12月18日(金曜日) 質問締切日:令和8年12月18日(金曜日) 工事 令和8年度 (都)鷲津駅谷上線道路整…",
       "closed": false,
       "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "city:city.makinohara.shizuoka.jp/soshiki/3/63786.html",
+      "source": "牧之原市HP",
+      "title": "【入札公告】12月9日公募型一般競争入札(建設課)",
+      "org": "牧之原市",
+      "city": "牧之原市",
+      "kind": "",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "url": "https://www.city.makinohara.shizuoka.jp/soshiki/3/63786.html",
+      "published": "2026-12-09",
+      "deadline": "2026-12-16",
+      "summary": "※この案件は電子入札案件です 入札公告日 令和8年12月9日(水曜日) 開札日時 令和8年12月24日(木曜日) 午前9時 開札会場 牧之原市役所 相良庁舎1階 事務室 入札参加申請書提出期限 令和8年12月16日(水曜日) 正午 入札参加申請書提出方法 静岡県共同利用電子入札システムにより申請すること 入札書提出期間 令和8年12月22日(火曜日) 午前9時から 令和8年12月23日(水曜日) 午後3時まで 入札書提出方法 静岡県共同…",
+      "closed": false,
+      "firstSeen": "2026-12-10",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": true,
+      "enriched": true
     },
     {
       "id": "city:city.mishima.shizuoka.jp/page/39803.html",
@@ -224,30 +263,6 @@
       "budget": 0,
       "budgetLabel": "",
       "region": "の場合は裾野市内に本店",
-      "qual": false,
-      "enriched": true
-    },
-    {
-      "id": "city:pref.shizuoka.jp/kankosports/kanko/kankoshinko/1040867/1086943.html",
-      "source": "静岡県HP",
-      "title": "令和8年度都内DMOと連携したインバウンド向け旅行商品造成事業の受託者を募集します",
-      "org": "静岡県",
-      "city": "静岡県",
-      "kind": "",
-      "tags": [
-        "イベント",
-        "デザイン・広報・映像"
-      ],
-      "proposal": true,
-      "url": "https://www.pref.shizuoka.jp/kankosports/kanko/kankoshinko/1040867/1086943.html",
-      "published": "2026-12-07",
-      "deadline": "2026-12-09",
-      "summary": "趣旨 欧米豪インバウンドへの販路を開拓するため、訪日旅行の玄関口となる都内高級ホテル等の集まりである都内DMOと連携し、本県の体験コンテンツ・宿泊施設等を組合わせた旅行商品を造成します。 業務内容 別紙「都内DMOと連携したインバウンド向け旅行商品造成事業業務委託仕様書」のとおり 受付期間 質問受付:令和8年12月3日(木曜)17時まで 参加申込書:令和8年12月9日(水曜)17時まで 企画提案書:令和8年12月11日(金曜)17時まで…",
-      "closed": false,
-      "firstSeen": "2026-12-09",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "",
       "qual": false,
       "enriched": true
     },
@@ -461,29 +476,6 @@
       "enriched": true
     },
     {
-      "id": "city:city.kosai.shizuoka.jp/soshikiichiran/shisankeieika/gyomuannai/6/20477.html",
-      "source": "湖西市HP",
-      "title": "令和 8 年度不用金属製什器等売払に係る一般競争入札",
-      "org": "湖西市",
-      "city": "湖西市",
-      "kind": "",
-      "tags": [
-        "デザイン・広報・映像"
-      ],
-      "proposal": false,
-      "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/shisankeieika/gyomuannai/6/20477.html",
-      "published": "2026-12-03",
-      "deadline": "2026-12-09",
-      "summary": "令和 8 年度不用金属製什器等売払に係る一般競争入札 標題の件について入札書の提出を希望される方は添付様式を確認の上、提出をお願いします。 入札公告 1.件名 令和8年度不用金属製什器等売却 2.公告等 入札実施要領(PDFファイル:263.7KB) 入札公告(PDFファイル:167KB) 3.提出物 入札書(様式第2号)(PDFファイル:60.3KB) 4.提出期日 令和8年12月16日17時必着(詳細は広告参照のこと) 仕様書 (P…",
-      "closed": false,
-      "firstSeen": "2026-12-04",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
       "id": "city:city.kosai.shizuoka.jp/soshikiichiran/toshikeikakuka/gyomuannai/koutuu/demandogatanoriaitakushinikannsurukoto/13650.html",
       "source": "湖西市HP",
       "title": "湖西市デマンド型乗合交通運行事業者の募集について",
@@ -612,29 +604,6 @@
       "budgetLabel": "",
       "region": "",
       "qual": false,
-      "enriched": true
-    },
-    {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/kosodate-guidebook.html",
-      "source": "焼津市HP",
-      "title": "令和9年度焼津市子育てガイドブック作成業務委託に関する公募型プロポーザル",
-      "org": "焼津市",
-      "city": "焼津市",
-      "kind": "",
-      "tags": [
-        "デザイン・広報・映像"
-      ],
-      "proposal": true,
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/kosodate-guidebook.html",
-      "published": "2026-12-02",
-      "deadline": "2026-12-09",
-      "summary": "公募型プロポーザルの公告 令和9年度焼津市子育てガイドブック作成業務委託について、公募型プロポーザルを実施するので次のとおり公告します。 公告(PDF:52KB) (別ウインドウで開きます) 業務の概要 委託業務名 令和9年度焼津市子育てガイドブック作成業務委託 業務内容 焼津市の子育て支援制度及び子育て関連施設の情報を、子育て世帯に分かりやすく、また、利用しやすいよう周知するための子育てガイドブックを作成する。 詳細は実施要領、仕様書…",
-      "closed": false,
-      "firstSeen": "2026-12-03",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "",
-      "qual": true,
       "enriched": true
     },
     {
@@ -1844,6 +1813,7 @@
     "city:city.izu.shizuoka.jp/shigoto_sangyo/1/2/6983.html": "2026-11-26",
     "city:city.izu.shizuoka.jp/shigoto_sangyo/1/2/7001.html": "2026-11-26",
     "city:city.izu.shizuoka.jp/shigoto_sangyo/1/2/7003.html": "2026-11-26",
+    "city:city.izu.shizuoka.jp/shigoto_sangyo/1/2/7034.html": "2026-12-10",
     "city:city.izu.shizuoka.jp/shigoto_sangyo/1/3/6863.html": "2026-11-26",
     "city:city.izunokuni.shizuoka.jp/kankikaku/kasogyomupuropo.html": "2026-11-26",
     "city:city.izunokuni.shizuoka.jp/zaimu/shisei/nyusatsu/20261113seigen148-152.html": "2026-11-26",
@@ -1873,6 +1843,7 @@
     "city:city.kosai.shizuoka.jp/soshikiichiran/toshikeikakuka/gyomuannai/koutuu/kouchanbasuniknnsurukoo/2694.html": "2026-12-09",
     "city:city.kosai.shizuoka.jp/soshikiichiran/toshokan/gyomuannai/nyusatsu/20254.html": "2026-11-26",
     "city:city.kosai.shizuoka.jp/soshikiichiran/toshokan/gyomuannai/nyusatsu/20255.html": "2026-11-26",
+    "city:city.makinohara.shizuoka.jp/soshiki/3/63786.html": "2026-12-10",
     "city:city.makinohara.shizuoka.jp/soshiki/43/61816.html": "2026-11-26",
     "city:city.makinohara.shizuoka.jp/soshiki/43/62939.html": "2026-11-26",
     "city:city.makinohara.shizuoka.jp/soshiki/9/62935.html": "2026-11-26",
