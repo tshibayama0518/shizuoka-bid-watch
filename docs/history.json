@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:46:18+09:00",
+  "updatedAt": "2026-12-09T14:10:02+09:00",
   "forecast": [
     {
       "key": "磐田市|向陽学府調理場給食調理等",
@@ -82,22 +82,6 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市南部障がい者相談支援センター運営",
-      "expected": "2026-12-05",
-      "title": "磐田市南部障がい者相談支援センター運営業務委託に係るプロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014510.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2024-12-05",
-      "years": 1,
-      "lastWinner": "社会福祉法人聖隷福祉事業団",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "磐田市|磐田市障がい者相談支援センター及び虐待防止センター運営",
       "expected": "2026-12-05",
       "title": "磐田市障がい者相談支援センター及び虐待防止センター運営業務委託に係るプロポーザルの審査結果",
@@ -110,6 +94,22 @@
       "lastDate": "2024-12-05",
       "years": 1,
       "lastWinner": "社会福祉法人福浜会",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市南部障がい者相談支援センター運営",
+      "expected": "2026-12-05",
+      "title": "磐田市南部障がい者相談支援センター運営業務委託に係るプロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014510.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2024-12-05",
+      "years": 1,
+      "lastWinner": "社会福祉法人聖隷福祉事業団",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -275,18 +275,18 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市立中学校における採点支援システム提供",
+      "key": "静岡市|生活困窮者自立相談支援",
       "expected": "2027-02-04",
-      "title": "磐田市立中学校における採点支援システム提供業務プロポーザル審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016254.html",
+      "title": "公募型プロポーザル「生活困窮者自立相談支援事業業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/jigyousyabosyu/s012338.html",
       "tags": [
-        "Web・IT"
+        "その他"
       ],
       "lastDate": "2026-02-04",
       "years": 1,
-      "lastWinner": "株式会社シンプルエデュケーション",
+      "lastWinner": "社会福祉法人静岡市社会福祉協議会",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -307,34 +307,18 @@
       "lastBudget": 0
     },
     {
-      "key": "静岡市|生活困窮者自立相談支援",
+      "key": "磐田市|磐田市立中学校における採点支援システム提供",
       "expected": "2027-02-04",
-      "title": "公募型プロポーザル「生活困窮者自立相談支援事業業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/jigyousyabosyu/s012338.html",
+      "title": "磐田市立中学校における採点支援システム提供業務プロポーザル審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016254.html",
       "tags": [
-        "その他"
+        "Web・IT"
       ],
       "lastDate": "2026-02-04",
       "years": 1,
-      "lastWinner": "社会福祉法人静岡市社会福祉協議会",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
-      "key": "静岡市|ママケアデイサービス企画運営",
-      "expected": "2027-02-05",
-      "title": "公募型プロポーザル「令和8年度ママケアデイサービス企画・運営業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/jigyousyabosyu/s013070.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-05",
-      "years": 1,
-      "lastWinner": "特定非営利活動法人よしよし",
+      "lastWinner": "株式会社シンプルエデュケーション",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -355,6 +339,22 @@
       "lastBudget": 0
     },
     {
+      "key": "静岡市|ママケアデイサービス企画運営",
+      "expected": "2027-02-05",
+      "title": "公募型プロポーザル「令和8年度ママケアデイサービス企画・運営業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/jigyousyabosyu/s013070.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-05",
+      "years": 1,
+      "lastWinner": "特定非営利活動法人よしよし",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
       "key": "磐田市|磐田市公民連携コーディネート",
       "expected": "2027-02-07",
       "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
@@ -367,22 +367,6 @@
       "lastDate": "2026-02-07",
       "years": 1,
       "lastWinner": "株式会社地方創生テクノロジーラボ",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
-      "key": "磐田市|磐田市人口ビジョン改訂支援",
-      "expected": "2027-02-07",
-      "title": "令和8年度磐田市人口ビジョン改訂支援業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016264.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-07",
-      "years": 1,
-      "lastWinner": "株式会社ぎょうせい東京支社",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -415,6 +399,22 @@
       "lastDate": "2026-02-07",
       "years": 1,
       "lastWinner": "株式会社東海道シグマ",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市人口ビジョン改訂支援",
+      "expected": "2027-02-07",
+      "title": "令和8年度磐田市人口ビジョン改訂支援業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016264.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-07",
+      "years": 1,
+      "lastWinner": "株式会社ぎょうせい東京支社",
       "lastAmount": "",
       "lastBudget": 0
     },
