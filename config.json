@@ -187,7 +187,9 @@
     },
     {
       "name": "河津町",
-      "lists": ["https://www.town.kawazu.shizuoka.jp/news-archive/", "https://www.town.kawazu.shizuoka.jp/news-archive/page/2/", "https://www.town.kawazu.shizuoka.jp/category/bosyu/", "https://www.town.kawazu.shizuoka.jp/jigyousha/"],
+      "lists": ["https://www.town.kawazu.shizuoka.jp/news-archive/", "https://www.town.kawazu.shizuoka.jp/news-archive/page/2/", "https://www.town.kawazu.shizuoka.jp/news-archive/page/3/", "https://www.town.kawazu.shizuoka.jp/news-archive/page/4/", "https://www.town.kawazu.shizuoka.jp/news-archive/page/5/"],
+      "itemPattern": "<dt>(?<date>\\d{4}-\\d{2}-\\d{2})</dt>\\s*<dd>(?:(?!</dd>).)*?<a href=\"(?<url>https://www\\.town\\.kawazu\\.shizuoka\\.jp/\\d+/)\">(?<title>[^<]*)</a>",
+      "detailStart": "c-tit_PinkLight",
       "linkPattern": "^https://www\\.town\\.kawazu\\.shizuoka\\.jp/\\d+/$",
       "titlePattern": "^(?!.*(結果|資格|返礼品|補助金|助成)).*(プロポーザル|企画提案|コンペ|業務委託|受託者|事業者募集|事業者を募集|事業者の募集|指定管理者募集|指定管理者の募集|入札公告|一般競争入札)",
       "allowEmpty": true
