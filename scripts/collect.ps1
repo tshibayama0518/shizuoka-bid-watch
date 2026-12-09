@@ -82,23 +82,37 @@ function Get-Deadline([string]$text, [string]$published) {
     $t = ConvertTo-Norm $text
     if (-not $t) { return '' }
     $base = [datetime]::ParseExact($(if ($published) { $published } else { $Today }), 'yyyy-MM-dd', $null)
-    $kwRe = '(提出期限|提出期間|提出締切|締切|締め切り|受付期間|応募期限|応募期間|申込期限|参加申込|参加申し込み|参加表明|(企画)?提案書(等)?の提出|申請書(等)?の提出|応募書類(等)?の提出)'
+    $kwRe = '(提出期限|提出期間|提出締切|締切|締め切り|受付期間|応募期限|応募期間|申込期限|参加申込|参加申し込み|参加表明|(企画)?提案書[^。\s]{0,8}?の?(提出|受付)|申請書(等)?の提出|応募書類(等)?の提出)'
     $dateRe = '(?:(令和|R)\s*(\d{1,2})\s*年\s*|(20\d{2})\s*年\s*|(20\d{2})[/.])?(\d{1,2})\s*[月/.]\s*(\d{1,2})\s*日?'
+    # 日程表には「質問書提出期限」「参加表明書の提出期限」「企画提案書の提出期限」など複数の期限が並ぶ。
+    # 参加表明・参加申込の期限があればそれ（過ぎると新規の参加はできない）、なければ提出期限のうち最も遅いものを締切とする
+    $entry = @(); $other = @()
     foreach ($m in [regex]::Matches($t, $kwRe)) {
         # 「成果物の提出期限」「実績報告書の提出」など、契約後の期限は締切ではない
         $pre = $t.Substring([Math]::Max(0, $m.Index - 20), [Math]::Min(20, $m.Index))
         if ($pre -match '成果物|報告書|実績|請求|完了|納品|検査|履行|納入|精算|変更') { continue }
+        # 質問・意見の受付期限は締切ではない
+        $near = $t.Substring([Math]::Max(0, $m.Index - 8), [Math]::Min(8, $m.Index))
+        if ($near -match '質問|質疑|意見|辞退') { continue }
+        $isEntry = [bool](($t.Substring([Math]::Max(0, $m.Index - 14), [Math]::Min(14, $m.Index)) + $m.Value) -match '参加')
         $start = $m.Index + $m.Length
         $win = $t.Substring($start, [Math]::Min(140, $t.Length - $start))
         $cut = $win.IndexOf('。'); if ($cut -gt 0) { $win = $win.Substring(0, $cut) }
         $dates = @([regex]::Matches($win, $dateRe))
         if ($dates.Count -eq 0) { continue }
         $pick = $null
-        foreach ($d in $dates) {
-            $after = $win.Substring($d.Index + $d.Length, [Math]::Min(25, $win.Length - $d.Index - $d.Length))
-            if ($after -match '^[^月]{0,22}(まで|必着|締切|厳守)') { $pick = $d; break }
+        # 日程表のように期限の直後に日付があれば、その日付（後ろに別の項目の日付が続いても無視）。「〇日から〇日」なら終わりの日
+        if ($dates[0].Index -le 15) {
+            $pick = $dates[0]
+            $after0 = $win.Substring($dates[0].Index + $dates[0].Length)
+            if ($dates.Count -gt 1 -and $after0 -match '^(\s*[（(][^）)]{0,6}[）)])?[^月]{0,10}?(から|～|〜|~|－|-)') { $pick = $dates[1] }
+        } else {
+            foreach ($d in $dates) {
+                $after = $win.Substring($d.Index + $d.Length, [Math]::Min(25, $win.Length - $d.Index - $d.Length))
+                if ($after -match '^[^月]{0,22}(まで|必着|締切|厳守)') { $pick = $d; break }
+            }
+            if (-not $pick -and $dates.Count -eq 1) { $pick = $dates[0] }
         }
-        if (-not $pick -and $dates.Count -eq 1) { $pick = $dates[0] }
         if (-not $pick) { continue }
         $g = $pick.Groups
         $mon = [int]$g[5].Value; $day = [int]$g[6].Value
@@ -110,8 +124,10 @@ function Get-Deadline([string]$text, [string]$published) {
         try { $dt = New-Object DateTime $year, $mon, $day } catch { continue }
         # 公募の締切は通常、公告から5か月以内
         if ($dt -lt $base.AddDays(-1) -or $dt -gt $base.AddDays(150)) { continue }
-        return $dt.ToString('yyyy-MM-dd')
+        if ($isEntry) { $entry += $dt } else { $other += $dt }
     }
+    if ($entry.Count) { return ($entry | Sort-Object | Select-Object -Last 1).ToString('yyyy-MM-dd') }
+    if ($other.Count) { return ($other | Sort-Object | Select-Object -Last 1).ToString('yyyy-MM-dd') }
     return ''
 }
 
