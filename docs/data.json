@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:10:02+09:00",
+  "updatedAt": "2026-12-09T14:39:50+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -56,6 +56,54 @@
       "summary": "更新 ページ表示 建設関連業務委託に係る制限付き一般競争入札の公告を公開しています。 公告 建設関連業務委託に係る制限付き一般競争入札の公告(令和8年12月9日三島市公告第321号) [PDFファイル/404KB] 様式 制限付き一般競争入札に関する様式 [Wordファイル/47KB] 関連資料等 三島市制限付き一般競争入札実施要領 [PDFファイル/363KB] 三島市建設工事競争契約入札心得 [PDFファイル/307KB] 建設関連…",
       "closed": false,
       "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "city:town.kawazu.shizuoka.jp/14727/",
+      "source": "河津町HP",
+      "title": "河津バガテル公園 指定管理者募集",
+      "org": "河津町",
+      "city": "河津町",
+      "kind": "",
+      "tags": [
+        "イベント",
+        "デザイン・広報・映像"
+      ],
+      "proposal": false,
+      "url": "https://www.town.kawazu.shizuoka.jp/14727/",
+      "published": "2026-12-09",
+      "deadline": "",
+      "summary": "MENU メインメニュー ホーム 町民のみなさま 事業者のみなさま 観光情報 行政情報 お問い合わせ一覧 ライフシーンで探す 妊娠・出産・育児 入園・入学・生涯学習 就業・資格 結婚・離婚 引越し・住宅・交通 高齢者・介護 おくやみ 検診・保険 住民票・証明・ペット 税金・年金 障がい者支援 ごみ・環境 目的で探す 生活・手続き 福祉・子育て 健康・医療 教育・文化 手当・助成 産業・事業者 新着情報 すべて お知らせ イベント 募集 …",
+      "closed": false,
+      "firstSeen": "2026-12-09",
+      "budget": 146000000,
+      "budgetLabel": "上限額",
+      "region": "",
+      "qual": false,
+      "enriched": true
+    },
+    {
+      "id": "city:town.kawazu.shizuoka.jp/25899/",
+      "source": "河津町HP",
+      "title": "旧河津町立東小学校施設 指定管理者募集",
+      "org": "河津町",
+      "city": "河津町",
+      "kind": "",
+      "tags": [
+        "イベント",
+        "デザイン・広報・映像"
+      ],
+      "proposal": false,
+      "url": "https://www.town.kawazu.shizuoka.jp/25899/",
+      "published": "2026-12-09",
+      "deadline": "",
+      "summary": "MENU メインメニュー ホーム 町民のみなさま 事業者のみなさま 観光情報 行政情報 お問い合わせ一覧 ライフシーンで探す 妊娠・出産・育児 入園・入学・生涯学習 就業・資格 結婚・離婚 引越し・住宅・交通 高齢者・介護 おくやみ 検診・保険 住民票・証明・ペット 税金・年金 障がい者支援 ごみ・環境 目的で探す 生活・手続き 福祉・子育て 健康・医療 教育・文化 手当・助成 産業・事業者 新着情報 すべて お知らせ イベント 募集 …",
+      "closed": false,
+      "firstSeen": "2026-12-09",
+      "budget": 20000000,
+      "budgetLabel": "上限額",
+      "region": "",
+      "qual": false,
+      "enriched": true
     },
     {
       "id": "city:city.fujinomiya.lg.jp/1023150000/p004152.html",
@@ -2067,6 +2115,8 @@
     "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/3879.html": "2026-11-26",
     "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/6359.html": "2026-11-26",
     "city:town.kawanehon.shizuoka.jp/boshu/16999.html": "2026-12-09",
+    "city:town.kawazu.shizuoka.jp/14727/": "2026-12-09",
+    "city:town.kawazu.shizuoka.jp/25899/": "2026-12-09",
     "city:town.morimachi.shizuoka.jp/gyosei/machinososhiki/somuka/shokuingakari/1/7064.html": "2026-12-09",
     "city:town.nagaizumi.lg.jp/soshiki/kikaku/11/12292.html": "2026-11-26",
     "city:town.nagaizumi.lg.jp/soshiki/kodomo/pal/12271.html": "2026-12-09",

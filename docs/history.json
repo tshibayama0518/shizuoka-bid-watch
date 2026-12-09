@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:10:02+09:00",
+  "updatedAt": "2026-12-09T14:39:50+09:00",
   "forecast": [
     {
       "key": "磐田市|向陽学府調理場給食調理等",
@@ -130,22 +130,6 @@
       "lastBudget": 0
     },
     {
-      "key": "焼津市|焼津市生活応援商品券発送",
-      "expected": "2026-12-21",
-      "title": "令和7年度焼津市生活応援商品券発送事業業務委託に関する公募型プロポーザルの実施",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00039.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2025-12-21",
-      "years": 1,
-      "lastWinner": "株式会社東海道シグマ",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "磐田市|磐田市地域活動支援センターI型運営",
       "expected": "2026-12-21",
       "title": "磐田市地域活動支援センターI型運営業務委託に係るプロポーザルの審査結果",
@@ -158,6 +142,22 @@
       "lastDate": "2024-12-21",
       "years": 1,
       "lastWinner": "社会福祉法人聖隷福祉事業団",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "焼津市|焼津市生活応援商品券発送",
+      "expected": "2026-12-21",
+      "title": "令和7年度焼津市生活応援商品券発送事業業務委託に関する公募型プロポーザルの実施",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00039.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2025-12-21",
+      "years": 1,
+      "lastWinner": "株式会社東海道シグマ",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -275,22 +275,6 @@
       "lastBudget": 0
     },
     {
-      "key": "静岡市|生活困窮者自立相談支援",
-      "expected": "2027-02-04",
-      "title": "公募型プロポーザル「生活困窮者自立相談支援事業業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/jigyousyabosyu/s012338.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-04",
-      "years": 1,
-      "lastWinner": "社会福祉法人静岡市社会福祉協議会",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "静岡市|子どもの学習意欲向上",
       "expected": "2027-02-04",
       "title": "公募型プロポーザル「子どもの学習意欲向上事業」",
@@ -303,6 +287,22 @@
       "lastDate": "2026-02-04",
       "years": 1,
       "lastWinner": "一般社団法人てのひら",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "静岡市|生活困窮者自立相談支援",
+      "expected": "2027-02-04",
+      "title": "公募型プロポーザル「生活困窮者自立相談支援事業業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/jigyousyabosyu/s012338.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-04",
+      "years": 1,
+      "lastWinner": "社会福祉法人静岡市社会福祉協議会",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -355,18 +355,18 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市公民連携コーディネート",
+      "key": "磐田市|磐田市UIJターン就職地元定着促進",
       "expected": "2027-02-07",
-      "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
+      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
       "org": "磐田市",
       "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
       "tags": [
         "その他"
       ],
       "lastDate": "2026-02-07",
       "years": 1,
-      "lastWinner": "株式会社地方創生テクノロジーラボ",
+      "lastWinner": "株式会社東海道シグマ",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -387,18 +387,18 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市UIJターン就職地元定着促進",
+      "key": "磐田市|磐田市公民連携コーディネート",
       "expected": "2027-02-07",
-      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
+      "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
       "org": "磐田市",
       "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
       "tags": [
         "その他"
       ],
       "lastDate": "2026-02-07",
       "years": 1,
-      "lastWinner": "株式会社東海道シグマ",
+      "lastWinner": "株式会社地方創生テクノロジーラボ",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -1763,6 +1763,42 @@
         "winner": "",
         "amount": "",
         "budget": 333782000
+      }
+    ],
+    "河津町|旧河津町立東小学校施設指定管理者": [
+      {
+        "date": "2026-12-09",
+        "est": "2026-12-09",
+        "kind": "notice",
+        "title": "旧河津町立東小学校施設 指定管理者募集",
+        "org": "河津町",
+        "source": "河津町HP",
+        "url": "https://www.town.kawazu.shizuoka.jp/25899/",
+        "tags": [
+          "イベント",
+          "デザイン・広報・映像"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 20000000
+      }
+    ],
+    "河津町|河津バガテル公園指定管理者": [
+      {
+        "date": "2026-12-09",
+        "est": "2026-12-09",
+        "kind": "notice",
+        "title": "河津バガテル公園 指定管理者募集",
+        "org": "河津町",
+        "source": "河津町HP",
+        "url": "https://www.town.kawazu.shizuoka.jp/14727/",
+        "tags": [
+          "イベント",
+          "デザイン・広報・映像"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 146000000
       }
     ],
     "沼津市|労働福祉関連セミナー": [
