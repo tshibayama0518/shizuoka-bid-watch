@@ -22,7 +22,7 @@
       "name": "静岡市",
       "lists": ["https://www.city.shizuoka.lg.jp/p000358.html", "https://www.city.shizuoka.lg.jp/p000345.html"],
       "linkPattern": "^https://www\\.city\\.shizuoka\\.lg\\.jp/(?:[a-z0-9_-]+/)+s\\d+\\.html$",
-      "titlePattern": "^(?!.*非公募)"
+      "titlePattern": "^(?!.*(非公募|助成|補助金|商品券|保証制度|担い手|融資|のご案内)).*(プロポーザル|企画提案|コンペ|公募|事業者募集|事業者の募集|事業者を募集|指定管理者|業務委託|入札公告|特定調達|情報提供依頼|RFI)"
     },
     {
       "name": "静岡県",
@@ -221,7 +221,11 @@
         "https://www.city.atami.lg.jp/jigyosha/nyusatsu/1001735/index.html",
         "https://www.city.atami.lg.jp/jigyosha/nyusatsu/index.html"
       ],
-      "linkPattern": "^https://www\\.city\\.atami\\.lg\\.jp/jigyosha/nyusatsu/(\\d+/)*\\d+(\\.html|/index\\.html)$",
+      "listsFrom": {
+        "url": "https://www.city.atami.lg.jp/jigyosha/nyusatsu/1002400/index.html",
+        "linkPattern": "^https://www\\.city\\.atami\\.lg\\.jp/jigyosha/nyusatsu/1002400/\\d+/index\\.html$"
+      },
+      "linkPattern": "^https://www\\.city\\.atami\\.lg\\.jp/jigyosha/nyusatsu/((1001735/)?\\d+\\.html|1002400/\\d+/\\d+/index\\.html)$",
       "titlePattern": "プロポーザル|企画提案|コンペ|公募|委託|事業者募集|情報提供依頼"
     },
     {

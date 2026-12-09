@@ -545,8 +545,8 @@ foreach ($c in $config.cities) {
             $text = $pg.text
             $ht = ConvertTo-Norm $text
             if ($ht.StartsWith($title)) { $text = $ht.Substring($title.Length).Trim() }
-            # ページ内に選定結果が掲載済みなら終了扱い
-            $pageClosed = [bool]((ConvertTo-Norm $text) -match '優先交渉権者|契約候補者は|結果表|選定しました|特定しました|決定しました|受託候補者を(選定|決定)|契約者の氏名|契約決定日|落札者(名|は)')
+            # ページ内に選定結果が掲載済みなら終了扱い。日程表の「優先交渉権者の特定」などと区別するため、事業者名が書かれている場合だけ
+            $pageClosed = [bool](((ConvertTo-Norm $text) -match '優先交渉権者|契約候補者は|結果表|選定しました|特定しました|決定しました|受託候補者を(選定|決定)|契約者の氏名|契約決定日|落札者(名|は)') -and (Find-Result $text))
             $items[$id] = [pscustomobject][ordered]@{
                 id        = $id
                 source    = "$($c.name)HP"
