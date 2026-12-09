@@ -186,6 +186,34 @@
       "allowEmpty": true
     },
     {
+      "name": "河津町",
+      "lists": ["https://www.town.kawazu.shizuoka.jp/news-archive/", "https://www.town.kawazu.shizuoka.jp/news-archive/page/2/", "https://www.town.kawazu.shizuoka.jp/category/bosyu/", "https://www.town.kawazu.shizuoka.jp/jigyousha/"],
+      "linkPattern": "^https://www\\.town\\.kawazu\\.shizuoka\\.jp/\\d+/$",
+      "titlePattern": "^(?!.*(結果|資格|返礼品|補助金|助成)).*(プロポーザル|企画提案|コンペ|業務委託|受託者|事業者募集|事業者を募集|事業者の募集|指定管理者募集|指定管理者の募集|入札公告|一般競争入札)",
+      "allowEmpty": true
+    },
+    {
+      "name": "南伊豆町",
+      "lists": ["https://www.town.minamiizu.shizuoka.jp/docs/"],
+      "linkPattern": "^https://www\\.town\\.minamiizu\\.shizuoka\\.jp/docs/\\d+/$",
+      "titlePattern": "^(?!.*(結果|資格|返礼品|補助金|助成)).*(プロポーザル|企画提案|コンペ|業務委託|受託者|事業者募集|事業者を募集|事業者の募集|指定管理者募集|指定管理者の募集|入札公告|一般競争入札)",
+      "allowEmpty": true
+    },
+    {
+      "name": "西伊豆町",
+      "lists": ["https://www.town.nishiizu.shizuoka.jp/forms/"],
+      "linkPattern": "^https://www\\.town\\.nishiizu\\.shizuoka\\.jp/forms/\\d+/\\d+\\.html$",
+      "titlePattern": "^(?!.*(結果|資格|返礼品|補助金|助成)).*(プロポーザル|企画提案|コンペ|業務委託|受託者|事業者募集|事業者を募集|事業者の募集|指定管理者募集|指定管理者の募集|入札公告|一般競争入札)",
+      "allowEmpty": true
+    },
+    {
+      "name": "清水町",
+      "lists": ["https://www.town.shimizu.shizuoka.jp/", "https://www.town.shimizu.shizuoka.jp/category00000004.html", "https://www.town.shimizu.shizuoka.jp/somu/somu00380.html"],
+      "linkPattern": "^https://www\\.town\\.shimizu\\.shizuoka\\.jp/[a-z]+/[a-z_]+\\d+\\.html$",
+      "titlePattern": "^(?!.*(結果|資格|返礼品|補助金|助成)).*(プロポーザル|企画提案|コンペ|業務委託|受託者|事業者募集|事業者を募集|事業者の募集|指定管理者募集|指定管理者の募集|入札公告|一般競争入札)",
+      "allowEmpty": true
+    },
+    {
       "name": "松崎町",
       "lists": ["https://www.town.matsuzaki.shizuoka.jp/docs/"],
       "linkPattern": "^https://www\\.town\\.matsuzaki\\.shizuoka\\.jp/docs/\\d+/$",
