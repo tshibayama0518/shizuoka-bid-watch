@@ -264,9 +264,12 @@
     {
       "name": "静岡県立病院機構",
       "lists": [
-        "https://www.shizuoka-pho.jp/auction-information/index.html",
-        "https://www.shizuoka-pho.jp/auction-information/r7-70972/index.html"
+        "https://www.shizuoka-pho.jp/auction-information/"
       ],
+      "listsFrom": {
+        "url": "https://www.shizuoka-pho.jp/auction-information/",
+        "linkPattern": "^https://www\\.shizuoka-pho\\.jp/auction-information/r(?!4/|5/|6/|7/)[0-9-]+/(index\\.html)?$"
+      },
       "linkPattern": "^https://www\\.shizuoka-pho\\.jp/auction-information/r[0-9-]+/[^/]+/index\\.html$",
       "detailStart": "[印刷ボタン機能]"
     },
