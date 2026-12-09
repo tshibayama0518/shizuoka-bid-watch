@@ -246,6 +246,15 @@
       "allowEmpty": true
     },
     {
+      "name": "美しい伊豆創造センター",
+      "lists": ["https://office.b-izu.com/bid/"],
+      "itemPattern": "<time datetime=\"(?<date>\\d{4}-\\d{2}-\\d{2})\">(?:(?!</a>).)*?<a class=\"article-list-item__title\" href=\"(?<url>[^\"]+)\">(?<title>[^<]*)</a>",
+      "linkPattern": "^https://office\\.b-izu\\.com/(bid|news)/[^/]+/$",
+      "titlePattern": "^(?!.*(結果|日程変更)).*(プロポーザル|企画提案|コンペ|業務委託|受託者|事業者募集|事業者を募集|事業者の募集|入札)",
+      "detailStart": "entry-header__title",
+      "allowEmpty": true
+    },
+    {
       "name": "伊豆半島ジオパーク推進協議会",
       "lists": ["https://izugeopark.org/news/"],
       "linkPattern": "^https://izugeopark\\.org/\\d{4}/\\d{2}/\\d{2}/[^/]+/\\?post_id=\\d+$",
