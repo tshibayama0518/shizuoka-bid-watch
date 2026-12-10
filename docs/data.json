@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:32:33+09:00",
+  "updatedAt": "2026-12-11T07:41:42+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -9,6 +9,29 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/toshokansystem.html",
+      "source": "焼津市HP",
+      "title": "令和8年度 焼津市立図書館システム更新業務に係る公募型プロポーザル",
+      "org": "焼津市",
+      "city": "焼津市",
+      "kind": "",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/toshokansystem.html",
+      "published": "2026-12-11",
+      "deadline": "2026-12-25",
+      "summary": "公募型プロポーザルの公告 令和8年度 焼津市立図書館システム更新業務に係る公募型プロポーザルについて、次のとおり公告します。 公告(PDF:21KB) (別ウインドウで開きます) 業務概要 業務名 令和8年度 焼津市立図書館システム更新業務 業務内容 「関係資料」「仕様書」に記載の仕様書をご参照ください。 履行期間 新システム構築期間 契約日から2027年8月31日まで 保守運用期間 2027年9月1日から2032年8月31日まで 見積…",
+      "closed": false,
+      "firstSeen": "2026-12-11",
+      "budget": 140000000,
+      "budgetLabel": "見積上限額",
+      "region": "静岡県内に本店",
+      "qual": false,
+      "enriched": true
+    },
     {
       "id": "city:city.izu.shizuoka.jp/shigoto_sangyo/1/2/7034.html",
       "source": "伊豆市HP",
@@ -407,29 +430,6 @@
       "firstSeen": "2026-12-09"
     },
     {
-      "id": "city:shizuoka.ac.jp/outline/info/chotatsu/kobo/document/2026/2026kobo5.pdf",
-      "source": "静岡大学HP",
-      "title": "静岡大学浜松キャンパス求人連携デジタルサイネージ設置運営業務",
-      "org": "静岡大学",
-      "city": "静岡大学",
-      "kind": "",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "url": "https://www.shizuoka.ac.jp/outline/info/chotatsu/kobo/document/2026/2026kobo5.pdf",
-      "published": "2026-12-04",
-      "deadline": "2026-12-10",
-      "summary": "Ey\u0000��H��\u0001=\u0019tqzHXK��V1)@�V�\u001ds\u0013\u0014��\u0014X57b���4�FF�\u000f�9\u001e[M�m\u0003�~���\u001a� | \u0013�A�\u00154}ܩ�{�Z�4n�']�y`?��~�Z�\u001cL���k�NA��j�h�v����JA2yޮ���=tm��TҾ��ܮRk��z�$\u0017��κZ\u0013]�\u0013Q��B\u0012�J���� �\"��}�\u0012��,H\u000e�}�`2��w��s�� �� ����х��&U)�k�+;��7~[��\u0010 ]{N��ئ��…",
-      "closed": false,
-      "firstSeen": "2026-12-04",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
       "id": "city:shizuoka.ac.jp/outline/info/chotatsu/kobo/document/2026/2026kobo6.pdf",
       "source": "静岡大学HP",
       "title": "令和9年度浜松キャンパス就活イベントの企画・運営",
@@ -444,29 +444,6 @@
       "published": "2026-12-04",
       "deadline": "2026-12-14",
       "summary": "%PDF-1.4 %���� 1 0 obj > endobj 4 0 obj >stream x��\\����\u0011��W�\u000f̨�\u0001.\u0006�\u0015�L�f�\"\u0001R�\u0002�D����:�$�� �����aN�~��ӬO�]TRt��ۿ>�\u0003�O6�K�9�t���\u001f|����j���SM��~Z�{���|����_>�o\u001f�堚}P�q�� V݂���\u0012j�5���!���Kg�\u001c\u001eh2�B�(\u0015��_�Hk{q�\u0006\u0004�7po;��Z�\u000eD�…",
-      "closed": false,
-      "firstSeen": "2026-12-04",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
-      "id": "city:aoi-forum.jp/info/13146/",
-      "source": "AOI機構（AOIフォーラム）HP",
-      "title": "令和8年度第2回AOIフォーラムビジネス交流会運営業務委託に係る受託事業者の募集",
-      "org": "AOI機構（AOIフォーラム）",
-      "city": "AOI機構（AOIフォーラム）",
-      "kind": "",
-      "tags": [
-        "イベント"
-      ],
-      "proposal": false,
-      "url": "https://aoi-forum.jp/info/13146/",
-      "published": "2026-12-03",
-      "deadline": "2026-12-10",
-      "summary": "令和8年度第2回AOIフォーラムビジネス交流会運営業務受託事業者の募集について その他 2026.12.03 令和8年度第2回AOIフォーラムビジネス交流会運営業務を受託する事業者を募集します。参加を希望する事業者は、仕様書等を確認の上、期限までに見積書を提出してください。 令和8年12月3日 1 業務の内容 (1)業務名 令和8年度第2回AOIフォーラムビジネス交流会運営業務 (2)業務内容 令和8年度第2回AOIフォーラムビジネス交…",
       "closed": false,
       "firstSeen": "2026-12-04",
       "budget": 0,
@@ -926,29 +903,6 @@
       "enriched": true
     },
     {
-      "id": "city:city.atami.lg.jp/jigyosha/nyusatsu/1001735/1019212.html",
-      "source": "熱海市HP",
-      "title": "熱海市家計改善支援事業にかかる公募型プロポーザルの実施",
-      "org": "熱海市",
-      "city": "熱海市",
-      "kind": "",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "url": "https://www.city.atami.lg.jp/jigyosha/nyusatsu/1001735/1019212.html",
-      "published": "2026-11-26",
-      "deadline": "2026-12-10",
-      "summary": "ページ番号1019212 熱海市家計改善支援事業にかかる公募型プロポーザルの実施 概要 家計収支の均衡がとれていないなど、家計に課題を抱える生活困窮者や世帯の自立に向けて家計に関する課題を抱える被保護世帯からの相談に応じ、相談者とともに家計の状況を明らかにして生活の再生に向けた意欲を引き出した上で、家計改善の視点から必要な情報提供や専門的な助言・指導を行うため、業務全般に関する豊富な経験や知識、実績、企画力を有し、必要な支援を提供できる…",
-      "closed": false,
-      "firstSeen": "2026-11-26",
-      "budget": 9000000,
-      "budgetLabel": "上限額",
-      "region": "",
-      "qual": true,
-      "enriched": true
-    },
-    {
       "id": "city:city.gotemba.lg.jp/bid/bid-1/bid-1-1/5413.html",
       "source": "御殿場市HP",
       "title": "令和8年度第10回入札(12月2日)公告",
@@ -1050,29 +1004,6 @@
       "summary": "業務委託名 路上死亡動物回収業務 業務委託の場所 浜松市全域 業務内容 連絡ごみ受付センター等からの連絡により、業務区域内の道路上に放置又は道路脇等に移動された動物の死体を回収し、委託者の指定する施設まで運搬及び搬入並びにこれらに付随する一切の業務 履行期間 令和9年4月1日から令和12年3月31日まで 入札日時・場所 令和8年12月18日(金曜日)午前10時00分 浜松市環境部鴨江分庁舎2階会議室 公告文等 1. 公告文(PDF:16…",
       "closed": false,
       "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s2934/s013145.html",
-      "source": "静岡市HP",
-      "title": "【質問に対する回答の公表】公募型プロポーザル「しずおか地域クラブ活動支援基盤構築及び運営業務」",
-      "org": "静岡市",
-      "city": "静岡市",
-      "kind": "",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "url": "https://www.city.shizuoka.lg.jp/s2934/s013145.html",
-      "published": "2026-11-24",
-      "deadline": "2026-12-10",
-      "summary": "静岡市では、令和9(2027)年4月から一部先行実施、9月から全面実施を予定している「しずおか地域クラブ活動」に向けて、活動支援基盤(ポータルサイト、連絡調整システム、指導者研修システム)を導入し、しずおか地域クラブ活動へ参加・活動しやすい環境を整備することを目的として、しずおか地域クラブ活動支援基盤構築及び運営業務を実施します。 本業務の実施にあたり、公募型プロポーザル方式にて事業者を募集します。 質問に対する回答 質問に対する回答(…",
-      "closed": false,
-      "firstSeen": "2026-11-26",
-      "budget": 11550000,
-      "budgetLabel": "上限金額",
-      "region": "",
-      "qual": false,
-      "enriched": true
     },
     {
       "id": "city:city.hamamatsu.shizuoka.jp/kourei/welfare/r4haisyoku.html",
@@ -1259,46 +1190,6 @@
       "published": "2026-11-18",
       "deadline": "",
       "summary": "入札公告一覧 入札公告日 公告 令和8年11月18日(水曜日) 公告第104号(PDFファイル:237KB) 公告第105号(PDFファイル:223.2KB) 令和8年11月4日(水曜日) 公告第99号(PDFファイル:241.6KB) 公告第100号(PDFファイル:233.1KB) 公告第101号(PDFファイル:271.1KB) 令和8年10月5日(月曜日) 公告第94号(PDFファイル:272.5KB) 公告第95号(PDFファ…",
-      "closed": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1017158.html",
-      "source": "磐田市HP",
-      "title": "磐田市総合健康福祉会館広告等設置事業者募集に係るプロポーザル",
-      "org": "磐田市",
-      "city": "磐田市",
-      "kind": "",
-      "tags": [
-        "イベント",
-        "デザイン・広報・映像"
-      ],
-      "proposal": true,
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1017158.html",
-      "published": "2026-11-16",
-      "deadline": "2026-12-10",
-      "summary": "ページ番号 1017158 11月16日公告 磐田市では、財源確保の一環として看板等で企業広告の掲載を実施します。また、市民サービス向上を図るため、磐田市総合健康福祉会館内にモニター等を設置し会議の開催案内を行います。実施に当たり、企業広告等が設置できる広告取扱代理店を募集します。募集については公募型プロポーザル方式です。募集要領、仕様書をよく読んで申し込みください。 募集要領・仕様書 募集要領 (PDF 141.8KB) 仕様書 (P…",
-      "closed": false,
-      "firstSeen": "2026-11-26",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
-      "id": "city:city.izunokuni.shizuoka.jp/zaimu/shisei/nyusatsu/20261211yuubin.html",
-      "source": "伊豆の国市HP",
-      "title": "郵便入札の公告(令和8年12月11日)",
-      "org": "伊豆の国市",
-      "city": "伊豆の国市",
-      "kind": "",
-      "tags": [],
-      "proposal": false,
-      "url": "https://www.city.izunokuni.shizuoka.jp/zaimu/shisei/nyusatsu/20261211yuubin.html",
-      "published": "2026-11-13",
-      "deadline": "2026-12-10",
-      "summary": "郵便入札の公告(令和8年12月11日入札)158~160号 令和8年度入札公告を次のとおり行います。 「郵便入札の執行について」の内容を必ずご確認ください。 郵便入札の執行について 公告 公告日 令和8年11月13日(金曜日) 縦覧期間 令和8年11月13日(金曜日)午前9時から 令和8年12月10日(木曜日)午後5時まで 設計図書等への質疑受付期限 令和8年12月2日(水曜日)午後5時まで 入札書提出期限 令和8年12月10日(木曜日…",
       "closed": false,
       "firstSeen": "2026-11-26"
     },
@@ -2010,6 +1901,7 @@
     "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/suidou-r8-meter-reading.html": "2026-12-09",
     "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/toshiseibi_naiko.html": "2026-11-26",
     "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/toshiseibi-ekimachi.html": "2026-11-26",
+    "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/toshokansystem.html": "2026-12-11",
     "city:fuji-oyama.jp/page/5858.html": "2026-12-09",
     "city:izugeopark.org/2026/09/14/rogainning/?post_id=35255": "2026-12-09",
     "city:office.b-izu.com/bid/%E3%80%90%E5%85%AC%E5%8B%9F%E5%9E%8B%E3%83%97%E3%83%AD%E3%83%9D%E3%83%BC%E3%82%B6%E3%83%AB%E9%96%8B%E5%82%AC%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%91%E4%BC%8A%E8%B1%86%E5%8D%8A%E5%B3%B6-3/": "2026-12-09",

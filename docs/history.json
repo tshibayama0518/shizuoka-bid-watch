@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:32:33+09:00",
+  "updatedAt": "2026-12-11T07:41:42+09:00",
   "forecast": [
     {
       "key": "磐田市|向陽学府調理場給食調理等",
@@ -291,22 +291,6 @@
       "lastBudget": 0
     },
     {
-      "key": "静岡市|生活困窮者自立相談支援",
-      "expected": "2027-02-04",
-      "title": "公募型プロポーザル「生活困窮者自立相談支援事業業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/jigyousyabosyu/s012338.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-04",
-      "years": 1,
-      "lastWinner": "社会福祉法人静岡市社会福祉協議会",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "静岡市|子どもの学習意欲向上",
       "expected": "2027-02-04",
       "title": "公募型プロポーザル「子どもの学習意欲向上事業」",
@@ -319,6 +303,22 @@
       "lastDate": "2026-02-04",
       "years": 1,
       "lastWinner": "一般社団法人てのひら",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "静岡市|生活困窮者自立相談支援",
+      "expected": "2027-02-04",
+      "title": "公募型プロポーザル「生活困窮者自立相談支援事業業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/jigyousyabosyu/s012338.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-04",
+      "years": 1,
+      "lastWinner": "社会福祉法人静岡市社会福祉協議会",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -355,38 +355,6 @@
       "lastBudget": 0
     },
     {
-      "key": "焼津市|デジタルを活用した地域見守りサービス包括連携協定",
-      "expected": "2027-02-07",
-      "title": "デジタルを活用した地域見守りサービス包括連携協定事業者募集",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00041.html",
-      "tags": [
-        "Web・IT"
-      ],
-      "lastDate": "2026-02-07",
-      "years": 1,
-      "lastWinner": "株式会社otta",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
-      "key": "磐田市|磐田市公民連携コーディネート",
-      "expected": "2027-02-07",
-      "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-07",
-      "years": 1,
-      "lastWinner": "株式会社地方創生テクノロジーラボ",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "磐田市|磐田市人口ビジョン改訂支援",
       "expected": "2027-02-07",
       "title": "令和8年度磐田市人口ビジョン改訂支援業務委託プロポーザルの審査結果",
@@ -415,6 +383,38 @@
       "lastDate": "2026-02-07",
       "years": 1,
       "lastWinner": "株式会社東海道シグマ",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "焼津市|デジタルを活用した地域見守りサービス包括連携協定",
+      "expected": "2027-02-07",
+      "title": "デジタルを活用した地域見守りサービス包括連携協定事業者募集",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00041.html",
+      "tags": [
+        "Web・IT"
+      ],
+      "lastDate": "2026-02-07",
+      "years": 1,
+      "lastWinner": "株式会社otta",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市公民連携コーディネート",
+      "expected": "2027-02-07",
+      "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-07",
+      "years": 1,
+      "lastWinner": "株式会社地方創生テクノロジーラボ",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -3135,6 +3135,23 @@
         "budget": 0
       }
     ],
+    "焼津市|焼津市立図書館システム更新": [
+      {
+        "date": "2026-12-11",
+        "est": "2026-12-11",
+        "kind": "notice",
+        "title": "令和8年度 焼津市立図書館システム更新業務に係る公募型プロポーザル",
+        "org": "焼津市",
+        "source": "焼津市HP",
+        "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/toshokansystem.html",
+        "tags": [
+          "Web・IT"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 140000000
+      }
+    ],
     "焼津市|焼津市高齢者保健福祉計画介護保険事業計画認知症施策推進計画策定支援": [
       {
         "date": "2025-07-07",
@@ -4086,6 +4103,23 @@
           "その他"
         ],
         "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "袋井市|袋井市森町広域行政組合例規データベース等更新": [
+      {
+        "date": "2026-12-04",
+        "est": "2026-10-25",
+        "kind": "result",
+        "title": "袋井市森町広域行政組合例規データベース等更新業務委託プロポーザルについて",
+        "org": "袋井市",
+        "source": "袋井市HP",
+        "url": "https://www.city.fukuroi.shizuoka.jp/soshiki/29/1/15073.html",
+        "tags": [
+          "Web・IT"
+        ],
+        "winner": "第一法規株式会社",
         "amount": "",
         "budget": 0
       }
