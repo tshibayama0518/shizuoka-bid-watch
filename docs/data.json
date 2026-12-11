@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:41:42+09:00",
+  "updatedAt": "2026-12-12T07:32:42+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -9,6 +9,38 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "city:city.atami.lg.jp/jigyosha/nyusatsu/1002400/1018486/1019380/index.html",
+      "source": "熱海市HP",
+      "title": "令和8年12月制限付一般競争入札(委託)",
+      "org": "熱海市",
+      "city": "熱海市",
+      "kind": "",
+      "tags": [],
+      "proposal": false,
+      "url": "https://www.city.atami.lg.jp/jigyosha/nyusatsu/1002400/1018486/1019380/index.html",
+      "published": "2026-12-11",
+      "deadline": "",
+      "summary": "ページ番号1019380 令和8年12月11日更新 入札情報一覧 見積番号 件名 公告期間 長(委)入札第3号 熱海市被災者の心身の健康調査業務 令和8年12月11日から令和8年12月17日まで 事業者の方へ 入札・契約 制限付一般競争入札(委託) 令和8年度制限付一般競争入札(委託) 令和8年12月制限付一般競争入札(委託) 令和8年11月制限付一般競争入札(委託) 令和8年10月制限付一般競争入札(委託) 令和8年9月制限付一般競争…",
+      "closed": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "city:city.kosai.shizuoka.jp/soshikiichiran/toshokan/gyomuannai/nyusatsu/20426.html",
+      "source": "湖西市HP",
+      "title": "入札公告【令和8年度 湖西市立中央図書館 非常放送設備取替修繕】",
+      "org": "湖西市",
+      "city": "湖西市",
+      "kind": "",
+      "tags": [],
+      "proposal": false,
+      "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/toshokan/gyomuannai/nyusatsu/20426.html",
+      "published": "2026-12-11",
+      "deadline": "2026-12-24",
+      "summary": "令和8年度 湖西市立中央図書館 非常放送設備取替修繕〔湖教図第契5号〕 令和8年12月11日公告 令和8年12月11日 図書館施設修繕の契約にあたって、一般競争入札を行います。 入札書の提出期限は令和8年12月24日正午です。 入札公告 (PDFファイル: 347.7KB) 様式集 (圧縮ファイル: 102.5KB) 湖西市立図書館施設修繕事業競争入札心得 (PDFファイル: 168.5KB) 設計図書 (圧縮ファイル: 363.4KB…",
+      "closed": false,
+      "firstSeen": "2026-12-12"
+    },
     {
       "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/toshokansystem.html",
       "source": "焼津市HP",
@@ -29,6 +61,29 @@
       "budget": 140000000,
       "budgetLabel": "見積上限額",
       "region": "静岡県内に本店",
+      "qual": false,
+      "enriched": true
+    },
+    {
+      "id": "city:town.kawazu.shizuoka.jp/29308/",
+      "source": "河津町HP",
+      "title": "公告第36号「河津町ふるさと納税寄附支援業務委託」に係る公募型プロポーザルについて",
+      "org": "河津町",
+      "city": "河津町",
+      "kind": "",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "url": "https://www.town.kawazu.shizuoka.jp/29308/",
+      "published": "2026-12-11",
+      "deadline": "",
+      "summary": "c-tit_PinkLight\">公告第36号「河津町ふるさと納税寄附支援業務委託」に係る公募型プロポーザルについて 募集 2026-12-11 公告第36号 「河津町ふるさと納税寄附支援業務委託」に係る公募型プロポーザルについて 前の記事へ 次の記事へ この記事に関するお問い合わせ 総務課 検査係 〒413-0595 静岡県賀茂郡河津町田中212-2 TEL 0558-34-1913 〒413-0595 静岡県賀茂郡河津町田中212-…",
+      "closed": false,
+      "firstSeen": "2026-12-12",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
       "qual": false,
       "enriched": true
     },
@@ -840,29 +895,6 @@
       "enriched": true
     },
     {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/kyuyo/index.htm",
-      "source": "沼津市HP",
-      "title": "「令和9年度 沼津市職員給与支給業務委託」に係る公募型プロポーザル",
-      "org": "沼津市",
-      "city": "沼津市",
-      "kind": "",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/kyuyo/index.htm",
-      "published": "2026-11-27",
-      "deadline": "2026-12-11",
-      "summary": "の実施について 2026年11月27日更新 本業務は、職員給与支給事務等を外部化し、業務の効率化および人員削減を図ることを目的としています。 当該業務の遂行には、正確かつ円滑に処理するための十分な経験と専門性が求められます。そこで、個人情報保護に関する厳格なセキュリティ対策、安全かつ効率的な業務体制の構築、および委託開始に向けた円滑な移行等について質の高い提案を求め、それらを総合的に評価・検討した上で、プロポーザル方式により契約候補者を…",
-      "closed": false,
-      "firstSeen": "2026-11-27",
-      "budget": 7084132,
-      "budgetLabel": "提案限度額",
-      "region": "沼津市内に本社",
-      "qual": true,
-      "enriched": true
-    },
-    {
       "id": "city:city.susono.shizuoka.jp/sangyo/5/nyuusatsukoukoku/21631.html",
       "source": "裾野市HP",
       "title": "令和8年度入札公告",
@@ -1538,52 +1570,6 @@
       "firstSeen": "2026-11-26"
     },
     {
-      "id": "kkj:c2hpenVva2EvaGFtYW1hdHN1X3Jvc2FpX2hvc3BpdGFsLzIwMjYvMjAyNjEwMjdfMDAyODEK",
-      "source": "官公需ポータル",
-      "title": "Web(イントラネット)型グループウェア構築業務",
-      "org": "独立行政法人労働者健康安全機構浜松労災病院",
-      "city": "浜松市",
-      "kind": "",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": false,
-      "url": "https://hamamatsuh.johas.go.jp/data/media/tyoutatu/2610/development_of_web-based_groupware.pdf",
-      "published": "2026-10-27",
-      "deadline": "",
-      "summary": "Web(イントラネット)型グループウェア構築業務 次のとおり一般競争入札に付します。 独立行政法人労働者健康安全機構浜松労災病院 契約担当役 院長 江川 裕人1 調達内容(1)調達件名(2)調達件名の特質等(3)契約期間(4)業務の調達場所(5)入札方法2 競争参加資格(1)(2)(3)(4)(5)(6)3 入札説明書等の交付場所及び契約条項を示す場所入札説明書等の交付場所、契約条項を示す場所、及び問い合わせ先〒430-8525静岡県浜…",
-      "closed": false,
-      "firstSeen": "2026-11-26",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
-      "id": "city:city.susono.shizuoka.jp/jigyosha/22019.html",
-      "source": "裾野市HP",
-      "title": "岩波駅周辺整備事業(賑わい施設整備) 公募型プロポーザル",
-      "org": "裾野市",
-      "city": "裾野市",
-      "kind": "",
-      "tags": [
-        "デザイン・広報・映像"
-      ],
-      "proposal": true,
-      "url": "https://www.city.susono.shizuoka.jp/jigyosha/22019.html",
-      "published": "2026-10-15",
-      "deadline": "2026-12-11",
-      "summary": "募集概要 裾野市では、トヨタ・ウーブン・シティの建設をはじめとする大きな状況変化を踏まえ、「裾野市北部地域まちづくり基本構想」を策定し、裾野市北部地域における交通結節点や交流拠点の整備を進めています。具体的な整備の動きとしては、令和3年度に「岩波駅周辺地区まちづくり基本計画」を、令和4年度には「岩波駅周辺まちづくりの道しるべ-まちづくりデザインノート-」を作成し、既に新御宿横断歩道橋が完成し、駅前広場や市道1264号線などの工事にも着手…",
-      "closed": false,
-      "firstSeen": "2026-12-09",
-      "budget": 1315600000,
-      "budgetLabel": "上限金額",
-      "region": "成企業は裾野市内に本店",
-      "qual": false,
-      "enriched": true
-    },
-    {
       "id": "city:city.shizuoka.lg.jp/s2873/s003672.html",
       "source": "静岡市HP",
       "title": "静岡市こんにちは赤ちゃん訪問用冊子作成事業者の募集",
@@ -1624,6 +1610,7 @@
     "city:city.atami.lg.jp/jigyosha/nyusatsu/1002400/1018486/1019061/index.html": "2026-12-09",
     "city:city.atami.lg.jp/jigyosha/nyusatsu/1002400/1018486/1019144/index.html": "2026-12-09",
     "city:city.atami.lg.jp/jigyosha/nyusatsu/1002400/1018486/1019324/index.html": "2026-12-09",
+    "city:city.atami.lg.jp/jigyosha/nyusatsu/1002400/1018486/1019380/index.html": "2026-12-12",
     "city:city.atami.lg.jp/jigyosha/nyusatsu/1013610.html": "2026-12-09",
     "city:city.fuji.shizuoka.jp/1004050000/p007301.html": "2026-11-26",
     "city:city.fuji.shizuoka.jp/1005050000/p007724.html": "2026-12-09",
@@ -1734,6 +1721,7 @@
     "city:city.kosai.shizuoka.jp/soshikiichiran/toshikeikakuka/gyomuannai/koutuu/kouchanbasuniknnsurukoo/2694.html": "2026-12-09",
     "city:city.kosai.shizuoka.jp/soshikiichiran/toshokan/gyomuannai/nyusatsu/20254.html": "2026-11-26",
     "city:city.kosai.shizuoka.jp/soshikiichiran/toshokan/gyomuannai/nyusatsu/20255.html": "2026-11-26",
+    "city:city.kosai.shizuoka.jp/soshikiichiran/toshokan/gyomuannai/nyusatsu/20426.html": "2026-12-12",
     "city:city.makinohara.shizuoka.jp/soshiki/3/63786.html": "2026-12-10",
     "city:city.makinohara.shizuoka.jp/soshiki/43/61816.html": "2026-11-26",
     "city:city.makinohara.shizuoka.jp/soshiki/43/62939.html": "2026-11-26",
@@ -1931,6 +1919,7 @@
     "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/3879.html": "2026-11-26",
     "city:town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/6359.html": "2026-11-26",
     "city:town.kawanehon.shizuoka.jp/boshu/16999.html": "2026-12-09",
+    "city:town.kawazu.shizuoka.jp/29308/": "2026-12-12",
     "city:town.morimachi.shizuoka.jp/gyosei/machinososhiki/somuka/shokuingakari/1/7064.html": "2026-12-09",
     "city:town.nagaizumi.lg.jp/soshiki/kikaku/11/12292.html": "2026-11-26",
     "city:town.nagaizumi.lg.jp/soshiki/kodomo/pal/12271.html": "2026-12-09",
