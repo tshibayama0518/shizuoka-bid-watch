@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:32:42+09:00",
+  "updatedAt": "2026-12-13T07:34:12+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -1499,22 +1499,6 @@
       "firstSeen": "2026-11-26"
     },
     {
-      "id": "city:city.atami.lg.jp/jigyosha/nyusatsu/1002400/1018486/1019144/index.html",
-      "source": "熱海市HP",
-      "title": "令和8年10月制限付一般競争入札(委託)",
-      "org": "熱海市",
-      "city": "熱海市",
-      "kind": "",
-      "tags": [],
-      "proposal": false,
-      "url": "https://www.city.atami.lg.jp/jigyosha/nyusatsu/1002400/1018486/1019144/index.html",
-      "published": "2026-10-28",
-      "deadline": "",
-      "summary": "ページ番号1019144 令和8年10月28日更新 入札情報一覧 見積番号 件名 公告期間 まち(委)入札第7号 熱海港港湾エリアまちづくり計画検討業務委託 令和8年10月28日から令和8年11月11日まで まち(委)入札第8号 熱海市まちづくり条例等改定検討業務委託 令和8年10月28日から令和8年11月11日まで 都(委)入札第22号 市道伊豆山浜押出線外1線道路補修に伴う地質調査業務委託 令和8年10月28日から令和8年11月6日…",
-      "closed": false,
-      "firstSeen": "2026-12-09"
-    },
-    {
       "id": "city:city.kosai.shizuoka.jp/sangyo_shigoto/nyusatsu_keiyaku/nyusatsu_koubo/20278.html",
       "source": "湖西市HP",
       "title": "入札公告【湖西市立岡崎中学校調理業務委託】",
@@ -1527,45 +1511,6 @@
       "published": "2026-10-28",
       "deadline": "2026-12-15",
       "summary": "湖西市立岡崎中学校調理業務委託 〔湖教総第契4号〕 【令和8年11月9日更新】仕様書の一部修正について 仕様書の一部に記載漏れがあったため、修正しました。 なお、本修正による業務内容、入札参加資格及び入札日程の変更はありません。 仕様書_岡中・給食調理業務委託(11月9日修正版)(PDFファイル:579.8KB) 新旧対照表_岡中・給食調理業務委託(PDFファイル:187.9KB) 令和8年10月28日公告 令和8年10月28日 湖西市…",
-      "closed": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "city:city.kosai.shizuoka.jp/soshikiichiran/joho/gyomuannai/4/request_for_proposal/20150.html",
-      "source": "湖西市HP",
-      "title": "閉域網(LGWAN系)ローカル生成AI基盤機器調達・設置及び実証支援業務プロポーザル(令和8年10月28日)",
-      "org": "湖西市",
-      "city": "湖西市",
-      "kind": "",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/joho/gyomuannai/4/request_for_proposal/20150.html",
-      "published": "2026-10-28",
-      "deadline": "",
-      "summary": "湖西市は、閉域網(LGWAN 系。インターネットから切り離された自治体専用のネットワーク)の中だけで動く生成AI の基盤を整え、職員の業務で実際に使いながら効果を確かめる実証を令和8年度に行います。 本業務は、そのための機器2台の調達・搬入・設置と、AIモデルが動くところまでの基盤の準備、並びに市職員への引継ぎを委託するものです。本実施要領は、本業務の企画提案を公募し、最も適切な提案を行った事業者を選定するための手続を定めます。 仕様書…",
-      "closed": false,
-      "firstSeen": "2026-11-26",
-      "budget": 2200000,
-      "budgetLabel": "提案上限額",
-      "region": "",
-      "qual": false,
-      "enriched": true
-    },
-    {
-      "id": "city:city.mishima.shizuoka.jp/page/38370.html",
-      "source": "三島市HP",
-      "title": "建設工事に係る制限付き一般競争入札の公告(令和8年10月28日三島市公告第301号)",
-      "org": "三島市",
-      "city": "三島市",
-      "kind": "",
-      "tags": [],
-      "proposal": false,
-      "url": "https://www.city.mishima.shizuoka.jp/page/38370.html",
-      "published": "2026-10-28",
-      "deadline": "",
-      "summary": "更新 ページ表示 建設工事に係る制限付き一般競争入札の公告を公開しています。 公告 建設工事に係る制限付き一般競争入札の公告(令和8年10月28日三島市公告第301号) [PDFファイル/241KB] 様式 制限付き一般競争入札に関する様式 [Wordファイル/47KB] 関連資料等 三島市制限付き一般競争入札実施要領 [PDFファイル/363KB] 三島市建設工事競争契約入札心得 [PDFファイル/307KB] 建設工事に係る制限付き…",
       "closed": false,
       "firstSeen": "2026-11-26"
     },
