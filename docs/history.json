@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-16T07:42:09+09:00",
+  "updatedAt": "2026-12-17T06:59:05+09:00",
   "forecast": [
-    {
-      "key": "函南町|函南町立小中学校外国語指導助手派遣",
-      "expected": "2026-11-16",
-      "title": "函南町立小中学校外国語指導助手派遣業務委託公募型プロポーザルの実施",
-      "org": "函南町",
-      "source": "函南町HP",
-      "url": "https://www.town.kannami.shizuoka.jp/gyosei/nyusatsu_keiyaku/4/3879.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2025-11-16",
-      "years": 1,
-      "lastWinner": "株式会社ボーダーリンク",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
     {
       "key": "函南町|函南町立学校等給食調理",
       "expected": "2026-11-27",
@@ -259,18 +243,18 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市立中学校における採点支援システム提供",
+      "key": "静岡市|子どもの学習意欲向上",
       "expected": "2027-02-04",
-      "title": "磐田市立中学校における採点支援システム提供業務プロポーザル審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016254.html",
+      "title": "公募型プロポーザル「子どもの学習意欲向上事業」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/s3865/s012338.html",
       "tags": [
-        "Web・IT"
+        "その他"
       ],
       "lastDate": "2026-02-04",
       "years": 1,
-      "lastWinner": "株式会社シンプルエデュケーション",
+      "lastWinner": "一般社団法人てのひら",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -291,18 +275,34 @@
       "lastBudget": 0
     },
     {
-      "key": "静岡市|子どもの学習意欲向上",
+      "key": "磐田市|磐田市立中学校における採点支援システム提供",
       "expected": "2027-02-04",
-      "title": "公募型プロポーザル「子どもの学習意欲向上事業」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/s3865/s012338.html",
+      "title": "磐田市立中学校における採点支援システム提供業務プロポーザル審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016254.html",
       "tags": [
-        "その他"
+        "Web・IT"
       ],
       "lastDate": "2026-02-04",
       "years": 1,
-      "lastWinner": "一般社団法人てのひら",
+      "lastWinner": "株式会社シンプルエデュケーション",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "静岡市|静岡市生活困窮世帯ひとり親家庭等の子どもへの学習支援業務及び静岡市生活困窮世帯ひとり親家庭等の子どもへの生活支援",
+      "expected": "2027-02-05",
+      "title": "公募型プロポーザル「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの学習支援業務」及び「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの生活支援業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/s2873/s009133.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-05",
+      "years": 1,
+      "lastWinner": "一般社団法人静岡市母子寡婦福祉会",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -323,18 +323,18 @@
       "lastBudget": 0
     },
     {
-      "key": "静岡市|静岡市生活困窮世帯ひとり親家庭等の子どもへの学習支援業務及び静岡市生活困窮世帯ひとり親家庭等の子どもへの生活支援",
-      "expected": "2027-02-05",
-      "title": "公募型プロポーザル「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの学習支援業務」及び「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの生活支援業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/s2873/s009133.html",
+      "key": "焼津市|デジタルを活用した地域見守りサービス包括連携協定",
+      "expected": "2027-02-07",
+      "title": "デジタルを活用した地域見守りサービス包括連携協定事業者募集",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00041.html",
       "tags": [
-        "その他"
+        "Web・IT"
       ],
-      "lastDate": "2026-02-05",
+      "lastDate": "2026-02-07",
       "years": 1,
-      "lastWinner": "一般社団法人静岡市母子寡婦福祉会",
+      "lastWinner": "株式会社otta",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -387,22 +387,6 @@
       "lastBudget": 0
     },
     {
-      "key": "焼津市|デジタルを活用した地域見守りサービス包括連携協定",
-      "expected": "2027-02-07",
-      "title": "デジタルを活用した地域見守りサービス包括連携協定事業者募集",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00041.html",
-      "tags": [
-        "Web・IT"
-      ],
-      "lastDate": "2026-02-07",
-      "years": 1,
-      "lastWinner": "株式会社otta",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "静岡市|参加支援事業及びアウトリーチ等を通じた継続的支援",
       "expected": "2027-02-11",
       "title": "公募型プロポーザル「令和8年度参加支援事業及びアウトリーチ等を通じた継続的支援事業業務」",
@@ -451,6 +435,23 @@
       "lastBudget": 0
     },
     {
+      "key": "島田市|島田市食料品等価格高騰対策経済対策支援",
+      "expected": "2027-02-19",
+      "title": "島田市食料品等価格高騰対策・経済対策支援事業業務委託に関する公募型プロポーザル",
+      "org": "島田市",
+      "source": "島田市HP",
+      "url": "https://www.city.shimada.shizuoka.jp/gyosei-docs/bukkakoutoupropo.html",
+      "tags": [
+        "イベント",
+        "Web・IT"
+      ],
+      "lastDate": "2026-02-19",
+      "years": 1,
+      "lastWinner": "株式会社日本旅行",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
       "key": "磐田市|産業イノベーション",
       "expected": "2027-02-20",
       "title": "産業イノベーション業務委託に係るプロポーザルの審査結果",
@@ -463,6 +464,22 @@
       "lastDate": "2025-02-20",
       "years": 1,
       "lastWinner": "Group株式会社",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "焼津市|地域で取り組む健幸デジタル生活推進事業企画運営",
+      "expected": "2027-04-16",
+      "title": "令和7年度地域で取り組む健幸・デジタル生活推進事業企画運営業務委託に係る公募型プロポーザル",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00030.html",
+      "tags": [
+        "Web・IT"
+      ],
+      "lastDate": "2025-04-16",
+      "years": 1,
+      "lastWinner": "株式会社Wellmira",
       "lastAmount": "",
       "lastBudget": 0
     }
@@ -479,6 +496,24 @@
         "url": "https://aoi-forum.jp/info/13146/",
         "tags": [
           "イベント"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "AOI機構（AOIフォーラム）|公募型見積合わせの実施についてAOIフォーラム会報誌作成": [
+      {
+        "date": "2026-12-16",
+        "est": "2026-12-16",
+        "kind": "notice",
+        "title": "公募型見積合わせの実施について(令和8年度AOIフォーラム会報誌作成業務委託)",
+        "org": "AOI機構（AOIフォーラム）",
+        "source": "AOI機構（AOIフォーラム）HP",
+        "url": "https://aoi-forum.jp/info/13171/",
+        "tags": [
+          "イベント",
+          "デザイン・広報・映像"
         ],
         "winner": "",
         "amount": "",
@@ -2514,6 +2549,23 @@
         "budget": 0
       }
     ],
+    "湖西市|湖西市日本語教室開催": [
+      {
+        "date": "2026-12-16",
+        "est": "2026-12-16",
+        "kind": "notice",
+        "title": "令和8年度湖西市日本語教室開催事業の受託者募集について",
+        "org": "湖西市",
+        "source": "湖西市HP",
+        "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/shiminka/kyodo/1_1/events/9644.html",
+        "tags": [
+          "イベント"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
     "湖西市|湖西市立小中学校ICT支援員配置": [
       {
         "date": "2026-11-16",
@@ -3290,6 +3342,23 @@
         "budget": 0
       }
     ],
+    "熱海市|中小企業事業者支援業務委託の実施公告": [
+      {
+        "date": "2026-12-17",
+        "est": "2026-12-17",
+        "kind": "notice",
+        "title": "中小企業事業者支援業務委託にかかる公募型プロポーザルの実施(公告)",
+        "org": "熱海市",
+        "source": "熱海市HP",
+        "url": "https://www.city.atami.lg.jp/jigyosha/nyusatsu/1001735/1019371.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 79485000
+      }
+    ],
     "熱海市|公募型物品入札見積合せ": [
       {
         "date": "2026-12-09",
@@ -3768,6 +3837,23 @@
         "budget": 0
       }
     ],
+    "磐田市|磐田市外国語指導助手ALT派遣": [
+      {
+        "date": "2026-12-16",
+        "est": "2026-12-16",
+        "kind": "notice",
+        "title": "令和9年度 磐田市外国語指導助手(ALT)派遣業務 プロポーザル",
+        "org": "磐田市",
+        "source": "磐田市HP",
+        "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1017229.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 9689000
+      }
+    ],
     "磐田市|磐田市子育て支援総合センター運営": [
       {
         "date": "2024-11-27",
@@ -4172,6 +4258,23 @@
           "Web・IT"
         ],
         "winner": "第一法規株式会社",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "袋井市|袋井市高齢者等配食サービス": [
+      {
+        "date": "2026-12-16",
+        "est": "2026-12-16",
+        "kind": "notice",
+        "title": "令和8年度袋井市高齢者等配食サービス事業に係る公募型プロポーザルを実施します",
+        "org": "袋井市",
+        "source": "袋井市HP",
+        "url": "https://www.city.fukuroi.shizuoka.jp/soshiki/10/1003/12025.html",
+        "tags": [
+          "Web・IT"
+        ],
+        "winner": "",
         "amount": "",
         "budget": 0
       }
