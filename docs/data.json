@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:55:48+09:00",
+  "updatedAt": "2026-12-20T06:52:02+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -1736,38 +1736,6 @@
       "region": "",
       "qual": false,
       "enriched": true
-    },
-    {
-      "id": "city:city.hamamatsu.shizuoka.jp/sogo/bid/r8schoolbusharuno.html",
-      "source": "浜松市HP",
-      "title": "浜松市立犬居小学校・春野中学校通学バス車両賃貸借",
-      "org": "浜松市",
-      "city": "浜松市",
-      "kind": "",
-      "tags": [],
-      "proposal": false,
-      "url": "https://www.city.hamamatsu.shizuoka.jp/sogo/bid/r8schoolbusharuno.html",
-      "published": "2026-11-04",
-      "deadline": "",
-      "summary": "業務委託名 浜松市立犬居小学校・春野中学校通学バス車両賃貸借 業務委託の場所 浜松市立犬居小学校(浜松市天竜区春野町堀之内993番地の1) 浜松市立春野中学校(浜松市天竜区春野町気田380番地の2) 業務内容 浜松市立犬居小学校・春野中学校通学バスに係る車両賃貸借 履行期間 令和9年8月1日から令和14年7月31日 入札日時・場所 令和8年11月27日(金曜日)午前 10時00分 浜松市中央区中央一丁目2番1号 イーステージ浜松オフィス…",
-      "closed": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "city:city.hamamatsu.shizuoka.jp/sogo/bid/r8schoolbustatsuyama.html",
-      "source": "浜松市HP",
-      "title": "浜松市立光明小学校・光が丘中学校通学バス車両賃貸借",
-      "org": "浜松市",
-      "city": "浜松市",
-      "kind": "",
-      "tags": [],
-      "proposal": false,
-      "url": "https://www.city.hamamatsu.shizuoka.jp/sogo/bid/r8schoolbustatsuyama.html",
-      "published": "2026-11-04",
-      "deadline": "",
-      "summary": "業務委託名 浜松市立光明小学校・光が丘中学校通学バス車両賃貸借 業務委託の場所 浜松市立光明小学校(浜松市天竜区山東2550番地) 浜松市立光が丘中学校(浜松市天竜区山東2701番地) 業務内容 浜松市立光明小学校・光が丘中学校通学バスに係る車両賃貸借 履行期間 令和9年8月1日から令和14年7月31日 入札日時・場所 令和8年11月27日(金曜日)午前 10時20分 浜松市中央区中央一丁目2番1号 イーステージ浜松オフィス棟6階 浜松…",
-      "closed": false,
-      "firstSeen": "2026-11-26"
     },
     {
       "id": "city:city.shizuoka.lg.jp/s2873/s003672.html",
