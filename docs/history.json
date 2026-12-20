@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:52:02+09:00",
+  "updatedAt": "2026-12-21T07:04:23+09:00",
   "forecast": [
     {
       "key": "函南町|函南町立学校等給食調理",
@@ -243,6 +243,22 @@
       "lastBudget": 0
     },
     {
+      "key": "静岡市|生活困窮者自立相談支援",
+      "expected": "2027-02-04",
+      "title": "公募型プロポーザル「生活困窮者自立相談支援事業業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/jigyousyabosyu/s012338.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-04",
+      "years": 1,
+      "lastWinner": "社会福祉法人静岡市社会福祉協議会",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
       "key": "静岡市|子どもの学習意欲向上",
       "expected": "2027-02-04",
       "title": "公募型プロポーザル「子どもの学習意欲向上事業」",
@@ -275,38 +291,6 @@
       "lastBudget": 0
     },
     {
-      "key": "静岡市|生活困窮者自立相談支援",
-      "expected": "2027-02-04",
-      "title": "公募型プロポーザル「生活困窮者自立相談支援事業業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/jigyousyabosyu/s012338.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-04",
-      "years": 1,
-      "lastWinner": "社会福祉法人静岡市社会福祉協議会",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
-      "key": "静岡市|静岡市生活困窮世帯ひとり親家庭等の子どもへの学習支援業務及び静岡市生活困窮世帯ひとり親家庭等の子どもへの生活支援",
-      "expected": "2027-02-05",
-      "title": "公募型プロポーザル「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの学習支援業務」及び「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの生活支援業務」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/s2873/s009133.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-05",
-      "years": 1,
-      "lastWinner": "一般社団法人静岡市母子寡婦福祉会",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "静岡市|ママケアデイサービス企画運営",
       "expected": "2027-02-05",
       "title": "公募型プロポーザル「令和8年度ママケアデイサービス企画・運営業務」",
@@ -323,18 +307,18 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市公民連携コーディネート",
-      "expected": "2027-02-07",
-      "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
+      "key": "静岡市|静岡市生活困窮世帯ひとり親家庭等の子どもへの学習支援業務及び静岡市生活困窮世帯ひとり親家庭等の子どもへの生活支援",
+      "expected": "2027-02-05",
+      "title": "公募型プロポーザル「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの学習支援業務」及び「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの生活支援業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/s2873/s009133.html",
       "tags": [
         "その他"
       ],
-      "lastDate": "2026-02-07",
+      "lastDate": "2026-02-05",
       "years": 1,
-      "lastWinner": "株式会社地方創生テクノロジーラボ",
+      "lastWinner": "一般社団法人静岡市母子寡婦福祉会",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -371,6 +355,22 @@
       "lastBudget": 0
     },
     {
+      "key": "磐田市|磐田市公民連携コーディネート",
+      "expected": "2027-02-07",
+      "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-07",
+      "years": 1,
+      "lastWinner": "株式会社地方創生テクノロジーラボ",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
       "key": "焼津市|デジタルを活用した地域見守りサービス包括連携協定",
       "expected": "2027-02-07",
       "title": "デジタルを活用した地域見守りサービス包括連携協定事業者募集",
@@ -403,22 +403,6 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市プレミアム付商品券発行運営",
-      "expected": "2027-02-12",
-      "title": "令和8年度磐田市プレミアム付商品券発行運営業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016260.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-12",
-      "years": 1,
-      "lastWinner": "株式会社JTB浜松支店",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "磐田市|いわた共創イノベーション推進",
       "expected": "2027-02-12",
       "title": "いわた共創イノベーション推進事業業務委託に係るプロポーザルの選定結果",
@@ -431,6 +415,22 @@
       "lastDate": "2026-02-12",
       "years": 1,
       "lastWinner": "株式会社 代表者名",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市プレミアム付商品券発行運営",
+      "expected": "2027-02-12",
+      "title": "令和8年度磐田市プレミアム付商品券発行運営業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016260.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-12",
+      "years": 1,
+      "lastWinner": "株式会社JTB浜松支店",
       "lastAmount": "",
       "lastBudget": 0
     },

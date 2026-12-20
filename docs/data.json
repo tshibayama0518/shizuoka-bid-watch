@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:52:02+09:00",
+  "updatedAt": "2026-12-21T07:04:23+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -7,7 +7,11 @@
     "デザイン・広報・映像",
     "その他"
   ],
-  "errors": [],
+  "errors": [
+    "静岡県立病院機構の一覧ページ目次の取得に失敗: https://www.shizuoka-pho.jp/auction-information/",
+    "静岡県立病院機構の一覧取得に失敗: https://www.shizuoka-pho.jp/auction-information/",
+    "静岡県立病院機構の一覧ページから案件を1件も取得できませんでした（サイト構成が変わった可能性があります）"
+  ],
   "items": [
     {
       "id": "city:city.fujieda.shizuoka.jp/soshiki/kankyosuido/gesuido/boshu/28218.html",
@@ -1692,50 +1696,6 @@
       "summary": "入札案件 入札番号 案件名 8-13-(制一)51 令和8年度 水道事業 ニューライフ地区配水管布設替工事 8-13-(制一)52 令和8年度 水道事業 柳瀬地区配水管布設替工事 8-13-(制一)101 令和8年度 自動車騒音常時監視業務委託 8-13-(制一)104 令和8年度 道路メンテナンス事業 大黒田橋他1橋橋梁補修設計業務委託 8-13-(制一)105 令和8年度 防災・安全交付金事業 市道上船戸大仙1号線測量設計業務委託 …",
       "closed": false,
       "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "city:town.nagaizumi.lg.jp/soshiki/kikaku/11/12292.html",
-      "source": "長泉町HP",
-      "title": "制限付き一般競争入札「令和8年度 町道 732 号線電線共同溝整備工事」の執行について",
-      "org": "長泉町",
-      "city": "長泉町",
-      "kind": "",
-      "tags": [],
-      "proposal": false,
-      "url": "https://www.town.nagaizumi.lg.jp/soshiki/kikaku/11/12292.html",
-      "published": "2026-11-05",
-      "deadline": "",
-      "summary": "防災・災害・防犯情報 くらし・ 手続き 子育て・ 教育 福祉・ 健康・ スポーツ 文化・ 観光 しごと・ 産業 町について 防災・災害・ 防犯情報 サイトナビ くらし・手続き 子育て・教育 福祉・健康・スポーツ 文化・観光 しごと・産業 町について サイトマップ 支援機能 文字サイズ Language Español Português English 한국어 中文(簡体) 中文(繁体) 背景色 読み上げる 読み上げ SNS 閉じる 現…",
-      "closed": false,
-      "firstSeen": "2026-11-26",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "",
-      "qual": false,
-      "enriched": false
-    },
-    {
-      "id": "kkj:c2hpenVva2Eva2FubmFtaV90b3duLzIwMjYvMjAyNjExMDVfMDIyNTIK",
-      "source": "官公需ポータル",
-      "title": "函南ブランドパンフレット等作成業務委託(PDFファイル:83.3KB)",
-      "org": "静岡県函南町",
-      "city": "函南町",
-      "kind": "役務",
-      "tags": [
-        "デザイン・広報・映像"
-      ],
-      "proposal": false,
-      "url": "https://www.town.kannami.shizuoka.jp/material/files/group/4/081120164.pdf",
-      "published": "2026-11-05",
-      "deadline": "",
-      "summary": "函南ブランドパンフレット等作成業務委託(PDFファイル:83.3KB) 下記のとおり物品調達等の入札を行うので、函南町財務規則(平成10年函南町規則第11号)第156条の規定に基づき公告する。 函南町長 仁科 喜世志1 号2地内3 4制限付一般競争入札5函南町役場2階大会議室6 函南町役場4階管財課7 免除8 適用なし9 免除10 不要11 令和7・8年度函南町入札参加資格登録業者のうち下記の条件に該当する者12 入札に参加しようとする…",
-      "closed": false,
-      "firstSeen": "2026-11-26",
-      "budget": 0,
-      "budgetLabel": "",
-      "region": "",
-      "qual": false,
-      "enriched": true
     },
     {
       "id": "city:city.shizuoka.lg.jp/s2873/s003672.html",
