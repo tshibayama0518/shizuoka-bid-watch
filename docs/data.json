@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:59:33+09:00",
+  "updatedAt": "2026-12-23T06:59:32+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -8,12 +8,190 @@
     "その他"
   ],
   "errors": [
-    "沼津市の詳細取得に失敗: https://www.city.numazu.shizuoka.jp/business/proposal/2026/systemikou/index.htm",
     "静岡県立病院機構の一覧ページ目次の取得に失敗: https://www.shizuoka-pho.jp/auction-information/",
     "静岡県立病院機構の一覧取得に失敗: https://www.shizuoka-pho.jp/auction-information/",
     "静岡県立病院機構の一覧ページから案件を1件も取得できませんでした（サイト構成が変わった可能性があります）"
   ],
   "items": [
+    {
+      "id": "city:city.hamamatsu.shizuoka.jp/zei-soumu/bid/r9shizeidatasakusei.html",
+      "source": "浜松市HP",
+      "title": "令和9年度市税口座データ及び市税収入データ作成業務",
+      "org": "浜松市",
+      "city": "浜松市",
+      "kind": "",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": false,
+      "url": "https://www.city.hamamatsu.shizuoka.jp/zei-soumu/bid/r9shizeidatasakusei.html",
+      "published": "2026-12-23",
+      "deadline": "2027-01-20",
+      "summary": "業務委託名 令和9年度市税口座データ及び市税収入データ作成業務 業務委託の場所 日本国内 業務内容 市税に関する紙帳票に記載された情報に基づいてシステムに登録するためのデータを作成する業務。 対象帳票は、市税口座振替依頼書、還付請求書、法人市民税領収済通知書、事業所税領収済通知書及び市・県民税(特別徴収)納入済通知書並びに各送付票。 履行期間 契約締結日から令和10年3月31日まで 入札日時・場所 令和9年1月29日(金曜日)午後2時0…",
+      "closed": false,
+      "firstSeen": "2026-12-23",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": false,
+      "enriched": true
+    },
+    {
+      "id": "city:city.fukuroi.shizuoka.jp/jigyosha/nyusatsu_keiyaku/hatchujoho/12917.html",
+      "source": "袋井市HP",
+      "title": "【制限付き一般競争入札】「2027・2028年度(債)袋井市自主運行バス運行業務委託」(募集)",
+      "org": "袋井市",
+      "city": "袋井市",
+      "kind": "",
+      "tags": [],
+      "proposal": false,
+      "url": "https://www.city.fukuroi.shizuoka.jp/jigyosha/nyusatsu_keiyaku/hatchujoho/12917.html",
+      "published": "2026-12-22",
+      "deadline": "2027-01-12",
+      "summary": "Tweet 制限付き一般競争入札により、2027年度から2028年度の自主運行バス運行業務の委託業者を募集します。 入札公告 2027・2028年度(債)袋井市自主運行バス運行業務委託 入札公告(PDFファイル:961.9KB) 入札概要 業務期間 2027年1月28日から2029年3月31日まで (運行期間は、2027年4月1日から2029年3月31日まで) スケジュール 内容 日程 1 公告 12月22日(火曜日) 2 入札参加資格…",
+      "closed": false,
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "city:city.fukuroi.shizuoka.jp/jigyosha/nyusatsu_keiyaku/hatchujoho/12918.html",
+      "source": "袋井市HP",
+      "title": "【制限付き一般競争入札】「2027・2028年度 袋井市デマンドタクシー運行業務委託」(募集)",
+      "org": "袋井市",
+      "city": "袋井市",
+      "kind": "",
+      "tags": [],
+      "proposal": false,
+      "url": "https://www.city.fukuroi.shizuoka.jp/jigyosha/nyusatsu_keiyaku/hatchujoho/12918.html",
+      "published": "2026-12-22",
+      "deadline": "2027-01-12",
+      "summary": "Tweet 制限付き一般競争入札により、2027年度から2028年度の予約型乗合タクシー(デマンドタクシー)運行業務の委託業者を募集します。(3地区1路線) 入札公告 2027・2028年度(債)袋井市デマンドタクシー運行業務委託 入札公告(PDFファイル:1.9MB) 入札概要 業務期間 2027年1月28日から2029年3月31日まで (運行期間は、2027年4月1日から2029年3月31日まで) スケジュール 内容 日程 1 公告…",
+      "closed": false,
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "city:city.fukuroi.shizuoka.jp/soshiki/2/2/bus/15170.html",
+      "source": "袋井市HP",
+      "title": "【制限付き一般競争入札】「2027年度(債)袋井駅・中東遠総合医療センター線運行業務委託」(募集)",
+      "org": "袋井市",
+      "city": "袋井市",
+      "kind": "",
+      "tags": [],
+      "proposal": false,
+      "url": "https://www.city.fukuroi.shizuoka.jp/soshiki/2/2/bus/15170.html",
+      "published": "2026-12-22",
+      "deadline": "2027-01-12",
+      "summary": "Tweet 制限付き一般競争入札により、2027年度の袋井駅・中東遠総合医療センター線運行業務の委託業者を募集します。 入札公告 2027年度(債)袋井駅・中東遠総合医療センター線運行業務委託 入札公告(PDFファイル:765.1KB) 入札概要 業務期間 2027年1月28日から2028年3月31日まで (運行期間は、2027年4月1日から2028年3月31日まで) スケジュール 内容 日程 1 公告 12月22日(火曜日) 2 入札…",
+      "closed": false,
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "city:city.kikugawa.shizuoka.jp/kankyousuishin/6633.html",
+      "source": "菊川市HP",
+      "title": "環境保全センター解体及び跡地利用施設整備基本計画策定業務委託公募型プロポーザルの実施について(2026年12月22日)",
+      "org": "菊川市",
+      "city": "菊川市",
+      "kind": "",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "url": "https://www.city.kikugawa.shizuoka.jp/kankyousuishin/6633.html",
+      "published": "2026-12-22",
+      "deadline": "2027-01-22",
+      "summary": "菊川市環境保全センター解体及び跡地利用施設整備基本計画策定業務委託公募型プロポーザルの実施について 概要 菊川市環境保全センターは、昭和62年に稼働を開始し、平成17年に稼働停止しました。以後、停止したまま約21年が経過しており施設全体の老朽化が進んでいます。そのため、既存施設への適正かつ速やかな対応が求められているところです。 このような背景を踏まえ、対象施設の解体及び解体後の跡地利用等について整理し、安全かつ経済的な施設整備の方向性…",
+      "closed": false,
+      "firstSeen": "2026-12-23",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": true,
+      "enriched": true
+    },
+    {
+      "id": "city:city.makinohara.shizuoka.jp/soshiki/3/60415.html",
+      "source": "牧之原市HP",
+      "title": "【入札公告】2月3日制限付き一般競争入札(建設課)",
+      "org": "牧之原市",
+      "city": "牧之原市",
+      "kind": "",
+      "tags": [],
+      "proposal": false,
+      "url": "https://www.city.makinohara.shizuoka.jp/soshiki/3/60415.html",
+      "published": "2026-12-22",
+      "deadline": "2027-01-05",
+      "summary": "※この案件は電子入札案件です 入札公告日 令和8年12月21日(月曜日) 開札日時 令和9年2月3日(水曜日) 午前9時から 開札会場 牧之原市役所 相良庁舎1階 事務室 入札参加申請書提出期限 令和9年1月5日(火曜日) 午後5時まで 入札参加申請書提出方法 静岡県共同利用電子入札システムにより申請すること 入札書提出期間 令和9年2月1日(月曜日) 午前9時から 令和9年2月2日(火曜日) 午後3時まで 入札書提出方法 静岡県共同利…",
+      "closed": false,
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/chuoukouen/index.htm",
+      "source": "沼津市HP",
+      "title": "令和8年度 中央公園可動式椅子等製作業務委託に係るプロポーザル",
+      "org": "沼津市",
+      "city": "沼津市",
+      "kind": "",
+      "tags": [
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/chuoukouen/index.htm",
+      "published": "2026-12-22",
+      "deadline": "2027-01-14",
+      "summary": "の実施について 2026年12月22日更新 沼津中央公園(以下、本公園)では、再整備工事を進めており、日常的にゆったり過ごすことのできる憩いの場として、令和9年春に全面供用する予定です。 本業務は、本公園内で自由に移動可能な椅子やテーブル等を設置することで本公園の利用促進を図ることを目的として、本公園の利便性向上に資するための寄附金により実施するものであり、十分な経験とノウハウ、客観的かつ専門的な知識やデザイン企画力が求められることから…",
+      "closed": false,
+      "firstSeen": "2026-12-23",
+      "budget": 2000000,
+      "budgetLabel": "提案限度額",
+      "region": "沼津市内に本社",
+      "qual": true,
+      "enriched": true
+    },
+    {
+      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/systemikou/index.htm",
+      "source": "沼津市HP",
+      "title": "沼津市住民情報・税情報システム等標準化移行業務委託契約候補者選定に係るプロポーザル",
+      "org": "沼津市",
+      "city": "沼津市",
+      "kind": "",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": true,
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/systemikou/index.htm",
+      "published": "2026-12-22",
+      "deadline": "2027-01-14",
+      "summary": "の実施について 2026年12月22日更新 令和3年に施行された「地方公共団体情報システムの標準化に関する法律(令和3年法律第40号)」により、自治体は、対象となる業務に係る情報システムについて、国が策定する標準仕様書に準拠したシステム(以下「標準準拠システム」という。)へ移行することが義務付けられた。 本業務は、現在稼動している本市基幹系業務システムについて、標準準拠システムへ移行するため、必要な環境を構築することを委託するものである…",
+      "closed": false,
+      "firstSeen": "2026-12-23",
+      "budget": 983000000,
+      "budgetLabel": "上限額",
+      "region": "沼津市内に本社",
+      "qual": true,
+      "enriched": true
+    },
+    {
+      "id": "kkj:c2hpenVva2Evc2hpenVva2FfY2l0eS8yMDI2LzIwMjYxMjIyXzAyMjY0Cg==",
+      "source": "官公需ポータル",
+      "title": "令和8年度保健保委第39号 国民健康保険システム運用支援業務",
+      "org": "静岡県静岡市",
+      "city": "静岡市",
+      "kind": "",
+      "tags": [
+        "Web・IT"
+      ],
+      "proposal": false,
+      "url": "https://www.city.shizuoka.lg.jp/documents/3592/20261222hokennenkin.pdf",
+      "published": "2026-12-22",
+      "deadline": "2027-01-22",
+      "summary": "令和8年度保健保委第39号 国民健康保険システム運用支援業務 公 告下記の特定役務の調達について、一般競争入札を行うので、静岡市の物品等又は特定役務の調達手続の特例を定める規則(平成17年静岡市規則第87号)第3条の規定に基づき公告する。 令和8年12月22日静岡市長 難 波 喬 司記1 入札執行者静岡市長 難波 喬司2 担当部局〒420-8602 静岡県静岡市葵区追手町5番1号静岡市保健福祉長寿局健康福祉部保険年金管理課電話番号054…",
+      "closed": false,
+      "firstSeen": "2026-12-23",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": false,
+      "enriched": true
+    },
     {
       "id": "city:aoi-forum.jp/info/13177/",
       "source": "AOI機構（AOIフォーラム）HP",
@@ -92,8 +270,7 @@
       "city": "沼津市",
       "kind": "",
       "tags": [
-        "イベント",
-        "デザイン・広報・映像"
+        "その他"
       ],
       "proposal": true,
       "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/numazujamz/index.htm",
@@ -162,8 +339,7 @@
       "city": "川根本町",
       "kind": "",
       "tags": [
-        "イベント",
-        "デザイン・広報・映像"
+        "イベント"
       ],
       "proposal": false,
       "url": "https://www.town.kawanehon.shizuoka.jp/sangyoushigoto/osirase_sangyoshigoto/14741.html",
@@ -482,7 +658,7 @@
     {
       "id": "city:city.makinohara.shizuoka.jp/soshiki/3/63854.html",
       "source": "牧之原市HP",
-      "title": "【入札公告】12月17日公募型一般競争入札(建設課)",
+      "title": "【入札公告】1月8日公募型一般競争入札(建設課)",
       "org": "牧之原市",
       "city": "牧之原市",
       "kind": "",
@@ -1162,29 +1338,6 @@
       "summary": "【ページ内リンク】 特定調達にかかる一般競争入札 / 特定調達にかかる資格公告 / 結果公告 特定調達にかかる一般競争入札 特定役務(建設工事) 2026年9月14日公告 令和8年度水道建整改債耐公第1号 葵区牛妻・門屋導水管耐震化工事(PDF:148KB) 特定役務(業務委託) 令和8年度 環G委第3号 静岡市エネルギーの地産地消・PPA導入業務(PDF:252KB) 物件の借入れ 案件なし 物品の購入 案件なし 特定調達にかかる資格…",
       "closed": false,
       "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/koukokuji2/index.htm",
-      "source": "沼津市HP",
-      "title": "令和8年度 史跡興国寺城跡 伝天守台石垣解体調査業務委託契約候補者選定に係るプロポーザル",
-      "org": "沼津市",
-      "city": "沼津市",
-      "kind": "",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/koukokuji2/index.htm",
-      "published": "2026-12-02",
-      "deadline": "2026-12-22",
-      "summary": "の実施について 2026年12月2日更新 史跡興国寺城跡は、北條早雲(伊勢宗瑞)旗揚げの城として知られ、戦国時代に東駿河地域の軍事的拠点機能を果たした城郭です。その重要性から平成6年度には国史跡指定を受け、これまで沼津市は用地取得、発掘調査等を実施して史跡の保存や内容解明に努めてきました。その結果をもとに令和7年度には『史跡興国寺城跡整備基本計画』を策定しました。 本業務は、こうした課題に対応するため、『史跡興国寺城跡整備基本計画』に基…",
-      "closed": false,
-      "firstSeen": "2026-12-03",
-      "budget": 14729000,
-      "budgetLabel": "提案限度額",
-      "region": "",
-      "qual": true,
-      "enriched": true
     },
     {
       "id": "city:city.shizuoka.lg.jp/s2746/s013163.html",
@@ -1937,8 +2090,11 @@
     "city:city.fujinomiya.lg.jp/1035300000/p002590.html": "2026-12-09",
     "city:city.fujinomiya.lg.jp/1045100000/p003601.html": "2026-12-09",
     "city:city.fujinomiya.lg.jp/3010100000/p004170.html": "2026-11-26",
+    "city:city.fukuroi.shizuoka.jp/jigyosha/nyusatsu_keiyaku/hatchujoho/12917.html": "2026-12-23",
+    "city:city.fukuroi.shizuoka.jp/jigyosha/nyusatsu_keiyaku/hatchujoho/12918.html": "2026-12-23",
     "city:city.fukuroi.shizuoka.jp/kurashi_tetsuzuki/jogesuido/josuido/12241.html": "2026-12-22",
     "city:city.fukuroi.shizuoka.jp/soshiki/10/1003/12025.html": "2026-12-17",
+    "city:city.fukuroi.shizuoka.jp/soshiki/2/2/bus/15170.html": "2026-12-23",
     "city:city.fukuroi.shizuoka.jp/soshiki/29/1/15073.html": "2026-12-09",
     "city:city.fukuroi.shizuoka.jp/soshiki/6/zaisei3/touroku_1/15028.html": "2026-11-26",
     "city:city.gotemba.lg.jp/bid/bid-1/bid-1-1/5413.html": "2026-11-26",
@@ -1965,6 +2121,7 @@
     "city:city.hamamatsu.shizuoka.jp/sogo/bid/r8schoolbustatsuyama.html": "2026-11-26",
     "city:city.hamamatsu.shizuoka.jp/sports/sports/arenapuropo.html": "2026-12-09",
     "city:city.hamamatsu.shizuoka.jp/suidow-s/nyuusatsu/konsesshon.html": "2026-12-22",
+    "city:city.hamamatsu.shizuoka.jp/zei-soumu/bid/r9shizeidatasakusei.html": "2026-12-23",
     "city:city.ito.shizuoka.jp/gyosei/kosodate_kyoiku/gakko_kyoiku/gakko_kyoikunikansurujoho/12245.html": "2026-12-09",
     "city:city.ito.shizuoka.jp/gyosei/shiseijoho/nyusatsukanrenjoho/14546.html": "2026-12-09",
     "city:city.ito.shizuoka.jp/gyosei/shiseijoho/nyusatsukanrenjoho/14787.html": "2026-11-26",
@@ -1997,6 +2154,7 @@
     "city:city.kakegawa.shizuoka.jp/gyosei/docs/1211120.html": "2026-12-09",
     "city:city.kakegawa.shizuoka.jp/gyosei/docs/982328.html": "2026-12-09",
     "city:city.kakegawa.shizuoka.jp/gyosei/docs/985175.html": "2026-12-09",
+    "city:city.kikugawa.shizuoka.jp/kankyousuishin/6633.html": "2026-12-23",
     "city:city.kikugawa.shizuoka.jp/shoukoukankou/2023kowa-kingubosyuu.html": "2026-12-09",
     "city:city.kikugawa.shizuoka.jp/shoukoukankou/koubo.html": "2026-12-04",
     "city:city.kosai.shizuoka.jp/sangyo_shigoto/nyusatsu_keiyaku/20447.html": "2026-12-03",
@@ -2021,6 +2179,7 @@
     "city:city.kosai.shizuoka.jp/soshikiichiran/toshokan/gyomuannai/nyusatsu/20254.html": "2026-11-26",
     "city:city.kosai.shizuoka.jp/soshikiichiran/toshokan/gyomuannai/nyusatsu/20255.html": "2026-11-26",
     "city:city.kosai.shizuoka.jp/soshikiichiran/toshokan/gyomuannai/nyusatsu/20426.html": "2026-12-12",
+    "city:city.makinohara.shizuoka.jp/soshiki/3/60415.html": "2026-12-23",
     "city:city.makinohara.shizuoka.jp/soshiki/3/63786.html": "2026-12-10",
     "city:city.makinohara.shizuoka.jp/soshiki/3/63854.html": "2026-12-18",
     "city:city.makinohara.shizuoka.jp/soshiki/43/61816.html": "2026-11-26",
@@ -2067,6 +2226,7 @@
     "city:city.numazu.shizuoka.jp/business/proposal/2026/business_start/index.htm": "2026-11-26",
     "city:city.numazu.shizuoka.jp/business/proposal/2026/chiikihoukatsu/index.htm": "2026-12-09",
     "city:city.numazu.shizuoka.jp/business/proposal/2026/chojyu/index.htm": "2026-11-26",
+    "city:city.numazu.shizuoka.jp/business/proposal/2026/chuoukouen/index.htm": "2026-12-23",
     "city:city.numazu.shizuoka.jp/business/proposal/2026/deai/index.htm": "2026-11-26",
     "city:city.numazu.shizuoka.jp/business/proposal/2026/followup/index.htm": "2026-11-26",
     "city:city.numazu.shizuoka.jp/business/proposal/2026/fukugyojinzai/index.htm": "2026-11-26",
@@ -2087,6 +2247,7 @@
     "city:city.numazu.shizuoka.jp/business/proposal/2026/shieijyutaku/index.htm": "2026-12-09",
     "city:city.numazu.shizuoka.jp/business/proposal/2026/shinkoutsu/index.htm": "2026-12-09",
     "city:city.numazu.shizuoka.jp/business/proposal/2026/shisetsuyoyaku/index.htm": "2026-11-26",
+    "city:city.numazu.shizuoka.jp/business/proposal/2026/systemikou/index.htm": "2026-12-23",
     "city:city.numazu.shizuoka.jp/business/proposal/2026/syushokumensetsu/index.htm": "2026-12-09",
     "city:city.numazu.shizuoka.jp/business/proposal/2026/takasawa/index.htm": "2026-11-26",
     "city:city.numazu.shizuoka.jp/business/proposal/2026/wakuwaku/index.htm": "2026-12-09",
@@ -2288,6 +2449,7 @@
     "kkj:c2hpenVva2Evc2hpenVva2FfY2l0eS8yMDI2LzIwMjYwNTIxXzAyMjM2Cg==": "2026-11-26",
     "kkj:c2hpenVva2Evc2hpenVva2FfY2l0eS8yMDI2LzIwMjYxMjE4XzAyMjYyCg==": "2026-12-19",
     "kkj:c2hpenVva2Evc2hpenVva2FfY2l0eS8yMDI2LzIwMjYxMjE4XzAyMjYzCg==": "2026-12-19",
+    "kkj:c2hpenVva2Evc2hpenVva2FfY2l0eS8yMDI2LzIwMjYxMjIyXzAyMjY0Cg==": "2026-12-23",
     "kkj:c2hpenVva2EvYXRhbWlfY2l0eS8yMDI2LzIwMjYwNDE1XzAwMjg1Cg==": "2026-11-26",
     "kkj:c2hpenVva2EvYXRhbWlfY2l0eS8yMDI2LzIwMjYwODEzXzAwMzE3Cg==": "2026-11-26",
     "kkj:c2hpenVva2EvYXRhbWlfY2l0eS8yMDI2LzIwMjYxMTI3XzAwMzMxCg==": "2026-11-28",
@@ -2342,7 +2504,7 @@
   },
   "discovered": {
     "静岡県": {
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "urls": [
         "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/1040678/index.html",
         "https://www.pref.shizuoka.jp/kankosports/kanko/kankoseisaku/1040866/index.html",
