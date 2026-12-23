@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T06:59:32+09:00",
+  "updatedAt": "2026-12-24T06:58:58+09:00",
   "forecast": [
     {
       "key": "函南町|函南町立学校等給食調理",
@@ -98,22 +98,6 @@
       "lastBudget": 0
     },
     {
-      "key": "焼津市|焼津市生活応援商品券発送",
-      "expected": "2026-12-21",
-      "title": "令和7年度焼津市生活応援商品券発送事業業務委託に関する公募型プロポーザルの実施",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00039.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2025-12-21",
-      "years": 1,
-      "lastWinner": "株式会社東海道シグマ",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "磐田市|磐田市地域活動支援センターI型運営",
       "expected": "2026-12-21",
       "title": "磐田市地域活動支援センターI型運営業務委託に係るプロポーザルの審査結果",
@@ -126,6 +110,22 @@
       "lastDate": "2024-12-21",
       "years": 1,
       "lastWinner": "社会福祉法人聖隷福祉事業団",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "焼津市|焼津市生活応援商品券発送",
+      "expected": "2026-12-21",
+      "title": "令和7年度焼津市生活応援商品券発送事業業務委託に関する公募型プロポーザルの実施",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00039.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2025-12-21",
+      "years": 1,
+      "lastWinner": "株式会社東海道シグマ",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -259,22 +259,6 @@
       "lastBudget": 0
     },
     {
-      "key": "静岡市|子どもの学習意欲向上",
-      "expected": "2027-02-04",
-      "title": "公募型プロポーザル「子どもの学習意欲向上事業」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/s3865/s012338.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-04",
-      "years": 1,
-      "lastWinner": "一般社団法人てのひら",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "磐田市|磐田市立中学校における採点支援システム提供",
       "expected": "2027-02-04",
       "title": "磐田市立中学校における採点支援システム提供業務プロポーザル審査結果",
@@ -291,18 +275,18 @@
       "lastBudget": 0
     },
     {
-      "key": "静岡市|静岡市生活困窮世帯ひとり親家庭等の子どもへの学習支援業務及び静岡市生活困窮世帯ひとり親家庭等の子どもへの生活支援",
-      "expected": "2027-02-05",
-      "title": "公募型プロポーザル「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの学習支援業務」及び「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの生活支援業務」",
+      "key": "静岡市|子どもの学習意欲向上",
+      "expected": "2027-02-04",
+      "title": "公募型プロポーザル「子どもの学習意欲向上事業」",
       "org": "静岡市",
       "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/s2873/s009133.html",
+      "url": "https://www.city.shizuoka.lg.jp/s3865/s012338.html",
       "tags": [
         "その他"
       ],
-      "lastDate": "2026-02-05",
+      "lastDate": "2026-02-04",
       "years": 1,
-      "lastWinner": "一般社団法人静岡市母子寡婦福祉会",
+      "lastWinner": "一般社団法人てのひら",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -323,18 +307,34 @@
       "lastBudget": 0
     },
     {
-      "key": "焼津市|デジタルを活用した地域見守りサービス包括連携協定",
-      "expected": "2027-02-07",
-      "title": "デジタルを活用した地域見守りサービス包括連携協定事業者募集",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00041.html",
+      "key": "静岡市|静岡市生活困窮世帯ひとり親家庭等の子どもへの学習支援業務及び静岡市生活困窮世帯ひとり親家庭等の子どもへの生活支援",
+      "expected": "2027-02-05",
+      "title": "公募型プロポーザル「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの学習支援業務」及び「令和8年度静岡市生活困窮世帯、ひとり親家庭等の子どもへの生活支援業務」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/s2873/s009133.html",
       "tags": [
-        "Web・IT"
+        "その他"
+      ],
+      "lastDate": "2026-02-05",
+      "years": 1,
+      "lastWinner": "一般社団法人静岡市母子寡婦福祉会",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市UIJターン就職地元定着促進",
+      "expected": "2027-02-07",
+      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
+      "tags": [
+        "その他"
       ],
       "lastDate": "2026-02-07",
       "years": 1,
-      "lastWinner": "株式会社otta",
+      "lastWinner": "株式会社東海道シグマ",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -355,6 +355,22 @@
       "lastBudget": 0
     },
     {
+      "key": "焼津市|デジタルを活用した地域見守りサービス包括連携協定",
+      "expected": "2027-02-07",
+      "title": "デジタルを活用した地域見守りサービス包括連携協定事業者募集",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00041.html",
+      "tags": [
+        "Web・IT"
+      ],
+      "lastDate": "2026-02-07",
+      "years": 1,
+      "lastWinner": "株式会社otta",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
       "key": "磐田市|磐田市公民連携コーディネート",
       "expected": "2027-02-07",
       "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
@@ -367,22 +383,6 @@
       "lastDate": "2026-02-07",
       "years": 1,
       "lastWinner": "株式会社地方創生テクノロジーラボ",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
-      "key": "磐田市|磐田市UIJターン就職地元定着促進",
-      "expected": "2027-02-07",
-      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-07",
-      "years": 1,
-      "lastWinner": "株式会社東海道シグマ",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -2619,6 +2619,40 @@
         "budget": 89397000
       }
     ],
+    "浜松市|浜松市不登校デジタル支援運営": [
+      {
+        "date": "2026-12-23",
+        "est": "2026-12-23",
+        "kind": "notice",
+        "title": "令和9年度浜松市不登校デジタル支援運営業務委託(公募型プロポーザル)",
+        "org": "浜松市",
+        "source": "浜松市HP",
+        "url": "https://www.city.hamamatsu.shizuoka.jp/shido/futoukoudejitaru.html",
+        "tags": [
+          "Web・IT"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 6594000
+      }
+    ],
+    "浜松市|浜松市学校ネットパトロール等": [
+      {
+        "date": "2026-12-23",
+        "est": "2026-12-23",
+        "kind": "notice",
+        "title": "令和9年度浜松市学校ネットパトロール等業務委託(公募型プロポーザル)",
+        "org": "浜松市",
+        "source": "浜松市HP",
+        "url": "https://www.city.hamamatsu.shizuoka.jp/shido/nettpatoro-ru/r7nettopatoro-ru.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "",
+        "amount": "",
+        "budget": 2287000
+      }
+    ],
     "湖西市|不用金属製什器等売払に係る一般競争入札": [
       {
         "date": "2026-12-03",
@@ -4547,6 +4581,38 @@
           "Web・IT"
         ],
         "winner": "",
+        "amount": "",
+        "budget": 0
+      }
+    ],
+    "裾野市|11年度市単事業裾野市立小中学校外国語指導助手ALT派遣": [
+      {
+        "date": "2026-12-23",
+        "est": "2026-11-13",
+        "kind": "result",
+        "title": "令和8~11年度市単事業裾野市立小中学校外国語指導助手(ALT)派遣業務委託に係るプロポーザル",
+        "org": "裾野市",
+        "source": "裾野市HP",
+        "url": "https://www.city.susono.shizuoka.jp/jigyosha/22504.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社ボーダーリンク",
+        "amount": "",
+        "budget": 0
+      },
+      {
+        "date": "2026-12-23",
+        "est": "2026-11-13",
+        "kind": "result",
+        "title": "令和8~11年度市単事業裾野市立小中学校外国語指導助手(ALT)派遣業務委託に係るプロポーザル",
+        "org": "裾野市",
+        "source": "裾野市HP",
+        "url": "https://www.city.susono.shizuoka.jp/kosodate/1/3/22506.html",
+        "tags": [
+          "その他"
+        ],
+        "winner": "株式会社ボーダーリンク",
         "amount": "",
         "budget": 0
       }
