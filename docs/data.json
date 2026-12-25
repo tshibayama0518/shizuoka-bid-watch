@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:58:31+09:00",
+  "updatedAt": "2026-12-26T06:55:40+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -8,11 +8,103 @@
     "その他"
   ],
   "errors": [
-    "静岡県立病院機構の一覧ページ目次の取得に失敗: https://www.shizuoka-pho.jp/auction-information/",
-    "静岡県立病院機構の一覧取得に失敗: https://www.shizuoka-pho.jp/auction-information/",
-    "静岡県立病院機構の一覧ページから案件を1件も取得できませんでした（サイト構成が変わった可能性があります）"
+    "御殿場市の一覧取得に失敗: https://www.city.gotemba.lg.jp/bid/",
+    "御殿場市の一覧ページから案件を1件も取得できませんでした（サイト構成が変わった可能性があります）"
   ],
   "items": [
+    {
+      "id": "city:city.hamamatsu.shizuoka.jp/kanko/bid/2027degital.html",
+      "source": "浜松市HP",
+      "title": "デジタルプロモーション業務(公募型プロポーザル)",
+      "org": "浜松市",
+      "city": "浜松市",
+      "kind": "",
+      "tags": [
+        "Web・IT",
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "url": "https://www.city.hamamatsu.shizuoka.jp/kanko/bid/2027degital.html",
+      "published": "2026-12-25",
+      "deadline": "2027-01-15",
+      "summary": "業務委託名 デジタルプロモーション業務 業務委託の場所 浜松市ほか 業務内容 業務説明資料のとおり 履行期間 契約日から令和10年3月31日まで スケジュール 公告:令和8年12月25日 参加意向申出書受付期間:令和8年12月25日(金曜日)から令和9年1月15日(金曜日)午後3時まで 質問書受付期間:令和8年12月25日(金曜日)から令和9年1月15日(金曜日)午後3時まで 参加資格確認結果通知書の交付:令和9年1月20日(水曜日)午…",
+      "closed": false,
+      "firstSeen": "2026-12-26",
+      "budget": 10030000,
+      "budgetLabel": "上限金額",
+      "region": "",
+      "qual": false,
+      "enriched": true
+    },
+    {
+      "id": "city:city.hamamatsu.shizuoka.jp/kanko/sns/keiyaku.html",
+      "source": "浜松市HP",
+      "title": "SNS発信業務(公募型プロポーザル)(12月25日)",
+      "org": "浜松市",
+      "city": "浜松市",
+      "kind": "",
+      "tags": [
+        "デザイン・広報・映像"
+      ],
+      "proposal": true,
+      "url": "https://www.city.hamamatsu.shizuoka.jp/kanko/sns/keiyaku.html",
+      "published": "2026-12-25",
+      "deadline": "2027-01-15",
+      "summary": "業務委託名 SNS発信業務 業務委託の場所 浜松市ほか 業務内容 業務説明資料のとおり 履行期間 契約日から令和10年3月31日まで スケジュール 公告:令和8年12月25日 参加意向申出書受付期間:令和8年12月25日(金曜日)から令和9年1月15日(金曜日)午後3時まで 質問書受付期間:令和8年12月25日(木曜日)から令和9年1月15日(金曜日)午後3時まで 参加資格確認結果通知書の交付:令和9年1月20日(水曜日)午前9時以降 …",
+      "closed": false,
+      "firstSeen": "2026-12-26",
+      "budget": 4800000,
+      "budgetLabel": "上限金額",
+      "region": "",
+      "qual": false,
+      "enriched": true
+    },
+    {
+      "id": "city:city.hamamatsu.shizuoka.jp/ud/bid/r9aiho-rusoudansitutousoudangyoumu.html",
+      "source": "浜松市HP",
+      "title": "令和9年度浜松市あいホール相談室等相談業務(公募型プロポーザル)(12月25日)",
+      "org": "浜松市",
+      "city": "浜松市",
+      "kind": "",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "url": "https://www.city.hamamatsu.shizuoka.jp/ud/bid/r9aiho-rusoudansitutousoudangyoumu.html",
+      "published": "2026-12-25",
+      "deadline": "2027-02-05",
+      "summary": "業務委託名 令和9年度浜松市あいホール相談室等相談業務 業務委託の場所 委託者が指定する浜松市内の相談室又は受託者が設置する日本国内の相談室 業務内容 別紙「業務説明資料」のとおり 履行期間 令和9年4月1日から令和10年3月31日まで 入札日時・場所 参加意向申出書と質問の受付期間 令和8年12月25日(金曜日)から令和9年1月15日(金曜日)午後5時15分 参加資格確認結果通知書交付日 令和9年1月22日(金曜日)※予定 質問に対す…",
+      "closed": false,
+      "firstSeen": "2026-12-26",
+      "budget": 20152000,
+      "budgetLabel": "上限金額",
+      "region": "",
+      "qual": true,
+      "enriched": true
+    },
+    {
+      "id": "city:city.hamamatsu.shizuoka.jp/ud/bid/r9kouzakaisaitougyoumu.html",
+      "source": "浜松市HP",
+      "title": "令和9年度浜松市男女共同参画推進講座開催等業務(公募型プロポーザル)(12月25日)",
+      "org": "浜松市",
+      "city": "浜松市",
+      "kind": "",
+      "tags": [
+        "イベント"
+      ],
+      "proposal": true,
+      "url": "https://www.city.hamamatsu.shizuoka.jp/ud/bid/r9kouzakaisaitougyoumu.html",
+      "published": "2026-12-25",
+      "deadline": "2027-02-05",
+      "summary": "業務委託名 令和9年度浜松市男女共同参画推進講座開催等業務 業務委託の場所 浜松市男女共同参画・文化芸術活動推進センター(浜松市中央区幸三丁目3番1号) 業務内容 別紙「業務説明資料」のとおり 履行期間 令和9年4月1日から令和10年3月31日まで 入札日時・場所 参加意向申出書と質問の受付期間 令和8年12月25日(金曜日)から令和9年1月15日(金曜日)午後5時15分 参加資格確認結果通知書交付日 令和9年1月22日(金曜日)※予定…",
+      "closed": false,
+      "firstSeen": "2026-12-26",
+      "budget": 17971000,
+      "budgetLabel": "上限金額",
+      "region": "",
+      "qual": true,
+      "enriched": true
+    },
     {
       "id": "city:city.hamamatsu.shizuoka.jp/dourokikaku/bid/koukoku2026.html",
       "source": "浜松市HP",
@@ -94,7 +186,7 @@
     {
       "id": "city:city.hamamatsu.shizuoka.jp/kanko/influencer.html",
       "source": "浜松市HP",
-      "title": "インフルエンサーを活用した魅力発信事業業務(公募型プロポーザル)(12月24日)",
+      "title": "インフルエンサーを活用した魅力発信事業業務(公募型プロポーザル)",
       "org": "浜松市",
       "city": "浜松市",
       "kind": "",
@@ -246,7 +338,7 @@
       "city": "",
       "kind": "役務",
       "tags": [
-        "Web・IT"
+        "その他"
       ],
       "proposal": true,
       "url": "https://www.pref.shizuoka.jp/kensei/nyusatsukobai/nyusatsuchiji/1087268.html",
@@ -1061,45 +1153,6 @@
       "firstSeen": "2026-12-16"
     },
     {
-      "id": "city:city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1017229.html",
-      "source": "磐田市HP",
-      "title": "令和9年度 磐田市外国語指導助手(ALT)派遣業務 プロポーザル",
-      "org": "磐田市",
-      "city": "磐田市",
-      "kind": "",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1017229.html",
-      "published": "2026-12-16",
-      "deadline": "2026-12-25",
-      "summary": "ページ番号 1017229 この公募は令和9年度の予算成立後、速やかに事業を開始できるよう予算成立前に募集を開始するものです。事業の実施は、令和9年度予算の成立が前提となりますのであらかじめご了承ください。 業務名 磐田市外国語指導助手(ALT)派遣業務 選定方法 公募型簡易プロポーザル 参加表明期間 令和8年12月16日から令和8年12月25日午後5時まで 実施要項 (PDF 370.2KB) 仕様書 (Word 35.0KB) 様式…",
-      "closed": false,
-      "firstSeen": "2026-12-17",
-      "budget": 9689000,
-      "budgetLabel": "限度額",
-      "region": "",
-      "qual": true,
-      "enriched": true
-    },
-    {
-      "id": "city:city.kosai.shizuoka.jp/soshikiichiran/keiyakukensashitsu/gyomuannai/2/1/2/20506.html",
-      "source": "湖西市HP",
-      "title": "【事後審査型】入札公告のお知らせ(令和8年12月16日)",
-      "org": "湖西市",
-      "city": "湖西市",
-      "kind": "",
-      "tags": [],
-      "proposal": false,
-      "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/keiyakukensashitsu/gyomuannai/2/1/2/20506.html",
-      "published": "2026-12-16",
-      "deadline": "2026-12-25",
-      "summary": "令和8年12月16日 【電子入札】(事後審査型)制限付一般競争入札のお知らせ このページの案件については、静岡県共同利用電子入札システムにより執行します。 (注意)入札公告等も 静岡県共同利用電子入札システム によりご確認ください。 静岡県共同利用電子入札システム 日程 開札執行日:令和9年1月14日(木曜日) 申請締切日:令和8年12月25日(金曜日) 質問締切日:令和8年12月25日(金曜日) 工事 令和8年度 湖西浄化センター倉庫…",
-      "closed": false,
-      "firstSeen": "2026-12-17"
-    },
-    {
       "id": "city:city.kosai.shizuoka.jp/soshikiichiran/shiminka/kyodo/1_1/events/14061.html",
       "source": "湖西市HP",
       "title": "令和8年度湖西市多文化共生・国際交流推進業務の受託者募集について",
@@ -1136,29 +1189,6 @@
       "budgetLabel": "",
       "region": "※湖西市内に本店",
       "qual": false,
-      "enriched": true
-    },
-    {
-      "id": "city:city.numazu.shizuoka.jp/business/proposal/2026/hatarakikata/index.htm",
-      "source": "沼津市HP",
-      "title": "「令和8年度 沼津市働き方改革調査業務委託」に係る公募型プロポーザル",
-      "org": "沼津市",
-      "city": "沼津市",
-      "kind": "",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2026/hatarakikata/index.htm",
-      "published": "2026-12-15",
-      "deadline": "2026-12-25",
-      "summary": "の実施について 2026年12月15日更新 本業務は、全国の自治体における働き方改革に関する制度の導入状況及び地方公務員による制度の評価等を調査し、本市の取組の特徴及び位置づけを把握することを目的としています。 当該業務の遂行には、調査・分析に関する十分な経験と専門性が求められます。そこで、調査・分析に関する専門性、実施体制及び企画提案の内容について質の高い提案を求め、それらを総合的に評価・検討した上で、プロポーザル方式により契約候補者…",
-      "closed": false,
-      "firstSeen": "2026-12-16",
-      "budget": 3000000,
-      "budgetLabel": "提案限度額",
-      "region": "沼津市内に本社",
-      "qual": true,
       "enriched": true
     },
     {
@@ -1245,29 +1275,6 @@
       "summary": "ページ番号1019380 令和8年12月11日更新 入札情報一覧 見積番号 件名 公告期間 長(委)入札第3号 熱海市被災者の心身の健康調査業務 令和8年12月11日から令和8年12月17日まで 事業者の方へ 入札・契約 制限付一般競争入札(委託) 令和8年度制限付一般競争入札(委託) 令和8年12月制限付一般競争入札(委託) 令和8年11月制限付一般競争入札(委託) 令和8年10月制限付一般競争入札(委託) 令和8年9月制限付一般競争…",
       "closed": false,
       "firstSeen": "2026-12-12"
-    },
-    {
-      "id": "city:city.yaizu.lg.jp/business/bid-contract/info/proposal/toshokansystem.html",
-      "source": "焼津市HP",
-      "title": "令和8年度 焼津市立図書館システム更新業務に係る公募型プロポーザル",
-      "org": "焼津市",
-      "city": "焼津市",
-      "kind": "",
-      "tags": [
-        "Web・IT"
-      ],
-      "proposal": true,
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/toshokansystem.html",
-      "published": "2026-12-11",
-      "deadline": "2026-12-25",
-      "summary": "公募型プロポーザルの公告 令和8年度 焼津市立図書館システム更新業務に係る公募型プロポーザルについて、次のとおり公告します。 公告(PDF:21KB) (別ウインドウで開きます) 業務概要 業務名 令和8年度 焼津市立図書館システム更新業務 業務内容 「関係資料」「仕様書」に記載の仕様書をご参照ください。 履行期間 新システム構築期間 契約日から2027年8月31日まで 保守運用期間 2027年9月1日から2032年8月31日まで 見積…",
-      "closed": false,
-      "firstSeen": "2026-12-11",
-      "budget": 140000000,
-      "budgetLabel": "見積上限額",
-      "region": "静岡県内に本店",
-      "qual": false,
-      "enriched": true
     },
     {
       "id": "city:town.kawazu.shizuoka.jp/29308/",
@@ -2245,8 +2252,10 @@
     "city:city.hamamatsu.shizuoka.jp/josuika/bid/r8_odei_jogai.html": "2026-11-26",
     "city:city.hamamatsu.shizuoka.jp/josuika/bid/r8_odei_jonai.html": "2026-11-26",
     "city:city.hamamatsu.shizuoka.jp/kango/tenpo.html": "2026-11-26",
+    "city:city.hamamatsu.shizuoka.jp/kanko/bid/2027degital.html": "2026-12-26",
     "city:city.hamamatsu.shizuoka.jp/kanko/furusato/furusato_puropo2026.html": "2026-12-09",
     "city:city.hamamatsu.shizuoka.jp/kanko/influencer.html": "2026-12-25",
+    "city:city.hamamatsu.shizuoka.jp/kanko/sns/keiyaku.html": "2026-12-26",
     "city:city.hamamatsu.shizuoka.jp/koen-kan/r8bassaibentenjima.html": "2026-11-26",
     "city:city.hamamatsu.shizuoka.jp/koen-kan/r8bassaisanaruko.html": "2026-11-26",
     "city:city.hamamatsu.shizuoka.jp/kokuho/bid/tokutei.html": "2026-11-26",
@@ -2264,6 +2273,8 @@
     "city:city.hamamatsu.shizuoka.jp/sports/sports/arenapuropo.html": "2026-12-09",
     "city:city.hamamatsu.shizuoka.jp/suidow-s/nyuusatsu/konsesshon.html": "2026-12-22",
     "city:city.hamamatsu.shizuoka.jp/tn-suido/2027dassuikekisyobun.html": "2026-12-24",
+    "city:city.hamamatsu.shizuoka.jp/ud/bid/r9aiho-rusoudansitutousoudangyoumu.html": "2026-12-26",
+    "city:city.hamamatsu.shizuoka.jp/ud/bid/r9kouzakaisaitougyoumu.html": "2026-12-26",
     "city:city.hamamatsu.shizuoka.jp/vs-sangyo/bid/jisedaisu.html": "2026-12-25",
     "city:city.hamamatsu.shizuoka.jp/vs-sangyo/bid/seichoshien.html": "2026-12-25",
     "city:city.hamamatsu.shizuoka.jp/vs-sangyo/bid/sodanmadoguchi.html": "2026-12-25",
