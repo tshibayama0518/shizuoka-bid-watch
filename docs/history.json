@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:55:40+09:00",
+  "updatedAt": "2026-12-27T06:55:24+09:00",
   "forecast": [
     {
       "key": "函南町|函南町立学校等給食調理",
@@ -243,22 +243,6 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市立中学校における採点支援システム提供",
-      "expected": "2027-02-04",
-      "title": "磐田市立中学校における採点支援システム提供業務プロポーザル審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016254.html",
-      "tags": [
-        "Web・IT"
-      ],
-      "lastDate": "2026-02-04",
-      "years": 1,
-      "lastWinner": "株式会社シンプルエデュケーション",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "静岡市|生活困窮者自立相談支援",
       "expected": "2027-02-04",
       "title": "公募型プロポーザル「生活困窮者自立相談支援事業業務」",
@@ -271,6 +255,22 @@
       "lastDate": "2026-02-04",
       "years": 1,
       "lastWinner": "社会福祉法人静岡市社会福祉協議会",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市立中学校における採点支援システム提供",
+      "expected": "2027-02-04",
+      "title": "磐田市立中学校における採点支援システム提供業務プロポーザル審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016254.html",
+      "tags": [
+        "Web・IT"
+      ],
+      "lastDate": "2026-02-04",
+      "years": 1,
+      "lastWinner": "株式会社シンプルエデュケーション",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -339,18 +339,18 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市UIJターン就職地元定着促進",
+      "key": "磐田市|磐田市公民連携コーディネート",
       "expected": "2027-02-07",
-      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
+      "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
       "org": "磐田市",
       "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
       "tags": [
         "その他"
       ],
       "lastDate": "2026-02-07",
       "years": 1,
-      "lastWinner": "株式会社東海道シグマ",
+      "lastWinner": "株式会社地方創生テクノロジーラボ",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -371,18 +371,18 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市公民連携コーディネート",
+      "key": "磐田市|磐田市UIJターン就職地元定着促進",
       "expected": "2027-02-07",
-      "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
+      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
       "org": "磐田市",
       "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
       "tags": [
         "その他"
       ],
       "lastDate": "2026-02-07",
       "years": 1,
-      "lastWinner": "株式会社地方創生テクノロジーラボ",
+      "lastWinner": "株式会社東海道シグマ",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -403,22 +403,6 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市プレミアム付商品券発行運営",
-      "expected": "2027-02-12",
-      "title": "令和8年度磐田市プレミアム付商品券発行運営業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016260.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-12",
-      "years": 1,
-      "lastWinner": "株式会社JTB浜松支店",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "磐田市|いわた共創イノベーション推進",
       "expected": "2027-02-12",
       "title": "いわた共創イノベーション推進事業業務委託に係るプロポーザルの選定結果",
@@ -431,6 +415,22 @@
       "lastDate": "2026-02-12",
       "years": 1,
       "lastWinner": "株式会社 代表者名",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市プレミアム付商品券発行運営",
+      "expected": "2027-02-12",
+      "title": "令和8年度磐田市プレミアム付商品券発行運営業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016260.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-12",
+      "years": 1,
+      "lastWinner": "株式会社JTB浜松支店",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -452,22 +452,6 @@
       "lastBudget": 0
     },
     {
-      "key": "焼津市|市制75周年記念パレード開催",
-      "expected": "2027-02-20",
-      "title": "市制75周年記念パレード開催事業業務委託プロポーザル",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/parade.html",
-      "tags": [
-        "イベント"
-      ],
-      "lastDate": "2026-02-20",
-      "years": 1,
-      "lastWinner": "静岡新聞社・SBSプロモーション特定業務委託共同企業体",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "磐田市|産業イノベーション",
       "expected": "2027-02-20",
       "title": "産業イノベーション業務委託に係るプロポーザルの審査結果",
@@ -480,6 +464,22 @@
       "lastDate": "2025-02-20",
       "years": 1,
       "lastWinner": "Group株式会社",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "焼津市|市制75周年記念パレード開催",
+      "expected": "2027-02-20",
+      "title": "市制75周年記念パレード開催事業業務委託プロポーザル",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/parade.html",
+      "tags": [
+        "イベント"
+      ],
+      "lastDate": "2026-02-20",
+      "years": 1,
+      "lastWinner": "静岡新聞社・SBSプロモーション特定業務委託共同企業体",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -497,6 +497,22 @@
       "years": 1,
       "lastWinner": "協同組合と協定締結に向けた交渉を行い",
       "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "沼津市|沼津市CIO補佐官",
+      "expected": "2027-03-01",
+      "title": "令和8年度沼津市CIO補佐官業務委託に係る公募型プロポーザル",
+      "org": "沼津市",
+      "source": "沼津市HP",
+      "url": "https://www.city.numazu.shizuoka.jp/business/proposal/2025/cio/index.htm",
+      "tags": [
+        "Web・IT"
+      ],
+      "lastDate": "2026-03-01",
+      "years": 1,
+      "lastWinner": "ソフトバンク株式会社",
+      "lastAmount": "8,030,000円",
       "lastBudget": 0
     },
     {
