@@ -15,13 +15,28 @@ $config = Get-Content -Raw -Encoding UTF8 (Join-Path $Root 'config.json') | Conv
 $dataPath = Join-Path $Root 'docs/data.json'
 
 # ---------- helpers ----------
+# 開けなかったページ（URL → 理由）。同じページを同じ回に何度も待たないためと、失敗の理由を残すため
+$fetchFails = @{}
+$htmlTries = 3
+function Get-FailReason($err) {
+    $code = 0
+    try { $code = [int]$err.Exception.Response.StatusCode } catch { }
+    if ($code -eq 401 -or $code -eq 403) { return "サイト側がアクセスを拒否 $code" }
+    if ($code -ge 400) { return "サイト側のエラー $code" }
+    $m = [string]$err.Exception.Message
+    if ($m -match 'timed? ?out|Timeout|タイムアウト|canceled') { return '時間内に応答なし' }
+    return "接続できず: $($m.Substring(0, [Math]::Min(80, $m.Length)))"
+}
 function Get-Html([string]$Url) {
-    for ($i = 1; $i -le 3; $i++) {
+    if ($fetchFails.ContainsKey($Url)) { throw $fetchFails[$Url] }
+    for ($i = 1; $i -le $htmlTries; $i++) {
         try {
             $r = Invoke-WebRequest -Uri $Url -UseBasicParsing -TimeoutSec 60 -UserAgent 'shizuoka-bid-watch/1.0'
             return [System.Text.Encoding]::UTF8.GetString($r.RawContentStream.ToArray())
         } catch {
-            if ($i -eq 3) { throw }
+            $why = Get-FailReason $_
+            # 拒否・ページなしは続けて試しても同じなので、すぐあきらめる
+            if ($i -ge $htmlTries -or $why -match '(401|403|404|410)$') { $fetchFails[$Url] = $why; throw $why }
             Start-Sleep -Seconds (3 * $i)
         }
     }
@@ -451,7 +466,16 @@ function Read-DetailPage([string]$url, [string]$start = '<h1') {
     return [pscustomobject]@{ pub = $pub; text = $text; html = $h }
 }
 
-foreach ($c in $config.cities) {
+# 開けないページがあった収集先は、ほかを全部回ったあとでもう一度だけ試す（一時的な不調をエラーにしないため）
+$htmlTries = 2
+$cityQueue = @($config.cities)
+$firstPass = $cityQueue.Count
+for ($qi = 0; $qi -lt $cityQueue.Count; $qi++) {
+    $c = $cityQueue[$qi]
+    $fetchFails.Clear()
+    $errorsBefore = @($errors)
+    if ($qi -eq $firstPass) { Start-Sleep -Seconds 30 }
+    if ($qi -ge $firstPass) { Write-Host "$($c.name): 再試行" }
     try {
         $links = @()
         $jsonPages = 0
@@ -465,7 +489,7 @@ foreach ($c in $config.cities) {
                     $u = ([Uri]::new([Uri]$c.listsFrom.url, [System.Net.WebUtility]::HtmlDecode($m.Groups[1].Value))).AbsoluteUri
                     if ($u -match $c.listsFrom.linkPattern -and $listUrls -notcontains $u) { $listUrls += $u }
                 }
-            } catch { $errors += "$($c.name)の一覧ページ目次の取得に失敗: $($c.listsFrom.url)"; Write-Warning $errors[-1] }
+            } catch { $errors += "$($c.name)の一覧ページ目次の取得に失敗（$($_.Exception.Message)）: $($c.listsFrom.url)"; Write-Warning $errors[-1] }
         }
         # listsDiscover: 各課の「お知らせ」ページのように、サイトのあちこちにある一覧ページを自動で探す。
         #   roots（分類トップ）→ そこからリンクされた follow に合うページ → その中で文字が titlePattern に合うリンクを一覧ページとみなす。
@@ -546,7 +570,7 @@ foreach ($c in $config.cities) {
                     $n++; if ($n -ge 100) { break }
                 }
                 Start-Sleep -Milliseconds 400
-            } catch { $errors += "$($c.name)の一覧取得に失敗: $lu"; Write-Warning $errors[-1] }
+            } catch { $errors += "$($c.name)の一覧取得に失敗（$($_.Exception.Message)）: $lu"; Write-Warning $errors[-1] }
         }
         if ($c.updateJson) {
             # 最近更新されたページ一覧(JSON)から、案件らしいページ名のものを拾う
@@ -554,14 +578,14 @@ foreach ($c in $config.cities) {
                 $j = (Get-Html $c.updateJson) | ConvertFrom-Json
                 $jsonPages = @($j).Count
                 foreach ($p in @($j)) { if ($p.page_name -match $c.updateNamePattern) { $links += [pscustomobject]@{ url = $p.url; title = $p.page_name } } }
-            } catch { $errors += "$($c.name)の更新情報取得に失敗"; Write-Warning $errors[-1] }
+            } catch { $errors += "$($c.name)の更新情報取得に失敗（$($_.Exception.Message)）"; Write-Warning $errors[-1] }
         }
         # サイトの作り変えなどで1件も拾えなくなったら、一覧ページに警告を出す
-        if (@($c.lists | Where-Object { $_ }).Count -gt 0 -and -not $c.allowEmpty -and -not $c.updateJson -and -not $saysEmpty -and @($links).Count -eq 0) {
+        if (@($c.lists | Where-Object { $_ }).Count -gt 0 -and -not $c.allowEmpty -and -not $c.updateJson -and -not $saysEmpty -and @($links).Count -eq 0 -and $fetchFails.Count -eq 0) {
             $errors += "$($c.name)の一覧ページから案件を1件も取得できませんでした（サイト構成が変わった可能性があります）"
             Write-Warning $errors[-1]
         }
-        if ($c.updateJson -and $jsonPages -eq 0) {
+        if ($c.updateJson -and $jsonPages -eq 0 -and $fetchFails.Count -eq 0) {
             $errors += "$($c.name)の更新情報を取得できませんでした（サイト構成が変わった可能性があります）"
             Write-Warning $errors[-1]
         }
@@ -598,7 +622,7 @@ foreach ($c in $config.cities) {
                 continue
             }
             try { $pg = Read-DetailPage $d.url $(if ($c.detailStart) { $c.detailStart } else { '<h1' }); Start-Sleep -Milliseconds 400 }
-            catch { $errors += "$($c.name)の詳細取得に失敗: $($d.url)"; Write-Warning $errors[-1]; continue }
+            catch { $errors += "$($c.name)の詳細取得に失敗（$($_.Exception.Message)）: $($d.url)"; Write-Warning $errors[-1]; continue }
             if ($listDate -and $pg.pub -eq $Today) { $pg.pub = $listDate }
             if ($pg.pub -lt $cutoff) { continue }
             $text = $pg.text
@@ -630,7 +654,14 @@ foreach ($c in $config.cities) {
         $errors += "$($c.name)の取得に失敗: $($_.Exception.Message)"
         Write-Warning $errors[-1]
     }
+    if ($fetchFails.Count -gt 0 -and $qi -lt $firstPass) {
+        $errors = $errorsBefore
+        $cityQueue += $c
+        Write-Host "$($c.name): 開けないページがあったため、最後にもう一度試します"
+    }
 }
+$fetchFails.Clear()
+$htmlTries = 3
 
 # ---------- 既存案件の補完(予算・要件が未読み取り、またはPDF未読の案件) ----------
 # 公告から5か月以上先の「締切」は契約期間などの誤読とみなして読み直す
