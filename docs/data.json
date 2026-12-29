@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T10:24:30+09:00",
+  "updatedAt": "2026-12-29T12:48:09+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -8,9 +8,80 @@
     "その他"
   ],
   "errors": [
+    "静岡県立病院機構の一覧ページ目次の取得に失敗（時間内に応答なし）: https://www.shizuoka-pho.jp/auction-information/",
+    "静岡県立病院機構の一覧取得に失敗（時間内に応答なし）: https://www.shizuoka-pho.jp/auction-information/",
     "御殿場市の一覧取得に失敗（サイト側がアクセスを拒否 403）: https://www.city.gotemba.lg.jp/bid/"
   ],
   "items": [
+    {
+      "id": "city:city.hamamatsu.shizuoka.jp/kosodate/gakusyuusien/2026gakusyuusien.html",
+      "source": "浜松市HP",
+      "title": "浜松市学習支援事業(公募型プロポーザル)(12月28日)",
+      "org": "浜松市",
+      "city": "浜松市",
+      "kind": "",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "url": "https://www.city.hamamatsu.shizuoka.jp/kosodate/gakusyuusien/2026gakusyuusien.html",
+      "published": "2026-12-28",
+      "deadline": "2027-02-01",
+      "summary": "業務委託名 浜松市学習支援事業 業務委託の場所 浜松市内 業務内容 「業務説明資料」のとおり 履行期間 契約締結日から令和11年3月31日 スケジュール 公告 令和8年12月28日(月曜日) 参加意向申出書と質問書(任意)の受付期間 令和8年12月28日(月曜日)から令和9年1月14日(木曜日)午後5時まで 参加資格確認結果通知書交付日 令和9年1月18日(月曜日)※予定 質問に対する回答送付日 令和9年1月18日(月曜日)※予定 企画…",
+      "closed": false,
+      "firstSeen": "2026-12-29",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": true,
+      "enriched": true
+    },
+    {
+      "id": "city:city.hamamatsu.shizuoka.jp/kosodate/gakusyuusien/2026seikatusienibasyo.html",
+      "source": "浜松市HP",
+      "title": "浜松市生活支援居場所事業(公募型プロポーザル)(12月28日)",
+      "org": "浜松市",
+      "city": "浜松市",
+      "kind": "",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "url": "https://www.city.hamamatsu.shizuoka.jp/kosodate/gakusyuusien/2026seikatusienibasyo.html",
+      "published": "2026-12-28",
+      "deadline": "2027-02-01",
+      "summary": "業務委託名 浜松市生活支援居場所事業 業務委託の場所 浜松市内 業務内容 「業務説明資料」のとおり 履行期間 契約締結日から令和11年3月31日 スケジュール 公告 令和8年12月28日(月曜日) 参加意向申出書と質問書(任意)の受付期間 令和8年12月28日(月曜日)から令和9年1月14日(木曜日)午後5時まで 参加資格確認結果通知書交付日 令和9年1月18日(月曜日)※予定 質問に対する回答送付日 令和9年1月18日(月曜日)※予定…",
+      "closed": false,
+      "firstSeen": "2026-12-29",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": true,
+      "enriched": true
+    },
+    {
+      "id": "city:city.hamamatsu.shizuoka.jp/kosodate/naraigototousien2026.html",
+      "source": "浜松市HP",
+      "title": "浜松市生活困窮世帯への習い事等支援事業業務委託(公募型プロポーザル)",
+      "org": "浜松市",
+      "city": "浜松市",
+      "kind": "",
+      "tags": [
+        "その他"
+      ],
+      "proposal": true,
+      "url": "https://www.city.hamamatsu.shizuoka.jp/kosodate/naraigototousien2026.html",
+      "published": "2026-12-28",
+      "deadline": "2027-01-14",
+      "summary": "業務委託名 浜松市生活困窮世帯への習い事等支援事業業務委託 業務委託の場所 浜松市及び浜松市が指定又は承認する場所 業務内容 「業務説明資料」のとおり 履行期間 契約締結日~令和11年3月31日 公募型プロポーザル スケジュール 公告 令和8年12月28日(月曜日) 参加意向申出書受付期間 令和8年12月28日(月曜日)から令和9年1月14日(木曜日)午後5時まで 質問書受付期間 令和8年12月28日(月曜日)から令和9年1月14日(木…",
+      "closed": false,
+      "firstSeen": "2026-12-29",
+      "budget": 0,
+      "budgetLabel": "",
+      "region": "",
+      "qual": false,
+      "enriched": true
+    },
     {
       "id": "city:city.hamamatsu.shizuoka.jp/kanko/bid/2027degital.html",
       "source": "浜松市HP",
@@ -38,7 +109,7 @@
     {
       "id": "city:city.hamamatsu.shizuoka.jp/kanko/sns/keiyaku.html",
       "source": "浜松市HP",
-      "title": "SNS発信業務(公募型プロポーザル)(12月25日)",
+      "title": "SNS発信業務(公募型プロポーザル)",
       "org": "浜松市",
       "city": "浜松市",
       "kind": "",
@@ -61,7 +132,7 @@
     {
       "id": "city:city.hamamatsu.shizuoka.jp/ud/bid/r9aiho-rusoudansitutousoudangyoumu.html",
       "source": "浜松市HP",
-      "title": "令和9年度浜松市あいホール相談室等相談業務(公募型プロポーザル)(12月25日)",
+      "title": "令和9年度浜松市あいホール相談室等相談業務(公募型プロポーザル)",
       "org": "浜松市",
       "city": "浜松市",
       "kind": "",
@@ -84,7 +155,7 @@
     {
       "id": "city:city.hamamatsu.shizuoka.jp/ud/bid/r9kouzakaisaitougyoumu.html",
       "source": "浜松市HP",
-      "title": "令和9年度浜松市男女共同参画推進講座開催等業務(公募型プロポーザル)(12月25日)",
+      "title": "令和9年度浜松市男女共同参画推進講座開催等業務(公募型プロポーザル)",
       "org": "浜松市",
       "city": "浜松市",
       "kind": "",
@@ -2021,61 +2092,6 @@
       "firstSeen": "2026-11-26"
     },
     {
-      "id": "city:city.shizuoka.lg.jp/s8937/s012509.html",
-      "source": "静岡市HP",
-      "title": "静岡市賤機都市山村交流センター指定管理者募集(非公募)",
-      "org": "静岡市",
-      "city": "静岡市",
-      "kind": "",
-      "tags": [],
-      "proposal": true,
-      "url": "https://www.city.shizuoka.lg.jp/s8937/s012509.html",
-      "published": "2026-11-13",
-      "deadline": "",
-      "summary": "静岡市では、静岡市賤機都市山村交流センターの指定管理者を非公募で募集します。 対象となる施設 静岡市賤機都市山村交流センター(葵区牛妻2352番地) 指定期間 令和9(2027)年4月1日から令和14(2032)年3月31日まで 5年間 募集要項、業務仕様書及び提出様式 (注記)令和8(2026)年11月12日 募集要項及び仕様書について一部修正しました。 募集要項(PDF:200KB) 仕様書(PDF:396KB) 指定管理者申請者審…",
-      "closed": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "city:city.shizuoka.lg.jp/s9352/s012328.html",
-      "source": "静岡市HP",
-      "title": "「静岡市立清水病院」指定管理者の募集(非公募)",
-      "org": "静岡市",
-      "city": "静岡市",
-      "kind": "",
-      "tags": [],
-      "proposal": true,
-      "url": "https://www.city.shizuoka.lg.jp/s9352/s012328.html",
-      "published": "2026-11-13",
-      "deadline": "",
-      "summary": "静岡市では、静岡市立清水病院の指定管理者を非公募で募集します。 指定管理者募集概要 業務名 静岡市立清水病院指定管理業務 対象となる施設 静岡市立清水病院(静岡市清水区宮加三1231番地) 募集要項、業務仕様書及び提出様式 募集要項(PDF:347KB) 業務仕様書(PDF:552KB) 指定管理者指定申請書(ワード:19KB) 事業計画書(ワード:18KB) 収支予算書(ワード:29KB) 業務期間 2027年4月1日から2037年3…",
-      "closed": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "city:town.morimachi.shizuoka.jp/gyosei/machinososhiki/somuka/shokuingakari/1/7064.html",
-      "source": "森町HP",
-      "title": "森町行政事務等包括業務委託にかかる公募型プロポーザルの実施について",
-      "org": "森町",
-      "city": "森町",
-      "kind": "",
-      "tags": [
-        "その他"
-      ],
-      "proposal": true,
-      "url": "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/somuka/shokuingakari/1/7064.html",
-      "published": "2026-11-13",
-      "deadline": "",
-      "summary": "森町行政事務等包括業務委託にかかる公募型プロポーザルの実施について 行政事務等の一部を包括的に外部委託することにより、民間事業者の創意工夫やノウハウを活用し、効率的・効果的に質の高い公共サービスを提供する仕組みを構築することを目的に、10業務を受託いただける事業者を広く募集します。実施要領等をご覧いただき、ぜひご応募ください。 業務委託の対象業務 1 放課後児童クラブ運営管理業務 2 用務員業務 3 配膳員業務 4 特別支援教育支援員業…",
-      "closed": false,
-      "firstSeen": "2026-12-09",
-      "budget": 333782000,
-      "budgetLabel": "限度額",
-      "region": "",
-      "qual": true,
-      "enriched": true
-    },
-    {
       "id": "city:city.shizuoka.lg.jp/s2873/s003672.html",
       "source": "静岡市HP",
       "title": "静岡市こんにちは赤ちゃん訪問用冊子作成事業者の募集",
@@ -2189,6 +2205,9 @@
     "city:city.hamamatsu.shizuoka.jp/kokuho/bid/tokutei.html": "2026-11-26",
     "city:city.hamamatsu.shizuoka.jp/kosodate/202610_rupiro.html": "2026-12-09",
     "city:city.hamamatsu.shizuoka.jp/kosodate/202610_zikyoten.html": "2026-12-09",
+    "city:city.hamamatsu.shizuoka.jp/kosodate/gakusyuusien/2026gakusyuusien.html": "2026-12-29",
+    "city:city.hamamatsu.shizuoka.jp/kosodate/gakusyuusien/2026seikatusienibasyo.html": "2026-12-29",
+    "city:city.hamamatsu.shizuoka.jp/kosodate/naraigototousien2026.html": "2026-12-29",
     "city:city.hamamatsu.shizuoka.jp/kourei/welfare/r4haisyoku.html": "2026-11-26",
     "city:city.hamamatsu.shizuoka.jp/s-shinko/bid/r9koukoku.html": "2026-12-25",
     "city:city.hamamatsu.shizuoka.jp/shido/futoukoudejitaru.html": "2026-12-24",
