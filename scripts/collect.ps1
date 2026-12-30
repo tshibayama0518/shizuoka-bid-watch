@@ -308,7 +308,10 @@ function Get-PdfText([string]$url) {
 # ---------- 1. 官公需情報ポータルサイト API (静岡県内の県・市町・国の機関) ----------
 try {
     $url = "https://www.kkj.go.jp/api/?LG_Code=$($config.kkj.lgCode)&Count=$($config.kkj.count)"
-    [xml]$xml = Get-Html $url
+    $body = Get-Html $url
+    # XML 以外（サイトの不調で出るページやプログラムの中身など）が返ってきたら、中身は残さず理由だけを記録する
+    try { $xml = [xml]$body } catch { throw 'サイト側の不調で、案件データではない内容が返ってきました' }
+    if (-not $xml.DocumentElement -or $xml.DocumentElement.Name -eq 'html') { throw 'サイト側の不調で、案件データではない内容が返ってきました' }
     $results = $xml.SelectNodes('//SearchResult')
     Write-Host "kkj: $($results.Count) 件取得"
     foreach ($r in $results) {
@@ -845,6 +848,8 @@ $seenOut = [ordered]@{}
 foreach ($k in ($seenIds.Keys | Sort-Object)) { if ($seenIds[$k] -ge $cutoff) { $seenOut[$k] = $seenIds[$k] } }
 $all = @($all | Sort-Object -Property @{Expression = 'published'; Descending = $true }, @{Expression = 'id'; Descending = $false })
 
+# エラー文は一覧ページとメールにそのまま出るので、1行・200文字までにする
+$errors = @($errors | ForEach-Object { $e = [regex]::Replace([string]$_, '\s+', ' ').Trim(); if ($e.Length -gt 200) { $e.Substring(0, 200) + '…' } else { $e } })
 $out = [ordered]@{
     updatedAt = $Now.ToString('yyyy-MM-ddTHH:mm:sszzz')
     newDays   = [int]$config.newDays
