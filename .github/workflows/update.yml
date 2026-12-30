@@ -2,7 +2,9 @@ name: 案件データ更新
 
 on:
   schedule:
-    - cron: '30 21 * * *'   # 毎日 6:30 (日本時間)
+    # GitHub の定期実行は数時間遅れることがあるので、日本時間 0:17〜8:47 に30分おきで予約する。
+    # 実際に動くのは 5:50 以降に始まった最初の1回だけ（scripts/should_run.ps1 で判定）
+    - cron: '17,47 15-23 * * *'
   workflow_dispatch:         # Actions 画面から手動実行も可能
     inputs:
       send_mail:
@@ -17,13 +19,30 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: read
 
 concurrency:
   group: update-data
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: 今日の更新を始めるか判定
+        id: check
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ./scripts/should_run.ps1
+
   update:
+    needs: gate
+    if: ${{ needs.gate.outputs.go == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:

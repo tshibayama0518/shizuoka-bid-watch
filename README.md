@@ -12,7 +12,7 @@
   - 公的団体: 静岡県観光協会（ハローナビしずおか「事業者向けお知らせ」のうち募集・公募・委託など）、静岡県立病院機構（入札情報。年度別ページのURLは毎年4月に `config.json` で更新が必要）
   - 市の一覧ページから1件も取れなくなった場合は、一覧ページ上部に警告を表示します（サイトの作り変えの検知用）`config.json` の `cities` で追加・変更できます
 - 締切を過ぎた案件・募集終了の案件は毎朝自動で削除します（締切が読み取れない案件は掲載から `noDeadlineDays` 日=45日で削除）。削除した案件は再表示・再通知しません
-- 実行: GitHub Actions が毎日 6:30（日本時間）に収集 → `docs/data.json` を更新
+- 実行: GitHub Actions が毎朝 6時台（日本時間）をめどに収集（GitHub 側の遅れに備えて夜中から30分おきに起動を予約し、5:50 以降に始まった最初の1回だけが動く） → `docs/data.json` を更新
 - 表示: GitHub Pages で `docs/index.html` を公開（RSS: `docs/feed.xml`）
 
 ## 一覧ページの3つのタブ
@@ -64,7 +64,7 @@ PDFの読み取りは GitHub Actions 上（poppler-utils の pdftotext）での�
 ## 一覧の見方
 
 **https://tshibayama0518.github.io/shizuoka-bid-watch/** をPC・スマホのブラウザで開いてください。
-収集は GitHub Actions が毎朝 6:30 に自動で行い、数分後にページへ反映されます。
+収集は GitHub Actions が毎朝 6時台をめどに自動で行い、数分後にページへ反映されます。
 スマホではホーム画面に追加しておくとアプリのように開けます。
 
 （オフラインやPCだけで見たい場合は `open-list.cmd` をダブルクリックすると、手元で http://localhost:8765/ が開きます）
