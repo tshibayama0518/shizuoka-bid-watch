@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-31T06:23:01+09:00",
+  "updatedAt": "2027-01-01T06:24:28+09:00",
   "forecast": [
-    {
-      "key": "磐田市|磐田市成年後見支援センター運営",
-      "expected": "2026-12-01",
-      "title": "磐田市成年後見支援センター運営業務委託に係るプロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1009059.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2024-12-01",
-      "years": 1,
-      "lastWinner": "社会福祉法人磐田市社会福祉協議会",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
     {
       "key": "裾野市|裾野駅西口地区賑わい拠点整備事業市有地活用",
       "expected": "2026-12-04",
@@ -34,22 +18,6 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市南部障がい者相談支援センター運営",
-      "expected": "2026-12-05",
-      "title": "磐田市南部障がい者相談支援センター運営業務委託に係るプロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014510.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2024-12-05",
-      "years": 1,
-      "lastWinner": "社会福祉法人聖隷福祉事業団",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "磐田市|磐田市障がい者相談支援センター及び虐待防止センター運営",
       "expected": "2026-12-05",
       "title": "磐田市障がい者相談支援センター及び虐待防止センター運営業務委託に係るプロポーザルの審査結果",
@@ -62,6 +30,22 @@
       "lastDate": "2024-12-05",
       "years": 1,
       "lastWinner": "社会福祉法人福浜会",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市南部障がい者相談支援センター運営",
+      "expected": "2026-12-05",
+      "title": "磐田市南部障がい者相談支援センター運営業務委託に係るプロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014510.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2024-12-05",
+      "years": 1,
+      "lastWinner": "社会福祉法人聖隷福祉事業団",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -227,22 +211,6 @@
       "lastBudget": 0
     },
     {
-      "key": "静岡市|子どもの学習意欲向上",
-      "expected": "2027-02-04",
-      "title": "公募型プロポーザル「子どもの学習意欲向上事業」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/s3865/s012338.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-04",
-      "years": 1,
-      "lastWinner": "一般社団法人てのひら",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "静岡市|生活困窮者自立相談支援",
       "expected": "2027-02-04",
       "title": "公募型プロポーザル「生活困窮者自立相談支援事業業務」",
@@ -271,6 +239,22 @@
       "lastDate": "2026-02-04",
       "years": 1,
       "lastWinner": "株式会社シンプルエデュケーション",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "静岡市|子どもの学習意欲向上",
+      "expected": "2027-02-04",
+      "title": "公募型プロポーザル「子どもの学習意欲向上事業」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/s3865/s012338.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-04",
+      "years": 1,
+      "lastWinner": "一般社団法人てのひら",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -307,38 +291,6 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市UIJターン就職地元定着促進",
-      "expected": "2027-02-07",
-      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-07",
-      "years": 1,
-      "lastWinner": "株式会社東海道シグマ",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
-      "key": "磐田市|磐田市公民連携コーディネート",
-      "expected": "2027-02-07",
-      "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-07",
-      "years": 1,
-      "lastWinner": "株式会社地方創生テクノロジーラボ",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "磐田市|磐田市人口ビジョン改訂支援",
       "expected": "2027-02-07",
       "title": "令和8年度磐田市人口ビジョン改訂支援業務委託プロポーザルの審査結果",
@@ -367,6 +319,38 @@
       "lastDate": "2026-02-07",
       "years": 1,
       "lastWinner": "株式会社otta",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市公民連携コーディネート",
+      "expected": "2027-02-07",
+      "title": "令和8年度磐田市公民連携コーディネート業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1016263.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-07",
+      "years": 1,
+      "lastWinner": "株式会社地方創生テクノロジーラボ",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|磐田市UIJターン就職地元定着促進",
+      "expected": "2027-02-07",
+      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-07",
+      "years": 1,
+      "lastWinner": "株式会社東海道シグマ",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -436,22 +420,6 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|産業イノベーション",
-      "expected": "2027-02-20",
-      "title": "産業イノベーション業務委託に係るプロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014868.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2025-02-20",
-      "years": 1,
-      "lastWinner": "Group株式会社",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
       "key": "焼津市|市制75周年記念パレード開催",
       "expected": "2027-02-20",
       "title": "市制75周年記念パレード開催事業業務委託プロポーザル",
@@ -464,6 +432,22 @@
       "lastDate": "2026-02-20",
       "years": 1,
       "lastWinner": "静岡新聞社・SBSプロモーション特定業務委託共同企業体",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
+      "key": "磐田市|産業イノベーション",
+      "expected": "2027-02-20",
+      "title": "産業イノベーション業務委託に係るプロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014868.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2025-02-20",
+      "years": 1,
+      "lastWinner": "Group株式会社",
       "lastAmount": "",
       "lastBudget": 0
     },
