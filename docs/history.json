@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:24:28+09:00",
+  "updatedAt": "2027-01-02T06:42:32+09:00",
   "forecast": [
     {
       "key": "裾野市|裾野駅西口地区賑わい拠点整備事業市有地活用",
@@ -211,6 +211,22 @@
       "lastBudget": 0
     },
     {
+      "key": "静岡市|子どもの学習意欲向上",
+      "expected": "2027-02-04",
+      "title": "公募型プロポーザル「子どもの学習意欲向上事業」",
+      "org": "静岡市",
+      "source": "静岡市HP",
+      "url": "https://www.city.shizuoka.lg.jp/s3865/s012338.html",
+      "tags": [
+        "その他"
+      ],
+      "lastDate": "2026-02-04",
+      "years": 1,
+      "lastWinner": "一般社団法人てのひら",
+      "lastAmount": "",
+      "lastBudget": 0
+    },
+    {
       "key": "静岡市|生活困窮者自立相談支援",
       "expected": "2027-02-04",
       "title": "公募型プロポーザル「生活困窮者自立相談支援事業業務」",
@@ -239,22 +255,6 @@
       "lastDate": "2026-02-04",
       "years": 1,
       "lastWinner": "株式会社シンプルエデュケーション",
-      "lastAmount": "",
-      "lastBudget": 0
-    },
-    {
-      "key": "静岡市|子どもの学習意欲向上",
-      "expected": "2027-02-04",
-      "title": "公募型プロポーザル「子どもの学習意欲向上事業」",
-      "org": "静岡市",
-      "source": "静岡市HP",
-      "url": "https://www.city.shizuoka.lg.jp/s3865/s012338.html",
-      "tags": [
-        "その他"
-      ],
-      "lastDate": "2026-02-04",
-      "years": 1,
-      "lastWinner": "一般社団法人てのひら",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -307,18 +307,18 @@
       "lastBudget": 0
     },
     {
-      "key": "焼津市|デジタルを活用した地域見守りサービス包括連携協定",
+      "key": "磐田市|磐田市UIJターン就職地元定着促進",
       "expected": "2027-02-07",
-      "title": "デジタルを活用した地域見守りサービス包括連携協定事業者募集",
-      "org": "焼津市",
-      "source": "焼津市HP",
-      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00041.html",
+      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
+      "org": "磐田市",
+      "source": "磐田市HP",
+      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
       "tags": [
-        "Web・IT"
+        "その他"
       ],
       "lastDate": "2026-02-07",
       "years": 1,
-      "lastWinner": "株式会社otta",
+      "lastWinner": "株式会社東海道シグマ",
       "lastAmount": "",
       "lastBudget": 0
     },
@@ -339,18 +339,18 @@
       "lastBudget": 0
     },
     {
-      "key": "磐田市|磐田市UIJターン就職地元定着促進",
+      "key": "焼津市|デジタルを活用した地域見守りサービス包括連携協定",
       "expected": "2027-02-07",
-      "title": "令和8年度磐田市UIJターン就職・地元定着促進事業業務委託プロポーザルの審査結果",
-      "org": "磐田市",
-      "source": "磐田市HP",
-      "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/1006361/1014855.html",
+      "title": "デジタルを活用した地域見守りサービス包括連携協定事業者募集",
+      "org": "焼津市",
+      "source": "焼津市HP",
+      "url": "https://www.city.yaizu.lg.jp/business/bid-contract/info/proposal/info-00041.html",
       "tags": [
-        "その他"
+        "Web・IT"
       ],
       "lastDate": "2026-02-07",
       "years": 1,
-      "lastWinner": "株式会社東海道シグマ",
+      "lastWinner": "株式会社otta",
       "lastAmount": "",
       "lastBudget": 0
     },

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:24:28+09:00",
+  "updatedAt": "2027-01-02T06:42:32+09:00",
   "newDays": 7,
   "tags": [
     "イベント",
@@ -9,6 +9,8 @@
   ],
   "errors": [
     "官公需ポータルの取得に失敗: サイト側の不調で、案件データではない内容が返ってきました",
+    "静岡県立病院機構の一覧ページ目次の取得に失敗（時間内に応答なし）: https://www.shizuoka-pho.jp/auction-information/",
+    "静岡県立病院機構の一覧取得に失敗（時間内に応答なし）: https://www.shizuoka-pho.jp/auction-information/",
     "御殿場市の一覧取得に失敗（サイト側がアクセスを拒否 403）: https://www.city.gotemba.lg.jp/bid/"
   ],
   "items": [
